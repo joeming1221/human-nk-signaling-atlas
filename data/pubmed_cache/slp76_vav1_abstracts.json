@@ -1,0 +1,380 @@
+[
+  {
+    "pmid": "22786724",
+    "title": "Complementary phosphorylation sites in the adaptor protein SLP-76 promote synergistic activation of natural killer cells.",
+    "authors": [
+      "Kim HS",
+      "Long EO"
+    ],
+    "journal": "Science signaling",
+    "pubdate": "2012 Jul 10",
+    "doi": "10.1126/scisignal.2002754",
+    "abstract": "The cytotoxic effects of natural killer (NK) cells and their ability to secrete cytokines require synergistic signals from specific pairs of co-activation receptors, such as CD314 (also known as NKG2D) and CD244 (2B4), which bind to distinct ligands present on target cells. These signals are required to overcome inhibition mediated by the E3 ubiquitin ligase c-Cbl of the guanine nucleotide exchange factor Vav1, which promotes activation of NK cells. Here, we showed that the adaptor protein SLP-76 (Src homology 2 domain-containing leukocyte phosphoprotein of 76 kilodaltons) was required for this synergy and that distinct tyrosine residues in SLP-76 were phosphorylated by each member of a pair of synergistic receptors. Selective phosphorylation of tyrosine 113 or tyrosine 128 in SLP-76 enabled binding of SLP-76 to Vav1. Selective phosphorylation of SLP-76 at these residues was restricted to receptors that stimulated ligand-dependent target cell killing; antibody-dependent stimulation of the Fc receptor CD16 promoted phosphorylation at both sites. Knockdown and reconstitution experiments with SLP-76 mutant proteins showed the distinct role of each tyrosine in the synergistic mobilization of Ca2+, revealing an unexpected degree of selectivity in the phosphorylation of SLP-76 by NK cell co-activation receptors. Together, these data suggest that combined phosphorylation of separate tyrosine residues in SLP-76 forms the basis of synergistic NK cell activation."
+  },
+  {
+    "pmid": "26229120",
+    "title": "Anti-CD20 Therapy Acts via Fc\u03b3RIIIA to Diminish Responsiveness of Human Natural Killer Cells.",
+    "authors": [
+      "Capuano C",
+      "Romanelli M",
+      "Pighi C",
+      "Cimino G",
+      "Rago A",
+      "Molfetta R",
+      "Paolini R",
+      "Santoni A",
+      "Galandrini R"
+    ],
+    "journal": "Cancer research",
+    "pubdate": "2015 Oct 01",
+    "doi": "10.1158/0008-5472.CAN-15-0781",
+    "abstract": "Natural killer (NK) immune cells mediate antibody-dependent cellular cytotoxicity (ADCC) by aggregating Fc\u03b3RIIIA/CD16, contributing significantly to the therapeutic effect of CD20 monoclonal antibodies (mAb). In this study, we show that CD16 ligation on primary human NK cells by the anti-CD20 mAb rituximab or ofatumumab stably impairs the spontaneous cytotoxic response attributable to cross-tolerance of several unrelated NK-activating receptors (including NKG2D, DNAM-1, NKp46, and 2B4). Similar effects were obtained from NK cells isolated from patients with chronic lymphocytic leukemia in an autologous setting. NK cells rendered hyporesponsive in this manner were deficient in the ability of these cross-tolerized receptors to phosphorylate effector signaling molecules critical for NK cytotoxicity, including SLP-76, PLC\u03b32, and Vav1. These effects were associated with long-lasting recruitment of the tyrosine phosphatase SHP-1 to the CD16 receptor complex. Notably, pharmacologic inhibition of SHP-1 with sodium stibogluconate counteracted CD20 mAb-induced NK hyporesponsiveness, unveiling an unrecognized role for CD16 as a bifunctional receptor capable of engendering long-lasting NK cell inhibitory signals. Our work defines a novel mechanism of immune exhaustion induced by CD20 mAb in human NK cells, with potentially negative implications in CD20 mAb-treated patients where NK cells are partly responsible for clinical efficacy."
+  },
+  {
+    "pmid": "34294876",
+    "title": "Tumor-derived NKG2D ligand sMIC reprograms NK cells to an inflammatory phenotype through CBM signalosome activation.",
+    "authors": [
+      "Dhar P",
+      "Basher F",
+      "Ji Z",
+      "Huang L",
+      "Qin S",
+      "Wainwright DA",
+      "Robinson J",
+      "Hagler S",
+      "Zhou J",
+      "MacKay S",
+      "Wu JD"
+    ],
+    "journal": "Communications biology",
+    "pubdate": "2021 Jul 22",
+    "doi": "10.1038/s42003-021-02440-3",
+    "abstract": "Natural Killer (NK) cell dysfunction is associated with poorer clinical outcome in cancer patients. What regulates NK cell dysfunction in tumor microenvironment is not well understood. Here, we demonstrate that the human tumor-derived NKG2D ligand soluble MIC (sMIC) reprograms NK cell to secrete pro-tumorigenic cytokines with diminished cytotoxicity and polyfunctional potential. Antibody clearing sMIC restores NK cell to a normal cytotoxic effector functional state. We discovered that sMIC selectively activates the CBM-signalosome inflammatory pathways in NK cells. Conversely, tumor cell membrane-bound MIC (mMIC) stimulates NK cell cytotoxicity through activating PLC2\u03b32/SLP-76/Vav1 pathway. Ultimately, antibody targeting sMIC effectuated the in vivo anti-tumor effect of adoptively transferred NK cells. Our findings uncover an unrecognized mechanism that could instruct NK cell to a dysfunctional state in response to cues in the tumor microenvironment. Our findings provide a rationale for co-targeting sMIC to enhance the efficacy of the ongoing NK cell-based cancer immunotherapy."
+  },
+  {
+    "pmid": "12885870",
+    "title": "Vav1 phosphorylation is induced by beta2 integrin engagement on natural killer cells upstream of actin cytoskeleton and lipid raft reorganization.",
+    "authors": [
+      "Riteau B",
+      "Barber DF",
+      "Long EO"
+    ],
+    "journal": "The Journal of experimental medicine",
+    "pubdate": "2003 Aug 04",
+    "doi": null,
+    "abstract": "The guanine nucleotide exchange factor Vav1 regulates actin polymerization and contributes to cytotoxicity by natural killer (NK) cells. An open question is how Vav1 becomes activated and what receptor can signal upstream of actin cytoskeleton rearrangement upon NK cell contact with target cells. Using transfected insect cells that express ligands of human NK cell receptors, we show that engagement of the beta2 integrin LFA-1 on NK cells by intercellular adhesion molecule (ICAM)-1 led to a tyrosine phosphorylation of Vav1 that was not sensitive to cholesterol depletion and to inhibition of actin polymerization. Vav1 phosphorylation was blocked by an inhibitor of Src-family kinases, and correlated with activation of its downstream effector PAK. Binding of activation receptor 2B4 to its ligand CD48 was not sufficient for Vav1 phosphorylation. However, coengagement of 2B4 with LFA-1 resulted in an enhancement of Vav1 phosphorylation that was sensitive to cholesterol depletion and to inhibition of actin polymerization. Vav1 was recruited to a detergent-resistant membrane (DRM) fraction only when 2B4 and LFA-1 were coengaged, but not after LFA-1 engagement. Therefore, binding of LFA-1 to ICAM-1 on target cells may initiate an early signaling cascade in NK cells through activation of Vav1, leading to cytoskeleton reorganization and amplification of signals from other activation receptors."
+  },
+  {
+    "pmid": "34486371",
+    "title": "Bispecific Antibody Designed for Targeted NK Cell Activation and Functional Assessment for Biomedical Applications.",
+    "authors": [
+      "Song AY",
+      "Kim H",
+      "Kim JM",
+      "Hwang SH",
+      "Ko DH",
+      "Kim HS"
+    ],
+    "journal": "ACS applied materials & interfaces",
+    "pubdate": "2021 Sep 15",
+    "doi": "10.1021/acsami.1c08986",
+    "abstract": "Natural killer (NK) cells serve as key innate effectors and their activity has been considered a prognostic biomarker in diverse human diseases. Currently, NK cell functional assays have several problems primarily related to adequate preparation, labeling, or treatment of target cells, which are cumbersome and often hamper consistent sensitivity for NK cells. Here, bispecific antibodies (BsAb's) targeting NKG2D and 2B4 receptors, whose combination mounts selective cytotoxicity and IFN-\u03b3 production of NK cells, are developed as acellular, consistent, and easy-to-use strategies for assessing NK cell functions. These NK cell activator BsAb's (NKABs) are constructed in symmetric dual bivalent formats with different interdomain spacings [immunoglobulin G (IgG)-single-chain variable fragment (scFv) and dual-variable domain (DVD)-Ig] and kappa constant (C\u03ba)-scFv format linking two scFv's with a C\u03ba domain. These NKABs are specific and superior to a combination of monospecific antibodies for NK cell activation. NKAB elicits both direct cytotoxicity and IFN-\u03b3 production via integration of NKG2D and 2B4 signals. Moreover, stimulation with NKAB IgG-scFv and C\u03ba-scFv reveals defective NK cell functions in X-linked lymphoproliferative disease involving 2B4 dysfunction in NK cells and multiple myeloma in peripheral blood mononuclear cells and whole blood, respectively. Hence, this work provides a proof of concept that NKAB facilitates the reliable and comprehensive measurement of NK cell function in clinical settings for diagnostic and prognostic purposes."
+  },
+  {
+    "pmid": "12917349",
+    "title": "Vav1 dephosphorylation by the tyrosine phosphatase SHP-1 as a mechanism for inhibition of cellular cytotoxicity.",
+    "authors": [
+      "Stebbins CC",
+      "Watzl C",
+      "Billadeau DD",
+      "Leibson PJ",
+      "Burshtyn DN",
+      "Long EO"
+    ],
+    "journal": "Molecular and cellular biology",
+    "pubdate": "2003 Sep",
+    "doi": null,
+    "abstract": "Here, we present data suggesting a novel mechanism for regulation of natural killer (NK) cell cytotoxicity through inhibitory receptors. Interaction of activation receptors with their ligands on target cells induces cytotoxicity by NK cells. This activation is under negative control by inhibitory receptors that recruit tyrosine phosphatase SHP-1 upon binding major histocompatibility class I on target cells. How SHP-1 blocks the activation pathway is not known. To identify SHP-1 substrates, an HLA-C-specific inhibitory receptor fused to a substrate-trapping mutant of SHP-1 was expressed in NK cells. Phosphorylated Vav1, a regulator of actin cytoskeleton, was the only protein detectably associated with the catalytic site of SHP-1 during NK cell contact with target cells expressing HLA-C. Vav1 trapping was independent of actin polymerization, suggesting that inhibition of cellular cytotoxicity occurs through an early dephosphorylation of Vav1 by SHP-1, which blocks actin-dependent activation signals. Such a mechanism explains how inhibitory receptors can block activating signals induced by different receptors."
+  },
+  {
+    "pmid": "18835194",
+    "title": "Inhibitory receptor signaling via tyrosine phosphorylation of the adaptor Crk.",
+    "authors": [
+      "Peterson ME",
+      "Long EO"
+    ],
+    "journal": "Immunity",
+    "pubdate": "2008 Oct 17",
+    "doi": "10.1016/j.immuni.2008.07.014",
+    "abstract": "Many cellular responses, such as autoimmunity and cytotoxicity, are controlled by receptors with cytoplasmic immunoreceptor tyrosine-based inhibition motifs (ITIMs). Here, we showed that binding of inhibitory natural killer (NK) cell receptors to human leukocyte antigen (HLA) class I on target cells induced tyrosine phosphorylation of the adaptor Crk, concomitant with dephosphorylation of the guanine exchange factor Vav1. Furthermore, Crk dissociated from the guanine exchange factor C3G and bound to the tyrosine kinase c-Abl during inhibition. Membrane targeting of a tyrosine-mutated form of Crk could overcome inhibition of NK cell cytotoxicity, providing functional evidence that Crk phosphorylation contributes to inhibition. The specific phosphorylation of Crk and its dissociation from a signaling complex, observed here with two types of inhibitory receptors, expands the signaling potential of the large ITIM-receptor family and reveals an unsuspected component of the inhibitory mechanism."
+  },
+  {
+    "pmid": "17100877",
+    "title": "Activation, coactivation, and costimulation of resting human natural killer cells.",
+    "authors": [
+      "Bryceson YT",
+      "March ME",
+      "Ljunggren HG",
+      "Long EO"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2006 Dec",
+    "doi": "10.1111/j.1600-065X.2006.00457.x",
+    "abstract": "Natural killer (NK) cells possess potent perforin- and interferon-gamma-dependent effector functions that are tightly regulated. Inhibitory receptors for major histocompatibility complex class I display variegated expression among NK cells, which confers specificity to individual NK cells. Specificity is also provided by engagement of an array of NK cell activation receptors. Target cells may express ligands for a multitude of activation receptors, many of which signal through different pathways. How inhibitory receptors intersect different signaling cascades is not fully understood. This review focuses on advances in understanding how activation receptors cooperate to induce cytotoxicity in resting NK cells. The role of activating receptors in determining specificity and providing redundancy of target cell recognition is discussed. Using Drosophila insect cells as targets, we have examined the contribution of individual receptors. Interestingly, the strength of activation is not determined simply by additive effects of parallel activation pathways. Combinations of signals from different receptors can have different outcomes: synergy, no enhancement over individual signals, or additive effects. Cytotoxicity requires combined signals for granule polarization and degranulation. The integrin leukocyte function-associated antigen-1 contributes a signal for polarization but not for degranulation. Conversely, CD16 alone or in synergistic combinations, such as NKG2D and 2B4, signals for phospholipase-C-gamma- and phosphatidylinositol-3-kinase-dependent degranulation."
+  },
+  {
+    "pmid": "23396805",
+    "title": "Signaling for synergistic activation of natural killer cells.",
+    "authors": [
+      "Kwon HJ",
+      "Kim HS"
+    ],
+    "journal": "Immune network",
+    "pubdate": "2012 Dec",
+    "doi": "10.4110/in.2012.12.6.240",
+    "abstract": "Natural killer (NK) cells play a pivotal role in early surveillance against virus infection and cellular transformation, and are also implicated in the control of inflammatory response through their effector functions of direct lysis of target cells and cytokine secretion. NK cell activation toward target cell is determined by the net balance of signals transmitted from diverse activating and inhibitory receptors. A distinct feature of NK cell activation is that stimulation of resting NK cells with single activating receptor on its own cannot mount natural cytotoxicity. Instead, specific pairs of co-activation receptors are required to unleash NK cell activation via synergy-dependent mechanism. Because each co-activation receptor uses distinct signaling modules, NK cell synergy relies on the integration of such disparate signals. This explains why the study of the mechanism underlying NK cell synergy is important and necessary. Recent studies revealed that NK cell synergy depends on the integration of complementary signals converged at a critical checkpoint element but not on simple amplification of the individual signaling to overcome intrinsic activation threshold. This review focuses on the signaling events during NK cells activation and recent advances in the study of NK cell synergy."
+  },
+  {
+    "pmid": "27221592",
+    "title": "Stepwise phosphorylation of p65 promotes NF-\u03baB activation and NK cell responses during target cell recognition.",
+    "authors": [
+      "Kwon HJ",
+      "Choi GE",
+      "Ryu S",
+      "Kwon SJ",
+      "Kim SC",
+      "Booth C",
+      "Nichols KE",
+      "Kim HS"
+    ],
+    "journal": "Nature communications",
+    "pubdate": "2016 May 25",
+    "doi": "10.1038/ncomms11686",
+    "abstract": "NF-\u03baB is a key transcription factor that dictates the outcome of diverse immune responses. How NF-\u03baB is regulated by multiple activating receptors that are engaged during natural killer (NK)-target cell contact remains undefined. Here we show that sole engagement of NKG2D, 2B4 or DNAM-1 is insufficient for NF-\u03baB activation. Rather, cooperation between these receptors is required at the level of Vav1 for synergistic NF-\u03baB activation. Vav1-dependent synergistic signalling requires a separate PI3K-Akt signal, primarily mediated by NKG2D or DNAM-1, for optimal p65 phosphorylation and NF-\u03baB activation. Vav1 controls downstream p65 phosphorylation and NF-\u03baB activation. Synergistic signalling is defective in X-linked lymphoproliferative disease (XLP1) NK cells entailing 2B4 dysfunction and required for p65 phosphorylation by PI3K-Akt signal, suggesting stepwise signalling checkpoint for NF-\u03baB activation. Thus, our study provides a framework explaining how signals from different activating receptors are coordinated to determine specificity and magnitude of NF-\u03baB activation and NK cell responses."
+  },
+  {
+    "pmid": "20189481",
+    "title": "Synergistic signals for natural cytotoxicity are required to overcome inhibition by c-Cbl ubiquitin ligase.",
+    "authors": [
+      "Kim HS",
+      "Das A",
+      "Gross CC",
+      "Bryceson YT",
+      "Long EO"
+    ],
+    "journal": "Immunity",
+    "pubdate": "2010 Feb 26",
+    "doi": "10.1016/j.immuni.2010.02.004",
+    "abstract": "Natural killer (NK) cell cytotoxicity toward target cells depends on synergistic coactivation by NK cell receptors such as NKG2D and 2B4. How synergy occurs is not known. Synergistic phosphorylation of phospholipase PLC-gamma2, Ca(2+) mobilization, and degranulation triggered by NKG2D and 2B4 coengagement were blocked by Vav1 siRNA knockdown, but enhanced by knockdown of c-Cbl. c-Cbl inhibited Vav1-dependent signals, given that c-Cbl knockdown did not rescue the Vav1 defect. Moreover, c-Cbl knockdown and Vav1 overexpression each circumvented the necessity for synergy because NKG2D or 2B4 alone became sufficient for activation. Thus, synergy requires not strict complementation but, rather, strong Vav1 signals to overcome inhibition by c-Cbl. Inhibition of NK cell cytotoxicity by CD94-NKG2A binding to HLA-E on target cells was dominant over synergistic activation, even after c-Cbl knockdown. Therefore, NK cell activation by synergizing receptors is regulated at the level of Vav1 by a hierarchy of inhibitory mechanisms."
+  },
+  {
+    "pmid": "16150947",
+    "title": "Synergy among receptors on resting NK cells for the activation of natural cytotoxicity and cytokine secretion.",
+    "authors": [
+      "Bryceson YT",
+      "March ME",
+      "Ljunggren HG",
+      "Long EO"
+    ],
+    "journal": "Blood",
+    "pubdate": "2006 Jan 01",
+    "doi": null,
+    "abstract": "Freshly isolated, resting natural killer (NK) cells are generally less lytic against target cells than in vitro interleukin 2 (IL-2)-activated NK cells. To investigate the basis for this difference, the contribution of several receptors to activation of human NK cells was examined. Target-cell lysis by IL-2-activated NK cells in a redirected, antibody-dependent cytotoxicity assay was triggered by a number of receptors. In contrast, cytotoxicity by resting NK cells was induced only by CD16, and not by NKp46, NKG2D, 2B4 (CD244), DNAM-1 (CD226), or CD2. Calcium flux in resting NK cells was induced with antibodies to CD16 and, to a weaker extent, antibodies to NKp46 and 2B4. Although NKp46 did not enhance CD16-mediated calcium flux, it synergized with all other receptors. 2B4 synergized with 3 other receptors, NKG2D and DNAM-1 each synergized with 2 other receptors, and CD2 synergized with NKp46 only. Resting NK cells were induced to secrete tumor necrosis factor alpha (TNF-alpha) and interferon gamma (IFN-gamma), and to kill target cells by engagement of specific, pair-wise combinations of receptors. Therefore, natural cytotoxicity by resting NK cells is induced only by mutual costimulation of nonactivating receptors. These results reveal distinct and specific patterns of synergy among receptors on resting NK cells."
+  },
+  {
+    "pmid": "33143099",
+    "title": "Assessment of NK Cell Activity Based on NK Cell-Specific Receptor Synergy in Peripheral Blood Mononuclear Cells and Whole Blood.",
+    "authors": [
+      "Kim JM",
+      "Yi E",
+      "Cho H",
+      "Choi WS",
+      "Ko DH",
+      "Yoon DH",
+      "Hwang SH",
+      "Kim HS"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2020 Oct 30",
+    "doi": "10.3390/ijms21218112",
+    "abstract": "Natural killer (NK) cells are cytotoxic innate lymphocytes endowed with a unique ability to kill a broad spectrum of cancer and virus-infected cells. Given their key contribution to diverse diseases, the measurement of NK cell activity (NKA) has been used to estimate disease prognosis or the effect of therapeutic treatment. Currently, NKA assays are primarily based on cumbersome procedures related to careful labeling and handling of target cells and/or NK cells, and they require a rapid isolation of peripheral blood mononuclear cells (PBMCs) which often necessitates a large amount of blood. Here, we developed an ELISA-based whole blood (WB) NKA assay involving engineered target cells (P815-ULBP1+CD48) providing defined and synergistic stimulation for NK cells via NKG2D and 2B4. WB collected from healthy donors (HDs) and patients with multiple myeloma (MM) was stimulated with P815-ULBP1+CD48 cells combined with IL-2. Thereafter, it utilized the serum concentrations of granzyme B and IFN-\u03b3 originating in NK cells as independent and complementary indicators of NKA. This WB NKA assay demonstrated that MM patients exhibit a significantly lower NKA than HDs following stimulation with P815-ULBP1+CD48 cells and had a good correlation with the commonly used flow cytometry-based PBMC NKA assay. Moreover, the use of P815-ULBP1+CD48 cells in relation to assessing the levels of NKG2D and 2B4 receptors on NK cells facilitated the mechanistic study and led to the identification of TGF-\u03b21 as a potential mediator of compromised NKA in MM. Thus, our proposed WB NKA assay facilitates the reliable measurement of NKA and holds promise for further development as both a clinical and research tool."
+  },
+  {
+    "pmid": "31018957",
+    "title": "CD28 Homolog Is a Strong Activator of Natural Killer Cells for Lysis of B7H7",
+    "authors": [
+      "Zhuang X",
+      "Long EO"
+    ],
+    "journal": "Cancer immunology research",
+    "pubdate": "2019 Jun",
+    "doi": "10.1158/2326-6066.CIR-18-0733",
+    "abstract": "The CD28-B7 family of receptor-ligand pairs regulates lymphocyte responses through costimulation and coinhibition. It includes checkpoint inhibitors, such as PD-1, which limit antitumor and antivirus T-cell responses. CD28 homolog (CD28H) and B7H7 have been identified as a receptor-ligand pair in this family, which has costimulatory activity in T cells. Here, we show that CD28H is expressed in primary natural killer (NK) cells and that it is a strong activator of NK cells through selective synergy with receptors NKp46 and 2B4 to induce degranulation, lysis of target cells, and production of proinflammatory cytokines. Expression of B7H7 on target cells enhanced both natural and antibody-dependent cellular cytotoxicity of NK cells. Mutation of tyrosine 192 on the CD28H cytoplasmic tail abolished NK-cell activation through CD28H. As B7H7 is broadly expressed in tumor tissues, we engineered a CD28H chimeric antigen receptor (CD28H-CAR) consisting of full-length CD28H fused to the cytoplasmic domain of T-cell receptor \u03b6 chain. Remarkably, expression of CD28H-CAR in NK cells triggered lysis of B7H7+ HLA-E+ tumor cells by overriding inhibition by the HLA-E receptor NKG2A. The cytoplasmic domains of CD28H and of the \u03b6 chain were both required for this activity. Thus, CD28H is a powerful activation receptor of NK cells that broadens their antitumor activity and holds promise as a component of NK-based CARs for cancer immunotherapy."
+  },
+  {
+    "pmid": "34244312",
+    "title": "KIR3DL3-HHLA2 is a human immunosuppressive pathway and a therapeutic target.",
+    "authors": [
+      "Wei Y",
+      "Ren X",
+      "Galbo PM",
+      "Moerdler S",
+      "Wang H",
+      "Sica RA",
+      "Etemad-Gilbertson B",
+      "Shi L",
+      "Zhu L",
+      "Tang X",
+      "Lin Q",
+      "Peng M",
+      "Guan F",
+      "Zheng D",
+      "Chinai JM",
+      "Zang X"
+    ],
+    "journal": "Science immunology",
+    "pubdate": "2021 Jul 09",
+    "doi": "10.1126/sciimmunol.abf9792",
+    "abstract": "The B7 family ligand HERV-H LTR-associating protein 2 (HHLA2) is an attractive target for cancer immunotherapy because of its coinhibitory function, overexpression in human cancers, and association with poor prognoses. However, the knowledge of the HHLA2 pathway is incomplete. HHLA2 has an established positive receptor transmembrane and immunoglobulin (Ig) domain containing 2 (TMIGD2) but a poorly characterized negative receptor human killer cell Ig-like receptor, three Ig domains, and long cytoplasmic tail (KIR3DL3). Here, KIR3DL3 and TMIGD2 simultaneously bound to different sites of HHLA2. KIR3DL3 was mainly expressed on CD56dim NK and terminally differentiated effector memory CD8+ T (CD8+ TEMRA) cells. KIR3DL3+ CD8+ TEMRA acquired an NK-like phenotype and function. HHLA2 engagement recruited KIR3DL3 to the immunological synapse and coinhibited CD8+ T and NK cell function and killing, inducing immune-evasive HHLA2+ tumors. KIR3DL3 recruited SHP-1 and SHP-2 to attenuate Vav1, ERK1/2, AKT, and NF-\u03baB signaling. HHLA2+ tumors from human kidney, lung, gallbladder, and stomach were infiltrated by KIR3DL3+ immune cells. KIR3DL3 blockade inhibited tumor growth in multiple humanized mouse models. Thus, our findings elucidated the molecular and cellular basis for the inhibitory function of KIR3DL3, demonstrating that the KIR3DL3-HHLA2 pathway is a potential immunotherapeutic target for cancer."
+  },
+  {
+    "pmid": "20030538",
+    "title": "Expression profiling reveals a positive regulation by mPer2 on circadian rhythm of cytotoxicity receptors: Ly49C and Nkg2d.",
+    "authors": [
+      "Luo Y",
+      "Tian W",
+      "Cai L",
+      "Wang Y",
+      "Zhang J",
+      "Teng H",
+      "Du J",
+      "Sun ZS"
+    ],
+    "journal": "Chronobiology international",
+    "pubdate": "2009 Dec",
+    "doi": "10.3109/07420520903553435",
+    "abstract": "The mammalian circadian gene, mPer2, an indispensable component of the mammalian circadian clock, not only modulates endogenous circadian rhythms but also plays a crucial role in regulating innate immune function. Previously, we showed that mPer2 plays a crucial role in regulating cytotoxic response. To investigate the molecular mechanism for mPer2-controlled cytotoxic response, in the present study we conducted mRNA expression for 11 genes participating in cytotoxicity regulation in wild-type (WT) and mPer2 knockout (mPer2(-/-)) mice bone marrow, that is, Dap-10, Ly49C, Ly49I, Rac1, Mapk1, Map2k1, Nkg2d, Shp-1, Pak1, Pik3ca, and Vav1. The mRNA levels of Ly49C (p < 0.001), Ly49I (p = 0.039), and Nkg2d (p = 0.038) were significantly downregulated in mPer2(-/-) mice. Time-dependence of expression profiling was then conducted for four core clock genes (Per1, Bmal1, Clock, Rev-erbalpha), and six out of these 11 cytotoxic regulation genes (Ly49C, Ly49I, Mapk1, Nkg2d, Shp-1, Pik3ca) in WT and mPer2(-/-) entrained in light/dark (LD) or dark/dark (DD) cycles. Consistently, circadian oscillations were observed for Per1, Rev-erbalpha, Ly49C, and Nkg2d in WT mice under LD and DD cycles. However, these rhythmic expressions were either disrupted or dampened in mPer2(-/-) mice. Comparison of gene expression between WT and mPer2(-/-) mice showed that mPer2 knockout had systematically downregulated the mRNA expression of two cytotoxicity regulators, Ly49C and Nkg2d. FACS analysis further confirmed that the circadian expression of these genes was not due to the daily difference in cell numbers of NK, NKT, or T cells in bone marrow. Taken together, our results reveal that mPer2 is a critical clock component in modulating circadian rhythms in bone marrow. Furthermore, it implies that Ly49C and Nkg2d are two clock-controlled genes that may play an important role in mediating mPer2-controlled cytotoxic response."
+  },
+  {
+    "pmid": "36377656",
+    "title": "Blockade of the immunosuppressive KIR2DL5/PVR pathway elicits potent human NK cell-mediated antitumor immunity.",
+    "authors": [
+      "Ren X",
+      "Peng M",
+      "Xing P",
+      "Wei Y",
+      "Galbo PM",
+      "Corrigan D",
+      "Wang H",
+      "Su Y",
+      "Dong X",
+      "Sun Q",
+      "Li Y",
+      "Zhang X",
+      "Edelmann W",
+      "Zheng D",
+      "Zang X"
+    ],
+    "journal": "The Journal of clinical investigation",
+    "pubdate": "2022 Nov 15",
+    "doi": "10.1172/JCI163620",
+    "abstract": "Cancer immunotherapy targeting the TIGIT/PVR pathway is currently facing challenges. KIR2DL5, a member of the human killer cell, immunoglobulin-like receptor (KIR) family, has recently been identified as another binding partner for PVR. The biology and therapeutic potential of the KIR2DL5/PVR pathway are largely unknown. Here we report that KIR2DL5 was predominantly expressed on human NK cells with mature phenotype and cytolytic function and that it bound to PVR without competition with the other 3 known PVR receptors. The interaction between KIR2DL5 on NK cells and PVR on target cells induced inhibitory synapse formation, whereas new monoclonal antibodies blocking the KIR2DL5-PVR interaction robustly augmented the NK cytotoxicity against PVR+ human tumors. Mechanistically, both intracellular ITIM and ITSM of KIR2DL5 underwent tyrosine phosphorylation after engagement, which was essential for KIR2DL5-mediated NK suppression by recruiting SHP-1 and/or SHP-2. Subsequently, ITIM/SHP-1/SHP-2 and ITSM/SHP-1 downregulated the downstream Vav1/ERK1/2/p90RSK/NF-\u03baB signaling. KIR2DL5+ immune cells infiltrated in various types of PVR+ human cancers. Markedly, the KIR2DL5 blockade reduced tumor growth and improved overall survival across multiple NK cell-based humanized tumor models. Thus, our results revealed functional mechanisms of KIR2DL5-mediated NK cell immune evasion, demonstrated blockade of the KIR2DL5/PVR axis as a therapy for human cancers, and provided an underlying mechanism for the clinical failure of anti-TIGIT therapies."
+  },
+  {
+    "pmid": "27221712",
+    "title": "Dephosphorylation of the adaptor LAT and phospholipase C-\u03b3 by SHP-1 inhibits natural killer cell cytotoxicity.",
+    "authors": [
+      "Matalon O",
+      "Fried S",
+      "Ben-Shmuel A",
+      "Pauker MH",
+      "Joseph N",
+      "Keizer D",
+      "Piterburg M",
+      "Barda-Saad M"
+    ],
+    "journal": "Science signaling",
+    "pubdate": "2016 May 24",
+    "doi": "10.1126/scisignal.aad6182",
+    "abstract": "Natural killer (NK) cells discriminate between healthy cells and virally infected or transformed self-cells by tuning activating and inhibitory signals received through cell surface receptors. Inhibitory receptors inhibit NK cell function by recruiting and activating the tyrosine phosphatase Src homology 2 (SH2) domain-containing protein tyrosine phosphatase-1 (SHP-1) to the plasma membrane. However, to date, the guanine nucleotide exchange factor VAV1 is the only direct SHP-1 substrate identified in NK cells. We reveal that the adaptor protein linker for activation of T cells (LAT) as well as phospholipase C-\u03b31 (PLC-\u03b31) and PLC-\u03b32 are SHP-1 substrates. Dephosphorylation of Tyr(132) in LAT by SHP-1 in NK cells abrogated the recruitment of PLC-\u03b31 and PLC-\u03b32 to the immunological synapse between the NK cell and a cancer cell target, which reduced NK cell degranulation and target cell killing. Furthermore, the ubiquitylation of LAT by the E3 ubiquitin ligases c-Cbl and Cbl-b, which was induced by LAT phosphorylation, led to the degradation of LAT in response to the engagement of inhibitory receptors on NK cells, which abrogated NK cell cytotoxicity. Knockdown of the Cbl proteins blocked LAT ubiquitylation, which promoted NK cell function. Expression of a ubiquitylation-resistant mutant LAT blocked inhibitory receptor signaling, enabling cells to become activated. Together, these data identify previously uncharacterized SHP-1 substrates and inhibitory mechanisms that determine the response of NK cells."
+  },
+  {
+    "pmid": "28042374",
+    "title": "Cbl ubiquitin ligases mediate the inhibition of natural killer cell activity.",
+    "authors": [
+      "Matalon O",
+      "Barda-Saad M"
+    ],
+    "journal": "Communicative & integrative biology",
+    "pubdate": "2016",
+    "doi": "10.1080/19420889.2016.1216739",
+    "abstract": "Natural killer (NK) cells are essential for killing transformed and virally infected cells. To prevent auto-reactivity, NK cell activation is inhibited by inhibitory receptors that activate the tyrosine phosphatase SHP-1, which dephosphorylates signaling molecules crucial for NK cell activation. Initially, only a single SHP-1 substrate was identified in NK cells, the GEF VAV1. We recently demonstrated that under inhibitory conditions, LAT, PLC\u03b31 and PLC\u03b32 serve as novel SHP-1 substrates in NK cells. Furthermore, we showed that during NK cell inhibition, LAT is ubiquitylated by c-Cbl and Cbl-b, leading to its proteasomal degradation, abolishing NK cell cytotoxicity. Here, we address the mechanism through which the Cbl proteins are activated following inhibitory receptor engagement. We demonstrate that during NK cell inhibition, the expression level of the Cbl proteins significantly increases. These data suggest that inhibitory KIR receptors regulate the stability of the Cbl proteins, thereby enabling Cbl-mediated inhibition of NK cell cytotoxicity."
+  },
+  {
+    "pmid": "21632469",
+    "title": "Integration of activating and inhibitory receptor signaling by regulated phosphorylation of Vav1 in immune cells.",
+    "authors": [
+      "Mesecke S",
+      "Urlaub D",
+      "Busch H",
+      "Eils R",
+      "Watzl C"
+    ],
+    "journal": "Science signaling",
+    "pubdate": "2011 May 31",
+    "doi": "10.1126/scisignal.2001325",
+    "abstract": "Natural killer (NK) cells are effector cells of the immune system whose activation is carefully regulated by the interplay of signals from activating and inhibitory receptors. Signals from activating receptors induce phosphorylation of the guanine nucleotide exchange factor Vav1, whereas those from inhibitory receptors lead to the dephosphorylation of Vav1 by the Src homology 2 domain-containing protein tyrosine phosphatase 1 (SHP-1). Here, we used mathematical modeling and experiments with NK cells to gain insight into this integration of positive and negative signals at a molecular level. Our data showed a switch-like regulation of Vav1 phosphorylation, the extent of which correlated with the cytotoxic activity of NK cells. Comparison of our experimental results with the predictions that we derived from an ensemble of 72 mathematical models showed that a physical association between Src family kinases and activating receptors on NK cells was essential to generate the cytotoxic response. Our data support a central role for Vav1 in determining the cytotoxic activity of NK cells and provide insight into the molecular mechanism of the integration of positive and negative signals during lymphocyte activation."
+  },
+  {
+    "pmid": "11607829",
+    "title": "The transmembrane adapter LAT plays a central role in immune receptor signalling.",
+    "authors": [
+      "Wonerow P",
+      "Watson SP"
+    ],
+    "journal": "Oncogene",
+    "pubdate": "2001 Oct 01",
+    "doi": null,
+    "abstract": "The transmembrane adapter LAT (linker for activation of T cells) plays a central role in signalling by ITAM bearing receptors expressed on T cells, natural killer cells, mast cells and platelets. Receptor engagement leads to the phosphorylation of tyrosine residues present in the intracellular domain of LAT and formation of a multiprotein complex with other adapter molecules and enzymes including Grb2, Gads/SLP-76 and PLCgamma isoforms. These signalling events predominantly take place in glycolipid-enriched membrane domains. The constitutive presence of LAT in GEMs enables its function as the main scaffolding protein for the organization of GEM-localized signalling. The study of LAT-deficient mice and LAT-deficient cell lines further emphasizes the importance of LAT for these signalling cascades but also defines the existence of LAT-independent events downstream of the Syk-family kinase-ITAM complex."
+  },
+  {
+    "pmid": "28736554",
+    "title": "Differential Requirements for Src-Family Kinases in SYK or ZAP70-Mediated SLP-76 Phosphorylation in Lymphocytes.",
+    "authors": [
+      "Fasbender F",
+      "Claus M",
+      "Wingert S",
+      "Sandusky M",
+      "Watzl C"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2017",
+    "doi": "10.3389/fimmu.2017.00789",
+    "abstract": "In a synthetic biology approach using Schneider (S2) cells, we show that SLP-76 is directly phosphorylated at tyrosines Y113 and Y128 by SYK in the presence of ITAM-containing adapters such as CD3\u03b6, DAP12, or Fc\u03b5R\u03b3. This phosphorylation was dependent on at least one functional ITAM and a functional SH2 domain within SYK. Inhibition of Src-kinases by inhibitors PP1 and PP2 did not reduce SLP-76 phosphorylation in S2 cells, suggesting an ITAM and SYK dependent, but Src-kinase independent signaling pathway. This direct ITAM/SYK/SLP-76 signaling pathway therefore differs from previously described ITAM signaling. However, the SYK-family kinase ZAP70 required the additional co-expression of the Src-family kinases Fyn or Lck to efficiently phosphorylate SLP-76 in S2 cells. This difference in Src-family kinase dependency of SYK versus ZAP70-mediated ITAM-based signaling was further demonstrated in human lymphocytes. ITAM signaling in ZAP70-expressing T cells was dependent on the activity of Src-family kinases. In contrast, Src-family kinases were partially dispensable for ITAM signaling in SYK-expressing B cells or in natural killer cells, which express SYK and ZAP70. This demonstrates that SYK can signal using a Src-kinase independent ITAM-based signaling pathway, which may be involved in calibrating the threshold for lymphocyte activation."
+  },
+  {
+    "pmid": "18951976",
+    "title": "The XLP syndrome protein SAP interacts with SH3 proteins to regulate T cell signaling and proliferation.",
+    "authors": [
+      "Li C",
+      "Schibli D",
+      "Li SS"
+    ],
+    "journal": "Cellular signalling",
+    "pubdate": "2009 Jan",
+    "doi": "10.1016/j.cellsig.2008.09.014",
+    "abstract": "The gene sap/shd1a, which encodes a 128-residue SH2 domain protein, is frequently deleted or mutated in the X-linked lymphoproliferative syndrome (XLP). The SAP SH2 domain differs from others in the same class in that it is not only capable of binding to a phosphotyrosine-containing peptide, it can also associate with an SH3 domain using a distinct surface. This novel mode of ligand-binding is initially discovered in the SLAM-SAP-Fyn complex that plays a critical role in T cell and natural killer cell activation. To identify additional binding partners for SAP, we screened a panel of 12 SH3 domains derived from regulatory proteins and identified NCK1 as a novel target of SAP in T cells. NMR analysis demonstrated that the NCK1 and Fyn SH3 domains possessed comparable affinities for SAP and engaged the same set of residues on the surface of the SAP SH2 domain. Depletion of SAP by siRNA caused a significant decrease in NCK1 tyrosine phosphorylation as well as the phosphorylation of other T cell receptor (TCR) downstream proteins such as LAT and SLP-76. Moreover, SAP was shown to regulate T cell proliferation through the MAP-kinase Erk. Taken together, our work identifies NCK1 as a novel physiological partner for SAP and a direct regulator of TCR signaling and T cell proliferation."
+  },
+  {
+    "pmid": "11680012",
+    "title": "Mechanisms of signaling by the hematopoietic-specific adaptor proteins, SLP-76 and LAT and their B cell counterpart, BLNK/SLP-65.",
+    "authors": [
+      "Yablonski D",
+      "Weiss A"
+    ],
+    "journal": "Advances in immunology",
+    "pubdate": "2001",
+    "doi": null,
+    "abstract": "Adaptor proteins lack catalytic activity and contain only protein-protein interaction domains. They have been shown to interact with an ever-growing number of signaling proteins and to play essential roles in many signaling pathways. SLP-76 and LAT are cell-type-specific adaptor proteins expressed in T cells, NK cells, platelets, and mast cells. In these cell types, SLP-76 and LAT are required for signaling by immunoreceptor tyrosine-based activation motif(ITAM)-containing receptors, including the T cell receptor (TCR), the pre-TCR, the high-affinity Fc epsilon receptor, and the platelet GPVI collagen receptor. In B cells, an analogous adaptor, BLNK/SLP-65, is required for signaling by the ITAM-containing B cell receptor. This review summarizes recent research on SLP-76, LAT, and BLNK. A major challenge in understanding adaptor protein function has been to sort out the many interactions mediated by adaptor proteins and to define the mechanisms by which adaptors mediate critical signaling events. In the case of LAT, SLP-76, and BLNK, the availability of tractable genetic systems, deficient in expression of each of these adaptor proteins, has facilitated in-depth investigation of their signaling functions and mechanisms of action. The picture that has emerged is one in which multiple adaptor proteins cooperate to bring about the formation of a large signaling complex, localized to specialized lipid microdomains within the cell membrane and known as GEMs. Adaptors not only recruit signaling proteins, but also play an active role in regulating the conformation and activation of many of the proteins recruited to the complex. In particular, recent research has shed light on the mechanisms by which multiple adaptor proteins cooperate to bring about the recruitment and activation of phospholipase C gamma in response to the activation of ITAM-containing receptors."
+  }
+]

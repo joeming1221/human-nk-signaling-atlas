@@ -1,0 +1,108 @@
+[
+  {
+    "pmid": "32075046",
+    "title": "Recent Advances in Molecular Mechanisms of the NKG2D Pathway in Hepatocellular Carcinoma.",
+    "authors": [
+      "Wang J",
+      "Li CD",
+      "Sun L"
+    ],
+    "journal": "Biomolecules",
+    "pubdate": "2020 Feb 14",
+    "doi": "10.3390/biom10020301",
+    "abstract": "Hepatocellular carcinoma is a common malignant tumor with high mortality. Its malignant proliferation, invasion, and metastasis are closely related to the cellular immune function of the patients. NKG2D is a key activated and type II membrane protein molecule expressed on the surface of almost all NK cells. The human NKG2D gene is 270 kb long, located at 12p12.3-p13.1, and contains 10 exons and 9 introns. The three-dimensional structure of the NKG2D monomeric protein contains two alpha-helices, two beta-lamellae, and four disulfide bonds, and its' signal of activation is transmitted mainly by the adaptor protein (DAP). NKG2D ligands, including MICA, MICB, and ULBPs, can be widely expressed in hepatoma cells. After a combination of NKG2D and DAP10 in the form of homologous two polymers, the YxxM motif in the cytoplasm is phosphorylated and then signaling pathways are also gradually activated, such as PI3K, PLC\u03b32, JNK-cJunN, and others. Activated NK cells can enhance the sensitivity to hepatoma cells and specifically dissolve by releasing a variety of cytokines (TNF-\u03b1 and IFN-\u03b3), perforin, and high expression of FasL, CD16, and TRAIL. NK cells may specifically bind to the over-expressed MICA, MICB, and ULBPs of hepatocellular carcinoma cells through the surface activating receptor NKG2D, which can help to accurately identify hepatoma, play a critical role in anti-hepatoma via the pathway of cytotoxic effects, and obviously delay the poor progress of hepatocellular carcinoma."
+  },
+  {
+    "pmid": "16424177",
+    "title": "IL-21 down-regulates NKG2D/DAP10 expression on human NK and CD8+ T cells.",
+    "authors": [
+      "Burgess SJ",
+      "Marusina AI",
+      "Pathmanathan I",
+      "Borrego F",
+      "Coligan JE"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "pubdate": "2006 Feb 01",
+    "doi": null,
+    "abstract": "IL-21 is a recently described cytokine, produced by activated Th cells, that shares significant homology with members of the IL-2 family of cytokines. IL-21 mediates its biological effects via the IL-21R in conjunction with the common receptor gamma-chain that is also shared by members of the IL-2 family. We report that culture of human primary NK and CD8+ T cells with IL-21 in combination with IL-2 results in significant reduction of the cell surface expression of NKG2D, compared with that in cells treated with IL-2 alone. The reduced expression of NKG2D after IL-21 culture had functional consequences for NK cell function, as assessed by NKG2D-mediated redirected lysis assays and degranulation assays, compared with NK cells treated with IL-2 alone. IL-21-mediated NKG2D down-regulation in human NK cells correlated with a marked reduction of DNAX-activating protein of 10 kDa (DAP10) transcription in cells treated with IL-2 in combination with IL-21 compared with cells stimulated with only IL-2. This was attributed to a dramatic reduction in DAP10 promoter activity, as assessed by a DAP10 luciferase reporter construct. In contrast to NKG2D expression, IL-21 was able to induce the expression of the NK activation receptors NKp30 and 2B4 as well as the costimulatory receptor CD28 on CD8+ T cells. These data indicate that IL-21 is able to channel NK and CD8+ T cell function by altering the expression pattern of activation/costimulatory receptors."
+  },
+  {
+    "pmid": "20484116",
+    "title": "TREM2- and DAP12-dependent activation of PI3K requires DAP10 and is inhibited by SHIP1.",
+    "authors": [
+      "Peng Q",
+      "Malhotra S",
+      "Torchia JA",
+      "Kerr WG",
+      "Coggeshall KM",
+      "Humphrey MB"
+    ],
+    "journal": "Science signaling",
+    "pubdate": "2010 May 18",
+    "doi": "10.1126/scisignal.2000500",
+    "abstract": "The activation and fusion of macrophages and of osteoclasts require the adaptor molecule DNAX-activating protein of 12 kD (DAP12), which contains immunoreceptor tyrosine-based activation motifs (ITAMs). TREM2 (triggering receptor expressed on myeloid cells-2) is the main DAP12-associated receptor in osteoclasts and, similar to DAP12 deficiency, loss of TREM2 in humans leads to Nasu-Hakola disease, which is characterized by bone cysts and dementia. Furthermore, in vitro experiments have shown that deficiency in DAP12 or TREM2 leads to impaired osteoclast development and the formation of mononuclear osteoclasts. Here, we demonstrate that the ligation of TREM2 activated phosphatidylinositol 3-kinase (PI3K), extracellular signal-regulated kinase 1 (ERK1) and ERK2, and the guanine nucleotide exchange factor Vav3; induced the mobilization of intracellular calcium (Ca(2+)) and the reorganization of actin; and prevented apoptosis. The signaling adaptor molecule DAP10 played a key role in the TREM2- and DAP12-dependent recruitment of PI3K to the signaling complex. Src homology 2 (SH2) domain-containing inositol phosphatase-1 (SHIP1) inhibited TREM2- and DAP12-induced signaling by binding to DAP12 in an SH2 domain-dependent manner and preventing the recruitment of PI3K to DAP12. These results demonstrate a previously uncharacterized interaction of SHIP1 with DAP12 that functionally limits TREM2- and DAP12-dependent signaling and identify a mechanism through which SHIP1 regulates key ITAM-containing receptors by directly blocking the binding and activation of PI3K."
+  },
+  {
+    "pmid": "16582911",
+    "title": "NKG2D-mediated signaling requires a DAP10-bound Grb2-Vav1 intermediate and phosphatidylinositol-3-kinase in human natural killer cells.",
+    "authors": [
+      "Upshaw JL",
+      "Arneson LN",
+      "Schoon RA",
+      "Dick CJ",
+      "Billadeau DD",
+      "Leibson PJ"
+    ],
+    "journal": "Nature immunology",
+    "pubdate": "2006 May",
+    "doi": null,
+    "abstract": "NKG2D is an important immunosurveillance receptor that responds to stress-induced ligand expression on tumors and virus-infected cells. Human natural killer cells express NKG2D and require the transmembrane adaptor DAP10 to initiate their full cytotoxic activation. However, DAP10 has no immunoreceptor tyrosine-based activation motif and thus the mechanism of recruiting 'downstream' effector proteins is unclear. We show here that binding of the p85 subunit of phosphatidylinositol-3- kinase to DAP10 could not by itself trigger cell-mediated cytotoxicity and that binding of an intermediate consisting of the DAP10 binding partner Grb2 and the effector molecule Vav1 (Grb2-Vav1) to DAP10 was sufficient to initiate tyrosine-phosphorylation events. For full calcium release and cytotoxicity to occur, both Grb2-Vav1 and p85 had to bind to DAP10. These findings identify a previously unknown mechanism by which NKG2D-DAP10 mediates cytotoxicity and provides a framework for evaluating activation by other receptor complexes that lack immunoreceptor tyrosine-based activation motifs."
+  },
+  {
+    "pmid": "17785813",
+    "title": "DAP10 deficiency breaks the immune tolerance against transplantable syngeneic melanoma.",
+    "authors": [
+      "Hyka-Nouspikel N",
+      "Lucian L",
+      "Murphy E",
+      "McClanahan T",
+      "Phillips JH"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "pubdate": "2007 Sep 15",
+    "doi": null,
+    "abstract": "DAP10, an activating adaptor protein, associates with the NKG2D protein to form a multisubunit receptor complex that is expressed in lymphoid and myeloid cells. The ligands for NKG2D-DAP10 receptor are expressed in both normal and tumor cells, suggesting distinct roles for this receptor in autoimmunity and cancer. In this study, we report that constitutive DAP10 activating signaling is part of regulatory mechanisms that control immunity against tumors. Mice lacking DAP10 (DAP10KO), showed enhanced immunity against melanoma malignancies due to hyperactive functioning of NK1.1+CD3+ NKT cells. DAP10 deficiency resulted in substantially increased NKT cell functions, including cytokine production and cytotoxicity, leading to efficient killing of melanoma tumors. Moreover, the antitumor phenotype of DAP10KO mice correlated with impaired activation status of CD4+CD25+ T regulatory cells (Tregs). Upon activation, DAP10KO Tregs maintained higher levels of IL-2 and produced significantly lower amounts of IL-10 and IFN-gamma cytokines when compared with wild-type Tregs. Our data suggest that DAP10 signaling is involved in adjusting the activation threshold and generation of NKT cells and Tregs to avoid autoreactivity, but also modulates antitumor mechanisms."
+  },
+  {
+    "pmid": "31235500",
+    "title": "NKG2D-DAP10 signaling recruits EVL to the cytotoxic synapse to generate F-actin and promote NK cell cytotoxicity.",
+    "authors": [
+      "Wilton KM",
+      "Overlee BL",
+      "Billadeau DD"
+    ],
+    "journal": "Journal of cell science",
+    "pubdate": "2019 Jul 18",
+    "doi": "10.1242/jcs.230508",
+    "abstract": "Natural killer (NK) cells eliminate abnormal cells through the release of cytolytic granule contents. In this process, NK cells must adhere to target cells through integrin-mediated adhesion, which is highly dependent on the generation of F-actin. Ena/VASP-like (EVL) is an actin regulatory protein previously shown to regulate integrin-mediated adhesion in other cell types, but its role in NK cell biology is not known. Herein, we show that EVL is recruited to the NK cell cytotoxic synapse and is required for NK cell cytotoxicity. Significantly, EVL is involved in the generation of F-actin at the cytotoxic synapse, antibody-stimulated spreading, and NK cell-target cell adhesion. EVL interacts with WASP (also known as WAS) and VASP and is required for localization of both proteins to the synapse. Recruitment of EVL to points of cellular activation occurs through the receptor NKG2D-DAP10 (also known as KLRK1 and HCST, respectively) via a binding site previously implicated in VAV1 and Grb2 recruitment. Taken together, this study implicates DAP10-mediated Grb2 and VAV1 signaling in the recruitment of an EVL-containing actin regulatory complex to the cytotoxic synapse where it can promote F-actin nucleation leading to NK cell-mediated killing."
+  },
+  {
+    "pmid": "11398969",
+    "title": "Molecular cloning and characterization of pig immunoreceptor DAP10 and NKG2D.",
+    "authors": [
+      "Yim D",
+      "Jie HB",
+      "Sotiriadis J",
+      "Kim YS",
+      "Kim KS",
+      "Rothschild MF",
+      "Lanier LL",
+      "Kim YB"
+    ],
+    "journal": "Immunogenetics",
+    "pubdate": "2001 Apr",
+    "doi": null,
+    "abstract": "Pig immunoreceptor DAP10 cDNA was cloned from a peripheral blood lymphocyte (PBL) cDNA library using human DAP10 cDNA as a probe. The length of the pig DAP10 cDNA is 465 bp and it contains an open reading frame of 237 bp. The predicted polypeptide sequence is 79 amino acids, consisting of an 18-amino acid leader, a 16-amino acid extracellular domain, a 24-amino acid transmembrane segment, and a 21-amino acid cytoplasmic domain. The amino acid sequence of pig DAP10 has 68% and 78% sequence identity with human DAP10 and mouse DAP10, respectively. Pig DAP10 has a conserved aspartic acid in the transmembrane domain, two cysteines in the extracellular domain, and a phophatidylinositol-3 kinase-binding site (YxxM) in the cytoplasmic region. Genomic organization reveals that pig DAP10 comprises four exons and three introns. Pig DAP10 and DAP12 are genetically linked on Chromosome (Chr) 6 at 6q21 in opposite transcriptional orientation, separated by 152 bp. In Northern blot analysis, DAP10 transcripts were detected predominantly in lymphohematopoietic tissues. Pig NKG2D cDNA has an open reading frame of 642 bp. Its expected polypeptide sequence is 214 amino acids. Pig NKG2D has 66% sequence identity with human NKG2D and 56% identity with mouse NKG2D. The NKG2D gene maps to pig Chr 5q25. RT-PCR analysis reveals that pig NKG2D transcripts are expressed in PBLs, NK cells, macrophages, and monocytes. When transiently transfected into COS-7 cells, pig NKG2D requires DAP10 for cell surface expression."
+  }
+]

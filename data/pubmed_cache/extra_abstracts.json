@@ -1,0 +1,212 @@
+[
+  {
+    "pmid": "30524423",
+    "title": "CD137 (4-1BB) Signalosome: Complexity Is a Matter of TRAFs.",
+    "authors": [
+      "Zapata JM",
+      "Perez-Chacon G",
+      "Carr-Baena P",
+      "Martinez-Forero I",
+      "Azpilikueta A",
+      "Otano I",
+      "Melero I"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2018",
+    "doi": "10.3389/fimmu.2018.02618",
+    "abstract": "CD137 (4-1BB, Tnsfr9) is a member of the TNF-receptor (TNFR) superfamily without known intrinsic enzymatic activity in its cytoplasmic domain. Hence, akin to other members of the TNFR family, it relies on the TNFR-Associated-Factor (TRAF) family of adaptor proteins to build the CD137 signalosome for transducing signals into the cell. Thus, upon CD137 activation by binding of CD137L trimers or by crosslinking with agonist monoclonal antibodies, TRAF1, TRAF2, and TRAF3 are readily recruited to the cytoplasmic domain of CD137, likely as homo- and/or heterotrimers with different configurations, initiating the construction of the CD137 signalosome. The formation of TRAF2-RING dimers between TRAF2 molecules from contiguous trimers would help to establish a multimeric structure of TRAF-trimers that is probably essential for CD137 signaling. In addition, available studies have identified a large number of proteins that are recruited to CD137:TRAF complexes including ubiquitin ligases and proteases, kinases, and modulatory proteins. Working in a coordinated fashion, these CD137-signalosomes will ultimately promote CD137-mediated T cell proliferation and survival and will endow T cells with stronger effector functions. Current evidence allows to envision the molecular events that might take place in the early stages of CD137-signalosome formation, underscoring the key roles of TRAFs and of K63 and K48-ubiquitination of target proteins in the signaling process. Understanding the composition and fine regulation of CD137-signalosomes assembly and disassembly will be key to improve the therapeutic activities of chimeric antigen receptors (CARs) encompassing the CD137 cytoplasmic domain and a new generation of CD137 agonists for the treatment of cancer."
+  },
+  {
+    "pmid": "21979444",
+    "title": "Co-stimulatory molecules in and beyond co-stimulation - tipping the balance in atherosclerosis?",
+    "authors": [
+      "Gerdes N",
+      "Zirlik A"
+    ],
+    "journal": "Thrombosis and haemostasis",
+    "pubdate": "2011 Nov",
+    "doi": "10.1160/TH11-09-0605",
+    "abstract": "A plethora of basic laboratory and clinical studies has uncovered the chronic inflammatory nature of atherosclerosis. The adaptive immune system with its front-runner, the T cell, drives the atherogenic process at all stages. T cell function is dependent on and controlled by a variety of either co-stimulatory or co-inhibitory signals. In addition, many of these proteins enfold T cell-independent pro-atherogenic functions on a variety of cell types. Accordingly they represent potential targets for immune-modulatory and/or anti-inflammatory therapy of atherosclerosis. This review focuses on the diverse role of co-stimulatory molecules of the B7 and tumour necrosis factor (TNF)-superfamily and their downstream signalling effectors in atherosclerosis. In particular, the contribution of CD28/CD80/CD86/CTLA4, ICOS/ICOSL, PD-1/PDL-1/2, TRAF, CD40/CD154, OX40/OX40L, CD137/CD137L, CD70/CD27, GITR/GITRL, and LIGHT to arterial disease is reviewed. Finally, the potential for a therapeutic exploitation of these molecules in the treatment of atherosclerosis is discussed."
+  },
+  {
+    "pmid": "26773716",
+    "title": "Deciphering CD137 (4-1BB) signaling in T-cell costimulation for translation into successful cancer immunotherapy.",
+    "authors": [
+      "Sanchez-Paulete AR",
+      "Labiano S",
+      "Rodriguez-Ruiz ME",
+      "Azpilikueta A",
+      "Etxeberria I",
+      "Bola\u00f1os E",
+      "Lang V",
+      "Rodriguez M",
+      "Aznar MA",
+      "Jure-Kunkel M",
+      "Melero I"
+    ],
+    "journal": "European journal of immunology",
+    "pubdate": "2016 Mar",
+    "doi": "10.1002/eji.201445388",
+    "abstract": "CD137 (4-1BB, TNF-receptor superfamily 9) is a surface glycoprotein of the TNFR family which can be induced on a variety of leukocyte subsets. On T and NK cells, CD137 is expressed following activation and, if ligated by its natural ligand (CD137L), conveys polyubiquitination-mediated signals via TNF receptor associated factor 2 that inhibit apoptosis, while enhancing proliferation and effector functions. CD137 thus behaves as a bona fide inducible costimulatory molecule. These functional properties of CD137 can be exploited in cancer immunotherapy by systemic administration of agonist monoclonal antibodies, which increase anticancer CTLs and enhance NK-cell-mediated antibody-dependent cell-mediated cytotoxicity. Reportedly, anti-CD137 mAb and adoptive T-cell therapy strongly synergize, since (i) CD137 expression can be used to select the T cells endowed with the best activities against the tumor, (ii) costimulation of the lymphocyte cultures to be used in adoptive T-cell therapy can be done with CD137 agonist antibodies or CD137L, and (iii) synergistic effects upon coadministration of T cells and antibodies are readily observed in mouse models. Furthermore, the signaling cytoplasmic tail of CD137 is a key component of anti-CD19 chimeric antigen receptors that are used to redirect T cells against leukemia and lymphoma in the clinic. Ongoing phase II clinical trials with agonist antibodies and the presence of CD137 sequence in these successful chimeric antigen receptors highlight the importance of CD137 in oncoimmunology."
+  },
+  {
+    "pmid": "15181282",
+    "title": "Anti-CD137 antibodies in the treatment of autoimmune disease and cancer.",
+    "authors": [
+      "Mittler RS",
+      "Foell J",
+      "McCausland M",
+      "Strahotin S",
+      "Niu L",
+      "Bapat A",
+      "Hewes LB"
+    ],
+    "journal": "Immunologic research",
+    "pubdate": "2004",
+    "doi": null,
+    "abstract": "CD137 (4-1BB), is an inducible T-cell costimulatory receptor and a member of the tumor necrosis factor receptor (TNFR) superfamily. It is expressed on activated T cells and activated natural killer (NK) cells, but is constitutively expressed on a population of splenic dendritic cells (DCs). The natural counter receptor for CD137 is 4-1BB ligand, a member of the TNF superfamily that is weakly expressed on na\u00efve or resting B cells, macrophages, and DCs. Upon activation, the level of 4-1BBL expression increases on these cells. In T cells CD137-induced signals lead to the recruitment of TRAF family members and activation of several kinases, including ASK-1, MKK, MAPK3/ MAPK4, p38, and JNK/SAPK. Kinase activation is then followed by the activation and nuclear translocation of several transcription factors, including ATF-2, Jun, and NF-kappaB. CD137-mediated T-cell costimulation as measured by enhanced proliferation and cytokine production can be induced by anti-CD137 monoclonal antibodies (MAbs) or by employing immobilized 4-1BB ligand. In addition to augmenting suboptimal TCR-induced proliferation, CD137-mediated signaling protects T cells, and in particular, CD8+ T cells from activation-induced cell death (AICD). Although studies with CD137-deficient or 4-1BBL-deficient mice failed to demonstrate any loss of essential immunological function, or other noteworthy deficits, we have found that 4-1BBL-deficient mice failed to generate a strong antiviral immune response following lymphocytic choriomeningitis virus (LCMV) peptide vaccination. We further found that although compromised, the immune response to LCMV vaccination in these mice could be fully restored by injecting them with anti-CD137 MAbs at the time of vaccination. Finally, we have found that injecting normal mice with anti-CD137 MAbs had profound effects on their ability to develop immune responses to allo- and autoantigens. The results of these studies discussed in this article provide a rationale for assessing the potential use of anti-CD137 MAbs for therapeutic purposes."
+  },
+  {
+    "pmid": "22017440",
+    "title": "T-cell intrinsic effects of GITR and 4-1BB during viral infection and cancer immunotherapy.",
+    "authors": [
+      "Snell LM",
+      "Lin GH",
+      "McPherson AJ",
+      "Moraes TJ",
+      "Watts TH"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2011 Nov",
+    "doi": "10.1111/j.1600-065X.2011.01063.x",
+    "abstract": "GITR [glucocorticoid inducible tumor necrosis factor receptor (TNFR)-related protein] and 4-1BB are costimulatory TNFR family members that are expressed on regulatory and effector T cells as well as on other cells of the immune system. Here we discuss the role of GITR and 4-1BB on T cells during viral infections and in cancer immunotherapy. Systemic treatment with agonistic anti-4-1BB antibody leads to a number of immune system abnormalities, and clinical trials of anti-4-1BB have been terminated. However, other modes of 4-1BB ligation may be less toxic. To date, similar toxicities have not been reported for anti-GITR treatment of mice, although anti-GITR antibodies can exacerbate mouse autoimmune models. Intrinsic effects of GITR and 4-1BB on effector T cells appear to predominate over their effects on other cell types in some models. Despite their similarities in enhancing T-cell survival, 4-1BB and GITR are clearly not redundant, and both pathways are required for maximal CD8(+) T-cell responses and mouse survival following severe respiratory influenza infection. GITR uses TNFR-associated factor (TRAF) 2 and TRAF5, whereas 4-1BB recruits TRAF1 and TRAF2 to mediate survival signaling in T cells. The differential use of signaling adapters combined with their differential expression may explain the non-redundant roles of GITR and 4-1BB in the immune system."
+  },
+  {
+    "pmid": "22017435",
+    "title": "Signaling by the tumor necrosis factor receptor superfamily in B-cell biology and disease.",
+    "authors": [
+      "Rickert RC",
+      "Jellusova J",
+      "Miletic AV"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2011 Nov",
+    "doi": "10.1111/j.1600-065X.2011.01067.x",
+    "abstract": "Members of the tumor necrosis factor receptor superfamily (TNFRSF) participate prominently in B-cell maturation and function. In particular, B-cell activating factor belonging to the TNF family receptor (BAFF-R), B-cell maturation antigen (BCMA), and transmembrane activator and calcium modulator and cyclophilin ligand interactor (TACI) play critical roles in promoting B-cell survival at distinct stages of development by engaging a proliferation-inducing ligand (APRIL) and/or BAFF. CD40 is also essential for directing the humoral response to T-cell-dependent antigens. Signaling by the TNFRSF is mediated primarily, albeit not exclusively, via the TNFR-associated factor (TRAF) proteins and activation of the canonical and/or non-canonical nuclear factor-\u03baB (NF-\u03baB) pathways. Dysregulated signaling by TNFRSF members can promote B-cell survival and proliferation, causing autoimmunity and neoplasia. In this review, we present a current understanding of the functions of and distinctions between APRIL/BAFF signaling by their respective receptors expressed on particular B-cell subsets. These findings are compared and contrasted with CD40 signaling, which employs similar signaling conduits to achieve distinct cellular outcomes in the context of the germinal center response. We also underscore how new findings and conceptual insights into TNFRSF signaling are facilitating the understanding of B-cell malignancies and autoimmune diseases."
+  },
+  {
+    "pmid": "42901267",
+    "title": "One protein, many faces: TRAF1 from signaling hub to disease diversity.",
+    "authors": [
+      "Liu YH",
+      "Xu RS",
+      "Hu JQ",
+      "Tong X",
+      "He CC",
+      "Gao XH"
+    ],
+    "journal": "Life sciences",
+    "pubdate": "2026 Dec 01",
+    "doi": "10.1016/j.lfs.2026.124744",
+    "abstract": "Tumor necrosis factor receptor-associated factor 1 (TRAF1) is a unique member of the TRAF family, distinguished by its lack of an N-terminal RING domain. At the transcriptional level, TRAF1 expression is regulated by diverse mechanisms, including methylation, RNA-binding domain (RBD) proteins, and microRNAs. Post-translationally, TRAF1 undergoes modifications such as M1-linked ubiquitination and phosphorylation. In immune signaling pathways, TRAF1 usually displays functional duality: it activates the canonical NF-\u03baB pathway by enhancing cIAP recruitment downstream of TNFR1, whereas at death domain-lacking TNFR superfamily members (NDDTNFRs), it drives the non-canonical NF-\u03baB pathway through TRAF3 degradation. Conversely, TRAF1 often acts as a negative regulator in Toll-like receptor (TLR) signaling. Within the MAPK pathway, TRAF1 participates in modulating multiple cascades, including ASK1/B-Raf(BRAF)/ERK1. In immune-mediated diseases, TRAF1 contributes to disease pathogenesis by regulating inflammatory cytokines, matrix metalloproteinase (MMP) expression, synovial cell apoptosis and tissue destruction. In infectious diseases, the anti-apoptotic effect of TRAF1 downstream of the 4-1BB signaling pathway serves as a host strategy to combat viral infections by preserving CD8+ T cell survival. However, Helicobacter pylori exploits TRAF1 upregulation to inhibit apoptosis in gastric epithelial cells, facilitating its persistent colonization. This contrast highlights TRAF1's functional diversity across infections. This review summarizes the post-translational regulation of TRAF1, its dual roles in signaling pathways, and its contributions to immune-related and infectious diseases, aiming to clarify its mechanistic complexity within the existing biological framework."
+  },
+  {
+    "pmid": "43078791",
+    "title": "A Molecular Review of the T-Cell Receptor: CD3 Molecule Structure, Activation Pathways, and Clustering.",
+    "authors": [
+      "Buttigieg JP",
+      "Bright R"
+    ],
+    "journal": "Immunology",
+    "pubdate": "2026 Nov 24",
+    "doi": "10.1111/imm.70238",
+    "abstract": "The T-cell receptor (TCR)-CD3 complex couples antigen recognition to intracellular signalling and is central to adaptive immunity. However, how ligand-binding kinetics, mechanical forces and membrane organization collectively regulate TCR activation remains incompletely understood. Here, we critically evaluate competing models of TCR activation and discuss how receptor dwell time, membrane organization, and signalling microdomains govern TCR activation. We propose an integrative conceptual framework, termed the spatiotemporal kinetic integration model, in which TCR signalling emerges from the combined effects of ligand dwell time, membrane organization and CD3 phosphorylation dynamics. This review explains how the TCR heterodimer (\u03b1\u03b2 or \u03b3\u03b4) links with CD3\u03b3\u03b5, CD3\u03b4\u03b5, and CD3\u03b6\u03b6 dimers. It highlights how immunoreceptor tyrosine-based activation motifs (ITAMs) govern signal transduction. We explore key early signalling pathways, including Lck-driven phosphorylation, ZAP-70 recruitment, and activation of phospholipase C-\u03b31 (PLC-\u03b31), which leads to calcium release and gene activation. Additionally, we review new evidence on TCR clustering and membrane behaviour, considering how receptor movement (i.e., TCRs moving around a T cell) can affect interpretations of TCR arrangement. We discuss recent progress in high-resolution imaging and single-molecule methods and consider key challenges and future directions for studying T-cell activation at both the molecular and single-cell levels. A clearer understanding of these mechanisms will help explain how T cells integrate biochemical and mechanical information across spatial and temporal scales."
+  },
+  {
+    "pmid": "23994464",
+    "title": "Neutrophil cell surface receptors and their intracellular signal transduction pathways.",
+    "authors": [
+      "Futosi K",
+      "Fodor S",
+      "M\u00f3csai A"
+    ],
+    "journal": "International immunopharmacology",
+    "pubdate": "2013 Nov",
+    "doi": "10.1016/j.intimp.2013.06.034",
+    "abstract": "Neutrophils play a critical role in the host defense against bacterial and fungal infections, but their inappropriate activation also contributes to tissue damage during autoimmune and inflammatory diseases. Neutrophils express a large number of cell surface receptors for the recognition of pathogen invasion and the inflammatory environment. Those include G-protein-coupled chemokine and chemoattractant receptors, Fc-receptors, adhesion receptors such as selectins/selectin ligands and integrins, various cytokine receptors, as well as innate immune receptors such as Toll-like receptors and C-type lectins. The various cell surface receptors trigger very diverse signal transduction pathways including activation of heterotrimeric and monomeric G-proteins, receptor-induced and store-operated Ca(2+) signals, protein and lipid kinases, adapter proteins and cytoskeletal rearrangement. Here we provide an overview of the receptors involved in neutrophil activation and the intracellular signal transduction processes they trigger. This knowledge is crucial for understanding how neutrophils participate in antimicrobial host defense and inflammatory tissue damage and may also point to possible future targets of the pharmacological therapy of neutrophil-mediated autoimmune or inflammatory diseases."
+  },
+  {
+    "pmid": "24263067",
+    "title": "Reprint of Neutrophil cell surface receptors and their intracellular signal transduction pathways.",
+    "authors": [
+      "Futosi K",
+      "Fodor S",
+      "M\u00f3csai A"
+    ],
+    "journal": "International immunopharmacology",
+    "pubdate": "2013 Dec",
+    "doi": "10.1016/j.intimp.2013.11.010",
+    "abstract": "Neutrophils play a critical role in the host defense against bacterial and fungal infections, but their inappropriate activation also contributes to tissue damage during autoimmune and inflammatory diseases. Neutrophils express a large number of cell surface receptors for the recognition of pathogen invasion and the inflammatory environment. Those include G-protein-coupled chemokine and chemoattractant receptors, Fc-receptors, adhesion receptors such as selectins/selectin ligands and integrins, various cytokine receptors, as well as innate immune receptors such as Toll-like receptors and C-type lectins. The various cell surface receptors trigger very diverse signal transduction pathways including activation of heterotrimeric and monomeric G-proteins, receptor-induced and store-operated Ca(2+) signals, protein and lipid kinases, adapter proteins and cytoskeletal rearrangement. Here we provide an overview of the receptors involved in neutrophil activation and the intracellular signal transduction processes they trigger. This knowledge is crucial for understanding how neutrophils participate in antimicrobial host defense and inflammatory tissue damage and may also point to possible future targets of the pharmacological therapy of neutrophil-mediated autoimmune or inflammatory diseases."
+  },
+  {
+    "pmid": "37484024",
+    "title": "New hope for tumor immunotherapy: the macrophage-related \"do not eat me\" signaling pathway.",
+    "authors": [
+      "Deng H",
+      "Wang G",
+      "Zhao S",
+      "Tao Y",
+      "Zhang Z",
+      "Yang J",
+      "Lei Y"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "pubdate": "2023",
+    "doi": "10.3389/fphar.2023.1228962",
+    "abstract": "The \"do not eat me\" signaling pathway is extremely active in tumor cells, providing a means for these cells to elude macrophage phagocytosis and escape immune surveillance. Representative markers of this pathway, such as CD47 and CD24, are highly expressed in numerous tumors. The interaction of SIRP\u03b1 with CD47 reduces the accumulation of non-myosin \u2161A on the cell membrane. The combination of CD24 and Siglec10 ultimately leads to the recruitment of SHP-1 or SHP-2 to reduce signal transduction. Both of them weaken the ability of macrophages to engulf tumor cells. Blocking the mutual recognition between CD47-SIRP\u03b1 or CD24-Siglec10 using large molecular proteins or small molecular drugs represents a promising avenue for tumor immunotherapy. Doing so can inhibit signal transduction and enhance macrophage clearance rates of cancer cells. In this paper, we summarize the characteristics of the drugs that affect the \"do not eat me\" signaling pathway via classical large molecular proteins and small molecule drugs, which target the CD47-SIRP\u03b1 and CD24-Siglec10 signaling pathways, which target the CD47-SIRP\u03b1 and CD24-Siglec10 signaling pathways. We expect it will offer insight into the development of new drugs centered on blocking the \"do not eat me\" signaling pathway."
+  },
+  {
+    "pmid": "24627525",
+    "title": "The CD47-SIRP\u03b1 signalling system: its physiological roles and therapeutic application.",
+    "authors": [
+      "Murata Y",
+      "Kotani T",
+      "Ohnishi H",
+      "Matozaki T"
+    ],
+    "journal": "Journal of biochemistry",
+    "pubdate": "2014 Jun",
+    "doi": "10.1093/jb/mvu017",
+    "abstract": "Signal regulatory protein \u03b1 (SIRP\u03b1), also known as SHPS-1/BIT/ CD172a, is an immunoglobulin superfamily protein that binds to the protein tyrosine phosphatases SHP-1 and SHP-2 through its cytoplasmic region. CD47, another immunoglobulin superfamily protein, is a ligand for SIRP\u03b1, with the two proteins constituting a cell-cell communication system (the CD47-SIRP\u03b1 signalling system). SIRP\u03b1 is particularly abundant in the myeloid-lineage hematopoietic cells such as macrophages or dendritic cells (DCs), whereas CD47 is expressed ubiquitously. Interaction of CD47 (on red blood cells) with SIRP\u03b1 (on macrophages) is thought to prevent the phagocytosis by the latter cells of the former cells, determining the lifespan of red blood cells. Recent studies further indicate that this signalling system plays important roles in engraftment of hematopoietic stem cells as well as in tumour immune surveillance through regulation of the phagocytic activity of macrophages. In the immune system, the CD47-SIRP\u03b1 interaction is also important for the development of a subset of CD11c(+)DCs as well as organization of secondary lymphoid organs. Finally, the CD47-SIRP\u03b1 signalling system likely regulates bone homeostasis by osteoclast development. Newly emerged functions of the CD47-SIRP\u03b1 signalling system thus provide multiple therapeutic strategies for cancer, autoimmune diseases and bone disorders."
+  },
+  {
+    "pmid": "19144521",
+    "title": "Functions and molecular mechanisms of the CD47-SIRPalpha signalling pathway.",
+    "authors": [
+      "Matozaki T",
+      "Murata Y",
+      "Okazawa H",
+      "Ohnishi H"
+    ],
+    "journal": "Trends in cell biology",
+    "pubdate": "2009 Feb",
+    "doi": "10.1016/j.tcb.2008.12.001",
+    "abstract": "Signal regulatory protein (SIRP)alpha, also known as SHPS-1 or SIRPA, is a transmembrane protein that binds to the protein tyrosine phosphatases SHP-1 and SHP-2 through its cytoplasmic region and is predominantly expressed in neurons, dendritic cells and macrophages. CD47, a widely expressed transmembrane protein, is a ligand for SIRPalpha, with the two proteins constituting a cell-cell communication system. The interaction of SIRPalpha with CD47 is important for the regulation of migration and phagocytosis. Recent studies have implicated the CD47-SIRPalpha signalling pathway in immune homeostasis and in regulation of neuronal networks. Advances in the structural and functional analyses of the CD47-SIRPalpha signalling pathway now provide exciting hints of the therapeutic benefits of manipulating this signalling system in autoimmune diseases and neurological disorders."
+  },
+  {
+    "pmid": "42621875",
+    "title": "The CD47 signaling axis regulates the formation and vulnerability of atherosclerotic plaques: mechanism analysis and targeting strategies.",
+    "authors": [
+      "Bai L",
+      "Xu B",
+      "Chen Y",
+      "Fu D",
+      "Wang L",
+      "Ma D"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2026",
+    "doi": "10.3389/fimmu.2026.1850727",
+    "abstract": "CD47-centered signaling, involving the functionally distinct CD47-SIRP\u03b1 and TSP-1-CD47 axes, has been increasingly implicated in the regulation of vascular inflammation, cellular clearance, and atherosclerotic plaque remodeling. This review examines these signaling pathways within two interrelated pathological dimensions: plaque formation and plaque vulnerability. During plaque formation, TSP-1-CD47 signaling may contribute to endothelial dysfunction, leukocyte recruitment, vascular smooth muscle cell phenotypic modulation, and macrophage foam cell formation. In particular, atherosclerosis-specific experimental evidence supports a TSP-1-CD47-Nox1-dependent mechanism that promotes receptor-independent native low-density lipoprotein uptake through macrophage macropinocytosis. During plaque progression, the CD47-SIRP\u03b1 axis functions primarily as an inhibitory phagocytic checkpoint. Engagement of macrophage SIRP\u03b1 recruits SHP-1/2-dependent inhibitory signaling, suppresses cytoskeletal rearrangement, and impairs efferocytosis of apoptotic cells and lipid-rich cellular remnants, thereby contributing to secondary necrosis, necrotic core expansion, and persistent inflammation. In contrast, proposed effects of CD47-centered signaling on macrophage polarization, autophagy, and angiogenic responses are more context-dependent and are supported largely by indirect evidence derived from oncology, ischemic injury, wound-healing, metabolic disease, or in vitro models. To clarify these mechanistic boundaries, we classify the available evidence according to its source and directness, distinguishing atherosclerosis-specific findings from related vascular evidence and hypothesis-generating observations. Finally, we review current CD47-targeted therapeutic strategies and their translational limitations, including anemia, thrombocytopenia, off-target phagocytosis, uncertain effects on vascular repair, and the lack of cardiovascular clinical evidence. Although plaque-targeted delivery and cell-selective modulation may improve therapeutic specificity, the efficacy and long-term safety of CD47-targeted interventions in human atherosclerotic cardiovascular disease remain unproven. Finally, we address key translational bottlenecks-including systemic hematological toxicities like anemia-and discuss how plaque-specific biomimetic nano-delivery systems represent the mandatory path forward to safely realize the therapeutic potential of CD47-targeted interventions in clinical cardiology."
+  }
+]

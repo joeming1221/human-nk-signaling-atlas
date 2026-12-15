@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>人源免疫细胞受体与胞内信号模体学习图谱（NK 主干）</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand">
+        <div class="brand-badges">
+          <span class="badge badge-human">仅人源 · Homo sapiens</span>
+          <span class="badge badge-pubmed">PubMed / PMC OA 文献核验</span>
+        </div>
+        <h1 id="app-title">人源免疫细胞受体与胞内信号模体学习图谱</h1>
+        <p class="subtitle">以 NK 细胞为主干，用 8 类胞内信号模体（酪氨酸 + 非酪氨酸双轨）串联 NK / T / B / 髓系免疫受体与信号通路</p>
+      </div>
+      <div class="search-box">
+        <input
+          type="search"
+          id="global-search"
+          placeholder="搜索受体、配体、模体或 PMID（如 TIGIT、DAP10、35757695）..."
+          aria-label="搜索受体、配体、模体或 PMID"
+        />
+        <button type="button" id="btn-clear-search" class="btn-ghost" title="清空搜索">清空</button>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist" aria-label="主视图切换">
+      <button type="button" class="nav-tab active" data-view="explorer" role="tab" aria-selected="true">
+        <span class="tab-num">①</span> 受体与模体探索
+      </button>
+      <button type="button" class="nav-tab" data-view="pathway" role="tab" aria-selected="false">
+        <span class="tab-num">②</span> NK 信号通路与整合
+      </button>
+      <button type="button" class="nav-tab" data-view="matrix" role="tab" aria-selected="false">
+        <span class="tab-num">③</span> 跨细胞模体对照矩阵
+      </button>
+      <button type="button" class="nav-tab" data-view="references" role="tab" aria-selected="false">
+        <span class="tab-num">④</span> PubMed 文献证据库
+      </button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- VIEW 1: EXPLORER -->
+    <section id="view-explorer" class="view-section active">
+      <div class="explorer-layout">
+        <aside class="filter-rail">
+          <div class="rail-header">
+            <h2>多维筛选</h2>
+            <button type="button" id="btn-reset-filters" class="btn-link">重置筛选</button>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title-row">
+              <h3>免疫细胞谱系</h3>
+              <button type="button" id="btn-select-all-lineages" class="btn-mini">全选四谱系</button>
+            </div>
+            <label class="check-item"><input type="checkbox" name="lineage" value="nk" checked /> <span>人源 NK 细胞（主干）</span></label>
+            <label class="check-item"><input type="checkbox" name="lineage" value="t" /> <span>人源 T 细胞（映射）</span></label>
+            <label class="check-item"><input type="checkbox" name="lineage" value="b" /> <span>人源 B 细胞（映射）</span></label>
+            <label class="check-item"><input type="checkbox" name="lineage" value="myeloid" /> <span>人源髓系细胞（映射）</span></label>
+          </div>
+
+          <div class="filter-group">
+            <h3>模体生化体系</h3>
+            <div class="segmented" id="filter-system">
+              <button type="button" class="seg-btn active" data-system="all">全部</button>
+              <button type="button" class="seg-btn" data-system="tyrosine">酪氨酸</button>
+              <button type="button" class="seg-btn" data-system="non_tyrosine">非酪氨酸</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>受体功能方向</h3>
+            <div class="pill-wrap" id="filter-role">
+              <button type="button" class="pill active" data-role="all">全部</button>
+              <button type="button" class="pill role-activating" data-role="activating">激活型</button>
+              <button type="button" class="pill role-costimulatory" data-role="costimulatory">共刺激型</button>
+              <button type="button" class="pill role-switch" data-role="switch">双向开关型</button>
+              <button type="button" class="pill role-inhibitory" data-role="inhibitory">抑制型</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>胞内信号模体（多对多）</h3>
+            <div class="pill-wrap" id="filter-motif"></div>
+          </div>
+
+          <div class="filter-group">
+            <h3>主区卡片分组</h3>
+            <div class="segmented" id="group-by-toggle">
+              <button type="button" class="seg-btn active" data-group="motif">按模体分组</button>
+              <button type="button" class="seg-btn" data-group="role">按功能分组</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="explorer-canvas">
+          <div class="canvas-toolbar">
+            <div id="explorer-stats" class="stats-bar"></div>
+            <div class="legend-inline">
+              <span class="dot dot-activating"></span>激活
+              <span class="dot dot-costimulatory"></span>共刺激
+              <span class="dot dot-switch"></span>开关
+              <span class="dot dot-inhibitory"></span>抑制
+            </div>
+          </div>
+          <div id="receptor-groups-container" class="groups-container"></div>
+        </div>
+
+        <aside class="inspector-panel" id="explorer-inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- VIEW 2: PATHWAY & INTEGRATION -->
+    <section id="view-pathway" class="view-section">
+      <div class="pathway-subbar">
+        <div class="subtab-group" id="pathway-subtabs">
+          <button type="button" class="subtab-btn active" data-diagram="tyrosine_integration">
+            页签 A：酪氨酸模体激活协同 &amp; 抑制截断主图
+          </button>
+          <button type="button" class="subtab-btn" data-diagram="non_tyrosine_branches">
+            页签 B：非酪氨酸类模体信号分支图（TRAF / TIR）
+          </button>
+        </div>
+        <button type="button" id="btn-clear-pathway-selection" class="btn-ghost">清除节点高亮</button>
+      </div>
+
+      <div class="pathway-layout">
+        <div class="pathway-stage">
+          <div class="pathway-head">
+            <h2 id="pathway-title"></h2>
+            <p id="pathway-subtitle" class="muted"></p>
+          </div>
+          <div class="svg-legend">
+            <span><i class="line-sample line-act"></i> 激活 / 招募 / 调控（实线箭头）</span>
+            <span><i class="line-sample line-inh"></i> 抑制 / 截断（虚线平头 T-bar）</span>
+            <span class="muted">提示：点击任意节点高亮完整上下游因果链，并在右侧查看机理与 PubMed 证据</span>
+          </div>
+          <div id="pathway-svg-wrap" class="svg-wrap"></div>
+
+          <div class="integration-modules-wrap">
+            <h3>人源 NK 信号整合与稳态教育/授权专题</h3>
+            <div id="integration-modules-list" class="modules-grid"></div>
+          </div>
+        </div>
+
+        <aside class="inspector-panel" id="pathway-inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- VIEW 3: CROSS-LINEAGE MATRIX -->
+    <section id="view-matrix" class="view-section">
+      <div class="matrix-layout">
+        <div class="matrix-stage">
+          <div class="section-head">
+            <h2>跨免疫细胞胞内模体对照矩阵（仅人源）</h2>
+            <p class="muted">行按胞内模体生化家族独立建模（与激活/抑制方向解耦，多模体受体将在对应行同步标注）；点击任意模体名或受体胶囊可在右侧查看完整机理与 PubMed 文献。</p>
+          </div>
+          <div class="table-scroll">
+            <table class="matrix-table" id="cross-lineage-table">
+              <thead>
+                <tr>
+                  <th>胞内模体 &amp; 文献核实保守特征</th>
+                  <th>人源 NK 细胞（主干）</th>
+                  <th>人源 T 细胞</th>
+                  <th>人源 B 细胞</th>
+                  <th>人源髓系细胞</th>
+                </tr>
+              </thead>
+              <tbody id="cross-lineage-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="inspector-panel" id="matrix-inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- VIEW 4: PUBMED REFERENCES -->
+    <section id="view-references" class="view-section">
+      <div class="refs-stage">
+        <div class="refs-toolbar">
+          <div>
+            <h2>PubMed 文献证据库</h2>
+            <p id="refs-summary" class="muted"></p>
+          </div>
+          <div class="refs-controls">
+            <div class="segmented" id="refs-source-filter">
+              <button type="button" class="seg-btn active" data-source="all">全部来源</button>
+              <button type="button" class="seg-btn" data-source="pmc_oa_fulltext">PMC OA 全文</button>
+              <button type="button" class="seg-btn" data-source="abstract">PubMed 摘要</button>
+            </div>
+            <input type="search" id="refs-search" placeholder="过滤 PMID、期刊、标题或主题..." />
+          </div>
+        </div>
+        <div id="refs-list" class="refs-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p id="license-notice">
+      本图谱文献数据源自 NCBI PubMed / PMC Open Access 子集。请查阅
+      <a href="https://pubmed.ncbi.nlm.nih.gov/disclaimer/" target="_blank" rel="noopener noreferrer">NCBI PubMed 免责声明</a>
+      与
+      <a href="https://www.ncbi.nlm.nih.gov/home/about/policies/" target="_blank" rel="noopener noreferrer">NCBI 使用政策</a>，并在进一步使用或转发时核查单篇论文的独立版权与许可限制。
+    </p>
+  </footer>
+
+  <script src="../data/atlas_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
