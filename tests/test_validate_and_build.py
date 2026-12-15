@@ -354,6 +354,44 @@ class TestValidateAndBuild(unittest.TestCase):
         self.assertTrue(js_text.startswith("window.ATLAS_DATA = "))
         self.assertTrue(js_text.rstrip().endswith(";"))
 
+    def test_production_atlas_data_passes_all_constraints(self) -> None:
+        import validate_and_build as vb
+
+        atlas_path = ROOT / "data" / "atlas_data.json"
+        js_path = ROOT / "data" / "atlas_data.js"
+        data = json.loads(atlas_path.read_text(encoding="utf-8"))
+        cached_pmids = vb.load_pubmed_cache(ROOT / "data" / "pubmed_cache")
+
+        errors = vb.validate_atlas_data(data, cached_pmids)
+        self.assertEqual(errors, [], f"Production validation errors: {errors}")
+
+        receptors = data["receptors"]
+        self.assertGreaterEqual(len(receptors), 30)
+        self.assertLessEqual(len(receptors), 45)
+
+        systems = {m["system"] for m in data["motifs"]}
+        self.assertEqual(systems, {"tyrosine", "non_tyrosine"})
+        self.assertTrue(any(len(r["motif_ids"]) >= 2 for r in receptors))
+
+        counts = {}
+        for r in receptors:
+            counts[r["lineage"]] = counts.get(r["lineage"], 0) + 1
+        self.assertEqual(set(counts.keys()), {"nk", "t", "b", "myeloid"})
+        self.assertGreater(counts["nk"], counts["t"])
+        self.assertGreater(counts["nk"], counts["b"])
+        self.assertGreater(counts["nk"], counts["myeloid"])
+
+        self.assertIn("tyrosine_integration", data["pathways"])
+        self.assertIn("non_tyrosine_branches", data["pathways"])
+        self.assertGreater(len(data["pathways"]["tyrosine_integration"]["edges"]), 5)
+        self.assertGreater(len(data["pathways"]["non_tyrosine_branches"]["edges"]), 4)
+
+        cats = {m["category"] for m in data["integration_modules"]}
+        self.assertEqual(cats, {"acute_integration", "education_licensing"})
+
+        js_text = js_path.read_text(encoding="utf-8")
+        self.assertTrue(js_text.startswith("window.ATLAS_DATA = "))
+
 
 if __name__ == "__main__":
     unittest.main()
