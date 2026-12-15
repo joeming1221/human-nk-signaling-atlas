@@ -120,14 +120,13 @@ class TestAtlasFrontend(unittest.TestCase):
 
         bw_m = re.search(r"const\s+boxW\s*=\s*(\d+)", js)
         bh_m = re.search(r"const\s+boxH\s*=\s*(\d+)", js)
-        vb_m = re.search(r'viewBox="0 0 (\d+) (\d+)"', js)
         self.assertIsNotNone(bw_m)
         self.assertIsNotNone(bh_m)
-        self.assertIsNotNone(vb_m)
         box_w, box_h = int(bw_m.group(1)), int(bh_m.group(1))
-        vb_w, vb_h = int(vb_m.group(1)), int(vb_m.group(2))
+        vb_dims = {"tyrosine_integration": (1320, 840), "non_tyrosine_branches": (1320, 620)}
 
         for diag_id, diag in data["pathways"].items():
+            vb_w, vb_h = vb_dims[diag_id]
             nodes = diag["nodes"]
             for n in nodes:
                 self.assertGreaterEqual(n["x"] - box_w / 2, 4, f"{diag_id}:{n['id']} clips left edge")

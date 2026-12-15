@@ -60,26 +60,29 @@
     },
     {
       "id": "YxxM",
-      "name": "YxxM / YMNM",
+      "name": "YINM / YMNM (YxxM)",
       "chinese_name": "PI3K–Grb2 结合酪氨酸模体",
       "system": "tyrosine",
-      "consensus_sequence": "YxxM（DAP10）/ YMNM（CD28 近膜端）",
-      "trigger_mechanism": "不依赖 ITAM 与 Syk/ZAP-70；酪氨酸磷酸化后直接作为停靠位点招募 I 类 PI3K 调节亚基 p85 与接头蛋白 Grb2（CD28 亦可结合 GADS）。",
+      "consensus_sequence": "YINM（人 DAP10）/ YMNM（人 CD28 近膜端）",
+      "trigger_mechanism": "不依赖 ITAM、Syk/ZAP-70 与 LAT/NTAL；由 Src 家族激酶磷酸化酪氨酸后直接招募 I 类 PI3K 调节亚基 p85 与接头蛋白 Grb2（CD28 亦可结合 GADS）。",
       "proximal_effectors": [
-        "PI3K (p85 亚基)",
-        "Grb2–Vav1",
+        "PI3K (p85 亚基) → Akt",
+        "Grb2 → SLP-76 (Y128) → Vav1",
         "GADS（CD28）"
       ],
-      "pathway_summary": "在人源 NK 细胞中，DAP10 必须同时结合 p85-PI3K 与 Grb2–Vav1 中间体，才能触发完整钙内流、EVL/WASP/VASP 介导的 F-actin 聚合、PLCγ2、JNK 与细胞毒杀伤。",
+      "pathway_summary": "在人源 NK 细胞中，DAP10 经 YINM 同时触发两路协作：① 优先磷酸化上游支架 SLP-76 的 Tyr128（与 2B4 磷酸化的 Tyr113 互补整合）以充分激活核心检查点 Vav1 冲破 c-Cbl 抑制，进而激活 PLC-γ2、钙流与 EVL/F-actin；② 经 p85 驱动 PI3K–Akt 与 Vav1 协同完成 NF-κB p65 分步磷酸化。",
       "cross_lineage_notes": {
-        "nk": "人源 NKG2D 仅与同源二聚体接头 DAP10 偶联（不偶联 DAP12），经 YxxM 驱动杀伤与细胞因子产生。",
+        "nk": "人源 NKG2D 专一偶联 DAP10（不偶联 DAP12），不依赖 LAT/NTAL，经 YINM 走 SLP-76(Y128)→Vav1 + PI3K-Akt 双轴。",
         "t": "CD28 近膜端 YMNM 模体招募 p85α-PI3K、Grb2 与 GADS，提供防止 T 细胞无能的关键共刺激信号。",
         "b": "CD19 经 Lyn 磷酸化激活 PI3K 产生 PIP3 募集 BLNK/PLCγ/BTK（具体残基编号当前已检索文献未明文详述）。",
         "myeloid": "DAP10 协助巨噬/破骨细胞 TREM2–DAP12 复合物招募 PI3K，并受 SHIP-1 负调控。"
       },
       "pmids": [
-        "32075046",
+        "23396805",
+        "27221592",
+        "22786724",
         "16582911",
+        "32075046",
         "31235500",
         "30405612",
         "20484116",
@@ -245,25 +248,29 @@
       "pathway_node_ids": [
         "n_itam_rec",
         "n_itam_syk",
-        "n_lat_slp",
-        "n_vav_pi3k",
+        "n_lat_ntal",
+        "n_slp76",
+        "n_vav1",
+        "n_plcg",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "IgG Fc 交联 CD16",
-        "Src 家族激酶磷酸化 CD3ζ/FcRγ ITAM",
-        "招募激活 Syk 与 ZAP-70",
-        "磷酸化 LAT、SLP-76、PI3K、PLCγ、Vav、Grb2"
+        "Src 家族激酶磷酸化 CD3ζ/FcRγ ITAM 招募 Syk/ZAP-70",
+        "同时磷酸化 LAT/NTAL 与 SLP-76 双位点（Tyr113 + Tyr128）",
+        "充分激活 Vav1 与 PLC-γ1/2 触发 Ca²⁺ 动员与 ADCC（静息 NK 唯一可单受体激发杀伤）"
       ],
       "downstream_effects": "强效触发抗体依赖性细胞介导的细胞毒作用（ADCC）、脱颗粒杀伤与 IFN-γ/TNF-α 分泌",
-      "cross_lineage_comparison": "与人源 T 细胞 TCR/CD3 共用 CD3ζ ITAM 与 ZAP-70 信号语法，与髓系 FcR 共用 FcRγ ITAM",
+      "cross_lineage_comparison": "与人源 T 细胞 TCR/CD3 共用 CD3ζ ITAM 与双位点 SLP-76 磷酸化机制，区别于静息 NK 非 ITAM 受体需配对互补",
       "pmids": [
         "35757695",
         "38411263",
-        "32075046"
+        "22786724",
+        "23396805",
+        "16150947"
       ],
-      "evidence_summary": "PMC OA 综述 35757695 明文确认人源 CD16 偶联 CD3ζ/FcRγ ITAM，经 Src→Syk/ZAP-70 激活 LAT/SLP-76/PI3K/PLCγ/Vav 级联。"
+      "evidence_summary": "35757695 确认 CD16 偶联 CD3ζ/FcRγ ITAM；16150947、22786724 与 23396805 证实静息人 NK 中仅 CD16 可单独磷酸化 SLP-76 双位点（Y113+Y128）直接驱动杀伤。"
     },
     {
       "id": "nk_nkp46",
@@ -285,16 +292,17 @@
       "pathway_node_ids": [
         "n_itam_rec",
         "n_itam_syk",
-        "n_lat_slp",
-        "n_vav_pi3k",
+        "n_lat_ntal",
+        "n_slp76",
+        "n_plcg",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "识别异常靶细胞配体",
-        "Src 激酶磷酸化 CD3ζ/FcRγ ITAM",
-        "招募 Syk/ZAP-70",
-        "下游 LAT/SLP-76/PLCγ/PI3K/Vav 活化"
+        "Src 激酶磷酸化 CD3ζ/FcRγ ITAM 招募 Syk/ZAP-70",
+        "磷酸化 LAT/NTAL 与 SLP-76",
+        "激活 PLC-γ1/2、PI3K 与 Vav2/Vav3 级联（静息 NK 中可与多类非 ITAM 受体协同）"
       ],
       "downstream_effects": "介导人源 NK 细胞天然细胞毒杀伤与抗肿瘤/抗病毒细胞因子释放",
       "cross_lineage_comparison": "与 T 细胞 TCR/CD3、B 细胞 BCR 遵循同一双磷酸化 ITAM → 串联 SH2 激酶（Syk/ZAP-70）范式",
@@ -326,16 +334,17 @@
       "pathway_node_ids": [
         "n_itam_rec",
         "n_itam_syk",
-        "n_lat_slp",
-        "n_vav_pi3k",
+        "n_lat_ntal",
+        "n_slp76",
+        "n_plcg",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "配体结合触发受体聚集",
-        "CD3ζ/FcRγ ITAM 酪氨酸磷酸化",
-        "招募 Syk/ZAP-70",
-        "触发 LAT/SLP-76/PLCγ/PI3K/Vav 级联"
+        "CD3ζ/FcRγ ITAM 磷酸化招募 Syk/ZAP-70",
+        "磷酸化 LAT/NTAL 与 SLP-76",
+        "激活 PLC-γ1/2、PI3K 与 Vav2/Vav3"
       ],
       "downstream_effects": "触发人源 NK 对肿瘤与靶细胞的杀伤并分泌促炎细胞因子",
       "cross_lineage_comparison": "与 CD16、NKp46 共用同一 CD3ζ/FcRγ ITAM 接头模块",
@@ -367,16 +376,17 @@
       "pathway_node_ids": [
         "n_itam_rec",
         "n_itam_syk",
-        "n_lat_slp",
-        "n_vav_pi3k",
+        "n_lat_ntal",
+        "n_slp76",
+        "n_plcg",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "配体结合",
-        "DAP12 胞内 ITAM 由 Src 激酶磷酸化",
-        "招募激活 Syk/ZAP-70",
-        "激活 LAT/SLP-76/PLCγ/PI3K/Vav"
+        "DAP12 胞内 ITAM 由 Src 激酶磷酸化招募 Syk/ZAP-70",
+        "磷酸化 LAT/NTAL 与 SLP-76",
+        "激活 PLC-γ1/2、PI3K 与 Vav2/Vav3"
       ],
       "downstream_effects": "驱动人源 NK 细胞杀伤肿瘤与异常靶细胞",
       "cross_lineage_comparison": "与髓系细胞 TREM2 共享完全相同的 DAP12 ITAM 接头蛋白模块",
@@ -410,16 +420,17 @@
       "pathway_node_ids": [
         "n_itam_rec",
         "n_itam_syk",
-        "n_lat_slp",
-        "n_vav_pi3k",
+        "n_lat_ntal",
+        "n_slp76",
+        "n_plcg",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "识别特定 HLA-I 配体",
-        "经 DAP12 ITAM 酪氨酸磷酸化",
-        "招募 Syk/ZAP-70",
-        "激活下游杀伤与因子级联"
+        "经 DAP12 ITAM 磷酸化招募 Syk/ZAP-70",
+        "磷酸化 LAT/NTAL 与 SLP-76",
+        "激活 PLC-γ1/2、PI3K 与下游杀伤/因子级联"
       ],
       "downstream_effects": "与抑制性 KIR-L 构成 HLA-I 配对正反调控，触发 NK 抗肿瘤与抗病毒活性",
       "cross_lineage_comparison": "与髓系 DAP12 偶联激活受体（如 TREM2）共享 DAP12 ITAM 模块",
@@ -452,14 +463,15 @@
       "pathway_node_ids": [
         "n_itam_rec",
         "n_itam_syk",
-        "n_lat_slp",
+        "n_lat_ntal",
+        "n_plcg",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "结合 HLA-E",
         "跨膜正电残基偶联的 DAP12 ITAM 磷酸化",
-        "激活 Syk/ZAP-70 与 MEK–MAPK 级联"
+        "激活 Syk/ZAP-70、LAT/NTAL 与 MEK–MAPK 级联"
       ],
       "downstream_effects": "触发 NK 效应功能与细胞因子分泌，并驱动人适应性 NK 细胞扩增与记忆样特征",
       "cross_lineage_comparison": "与 CD94/NKG2A 构成经典的 HLA-E 配对正反受体（正：DAP12 ITAM；负：NKG2A ITIM）",
@@ -493,7 +505,6 @@
       "pathway_node_ids": [
         "n_hemitam_rec",
         "n_hemitam_syk",
-        "n_vav_pi3k",
         "n_cytotox",
         "n_cytokine"
       ],
@@ -532,7 +543,6 @@
       "pathway_node_ids": [
         "n_hemitam_rec",
         "n_hemitam_syk",
-        "n_lat_slp",
         "n_cytotox",
         "n_cytokine"
       ],
@@ -569,28 +579,33 @@
       "pathway_node_ids": [
         "n_nkg2d",
         "n_dap10_yinm",
-        "n_vav_pi3k",
-        "n_lat_slp",
+        "n_slp76",
+        "n_pi3k_akt",
+        "n_vav1",
+        "n_plcg",
+        "n_actin_nfkb",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
-        "识别 MICA/MICB/ULBPs",
-        "DAP10 胞内 YxxM 模体磷酸化",
-        "同时招募 p85-PI3K 与 Grb2–Vav1 中间体",
-        "招募 EVL–WASP–VASP 促 F-actin 聚合，并激活 PLCγ2、钙内流与 JNK"
+        "识别 MICA/MICB/ULBPs（不依赖 Syk/ZAP-70/LAT/NTAL）",
+        "SFKs 磷酸化 DAP10 胞内 YINM，同时招募 p85-PI3K 与 Grb2",
+        "上游支架：优先磷酸化 SLP-76 Tyr128（与 2B4 磷酸化的 Tyr113 互补结合激活 Vav1 突破 c-Cbl）",
+        "下游执行：Vav1 激活 PLC-γ2（钙流）与 EVL–WASP–VASP（F-actin），并协同 PI3K–Akt 完成 NF-κB p65 分步磷酸化"
       ],
-      "downstream_effects": "强效驱动细胞毒突触肌动蛋白重排、穿孔素/颗粒酶释放以及 TNF-α、IFN-γ 分泌",
-      "cross_lineage_comparison": "不依赖 ITAM/Syk，而是与人 T 细胞 CD28 (YMNM) 共用 PI3K + Grb2 双招募 YxxM 语法",
+      "downstream_effects": "与 2B4 等配对协同驱动颗粒极化、穿孔素/颗粒酶脱颗粒以及 TNF-α、IFN-γ 分泌",
+      "cross_lineage_comparison": "不依赖 ITAM/LAT，而是与人 T 细胞 CD28 (YMNM) 共用 PI3K + Grb2 双招募 YINM/YMNM 语法",
       "pmids": [
         "35757695",
+        "23396805",
+        "22786724",
+        "20189481",
+        "27221592",
         "16582911",
         "32075046",
-        "31235500",
-        "18425106",
-        "30778167"
+        "31235500"
       ],
-      "evidence_summary": "35757695 确认人 NKG2D 专一偶联 DAP10；16582911 证明人 NK 需 DAP10 同时结合 p85 与 Grb2–Vav1 才具完整杀伤与钙流；31235500 与 32075046 补全 EVL/F-actin 与 PLCγ2/JNK 下游。"
+      "evidence_summary": "23396805 与 22786724 确认人 NKG2D–DAP10 (YINM) 独立于 LAT/NTAL、优先磷酸化 SLP-76 Tyr128 激活 Vav1；20189481 与 27221592 证实其下游需突破 c-Cbl 激活 PLC-γ2 并借 PI3K-Akt 协同磷酸化 NF-κB p65。"
     },
     {
       "id": "nk_cd226",
@@ -615,26 +630,28 @@
       "pathway_node_ids": [
         "n_cd226",
         "n_itt_grb2",
-        "n_vav_pi3k",
-        "n_lat_slp",
+        "n_vav1",
+        "n_pi3k_akt",
+        "n_plcg",
+        "n_actin_nfkb",
         "n_cytotox",
         "n_cytokine"
       ],
       "signaling_steps": [
         "竞争结合 CD155/CD112",
-        "Src 激酶磷酸化胞内 ITT-like 模体",
-        "结合接头 Grb2",
-        "激活 Vav1、PI3K、PLC-γ1 及 Erk、Akt 与钙内流"
+        "Src 激酶磷酸化胞内 ITT-like 模体结合 Grb2",
+        "在 Vav1 与 PI3K–Akt 层面与 2B4 协同（激活 PLC-γ1、Erk、Akt 与 NF-κB p65 分步磷酸化）"
       ],
       "downstream_effects": "促进肌动蛋白聚合、颗粒极化、肿瘤/病毒靶细胞杀伤与细胞因子产生",
       "cross_lineage_comparison": "与抑制受体 TIGIT 不仅在胞外竞争配体 CD155，更在胞内共用 ITT-like→Grb2 结构却走向完全相反的正负下游",
       "pmids": [
         "26552706",
+        "27221592",
         "25743219",
         "32117298",
         "31143186"
       ],
-      "evidence_summary": "26552706 完整解析 DNAM-1 经 Src→ITT-like→Grb2→Vav1/PI3K/PLC-γ1→Erk/Akt/钙流促进肌动蛋白聚合与颗粒极化。"
+      "evidence_summary": "26552706 解析 DNAM-1 经 Src→ITT-like→Grb2→Vav1/PI3K/PLC-γ1；27221592 进一步证实其与 2B4 在 Vav1 及 PI3K-Akt→p65 层面协同激活 NF-κB。"
     },
     {
       "id": "nk_cd244",
@@ -656,24 +673,31 @@
       "pathway_node_ids": [
         "n_cd244",
         "n_itsm_sap",
-        "n_vav_pi3k",
-        "n_cytotox"
+        "n_slp76",
+        "n_vav1",
+        "n_plcg",
+        "n_actin_nfkb",
+        "n_cytotox",
+        "n_cytokine"
       ],
       "signaling_steps": [
-        "结合 CD48 后由 Fyn/Csk 磷酸化胞内 ITSM",
-        "正常表达 SAP 时结合全部 4 个 ITSM 并招募 Fyn 促激活（第 1 个 ITSM 即可驱动激活）",
-        "缺乏功能性 SAP（如人 XLP 患者）时第 3 个 ITSM 招募 SHP-1、SHP-2、SHIP 与 Csk 转为强抑制"
+        "结合 CD48 后由 Fyn/SFKs 磷酸化 4 个胞内 ITSM",
+        "正常表达 SAP 时招募 Fyn 并屏蔽磷酸酶，优先磷酸化上游支架 SLP-76 Tyr113",
+        "与 NKG2D (Tyr128) 互补整合激活核心检查点 Vav1 冲破 c-Cbl，驱动 PLC-γ2、ERK/p38 与 NF-κB p65",
+        "缺乏功能性 SAP（人 XLP1 患者）时第 3 个 ITSM 招募 SHP-1/SHP-2/SHIP/Csk 转为强抑制"
       ],
-      "downstream_effects": "生理状态下与其他激活受体协同增强 NK 细胞毒杀伤；SAP 缺失时反转为抑制信号导致抗病毒（如 EBV）缺陷",
+      "downstream_effects": "生理状态下与 NKG2D/CD226 协同激发杀伤与细胞因子分泌；SAP 缺失时反转为抑制信号导致抗病毒（如 EBV）缺陷",
       "cross_lineage_comparison": "与 T/B 细胞 SLAM 家族共用 ITSM–SAP–Fyn 开关机制，揭示同一受体如何因胞内适配体不同翻转极性",
       "pmids": [
         "15713798",
+        "22786724",
+        "20189481",
+        "23396805",
+        "27221592",
         "17215871",
-        "18425106",
-        "32117298",
-        "35408889"
+        "18425106"
       ],
-      "evidence_summary": "15713798 精准定位 2B4 的 4 个 ITSM、SAP 阻断 SHP-1/2/SHIP/Csk 结合与招募 Fyn 的机制，并联系人类 XLP 患者表型。"
+      "evidence_summary": "15713798 定位 2B4 4 个 ITSM 与 SAP/Fyn 机制；22786724、20189481 与 23396805 证实 2B4 优先磷酸化 SLP-76 Tyr113 与 NKG2D (Tyr128) 互补激活 Vav1→PLC-γ2；27221592 证实 XLP1 中 Vav1/NF-κB 协同失灵。"
     },
     {
       "id": "nk_ntba",
@@ -695,12 +719,13 @@
       "pathway_node_ids": [
         "n_cd244",
         "n_itsm_sap",
-        "n_vav_pi3k",
+        "n_slp76",
+        "n_vav1",
         "n_cytotox"
       ],
       "signaling_steps": [
         "同源结合触发 SFKs 磷酸化 ITSM",
-        "结合 SAP 传导共刺激信号（缺乏 SAP 时倾向抑制）"
+        "结合 SAP 传导共刺激信号（缺乏 SAP 时在 XLP 患者 NK 中转为抑制）"
       ],
       "downstream_effects": "与其他 NK 激活受体组合协同增强细胞毒杀伤与免疫突触活化",
       "cross_lineage_comparison": "典型同源结合 SLAM 家族成员，横跨人源 NK、T 与 B 细胞",
@@ -733,25 +758,29 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_crk_inh",
-        "n_vav_pi3k"
+        "n_vav1",
+        "n_lat_ntal",
+        "n_plcg",
+        "n_crk_inh"
       ],
       "signaling_steps": [
         "结合靶细胞自身 HLA-I",
-        "SFKs 磷酸化胞内 ITIM",
-        "招募蛋白酪氨酸磷酸酶 SHP-1/SHP-2",
-        "SHP-1 去磷酸化 Vav1，同时经 c-Abl 磷酸化失活接头 Crk"
+        "SFKs 磷酸化胞内 ITIM 招募 SHP-1/SHP-2",
+        "SHP-1 直接去磷酸化 Vav1、LAT (Tyr132) 及 PLC-γ1/2（同时上调 c-Cbl/Cbl-b 泛素化降解 LAT）",
+        "同步诱导 c-Abl 磷酸化接头 Crk 促其解离 C3G，主动拆解杀伤突触"
       ],
       "downstream_effects": "急性阻断健康自身细胞被误杀并拆解杀伤突触；稳态发育期参与 NK 细胞教育/授权（licensing）",
       "cross_lineage_comparison": "与激活性 KIR-S 构成经典 HLA-I 配对受体，与 B 细胞 CD22、髓系 SIRPα 共用 ITIM→SHP-1 抑制核心",
       "pmids": [
+        "12917349",
+        "18835194",
+        "27221712",
+        "28042374",
         "32117298",
         "33013909",
-        "30778167",
-        "23516982",
-        "36742337"
+        "23516982"
       ],
-      "evidence_summary": "32117298、33013909 与 23516982 共同确认人 KIR-L 识别 HLA-C/B/A，经 ITIM→SHP-1 去磷酸化 Vav1 及 c-Abl 磷酸化 Crk 实现抑制并驱动 NK 教育。"
+      "evidence_summary": "12917349 与 27221712/28042374 确立 SHP-1 直接去磷酸化 Vav1、LAT(Y132) 与 PLC-γ1/2 并伴随 Cbl 降解 LAT；18835194 阐明 c-Abl 磷酸化 Crk 解离 C3G。"
     },
     {
       "id": "nk_nkg2a",
@@ -775,24 +804,25 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_crk_inh",
-        "n_vav_pi3k"
+        "n_vav1",
+        "n_crk_inh"
       ],
       "signaling_steps": [
         "识别 HLA-E",
         "胞内 ITIM 磷酸化招募 SHP-1",
-        "SHP-1 去磷酸化 Vav1 并经 c-Abl 磷酸化失活 Crk"
+        "SHP-1 去磷酸化 Vav1 并经 c-Abl 磷酸化失活 Crk（即使敲降 c-Cbl，NKG2A 抑制仍占主导）"
       ],
       "downstream_effects": "防止对 HLA-E+ 健康细胞产生自身免疫杀伤，同时与 KIR-L 共同介导 NK 教育/授权；在肿瘤中被利用为免疫逃逸检查点",
       "cross_lineage_comparison": "与 CD94/NKG2C 配对拮抗 HLA-E 识别，且同时作为调控人 NK 与 T 细胞活化的跨谱系检查点",
       "pmids": [
         "30778167",
+        "20189481",
+        "18835194",
         "32117298",
         "33013909",
-        "36742337",
-        "15140575"
+        "36742337"
       ],
-      "evidence_summary": "30778167 与 32117298 明文确认人 CD94/NKG2A 识别 HLA-E，借 ITIM→SHP-1/Vav1/Crk 抑制 NK 并成为横跨 NK 与 T 细胞的治疗检查点。"
+      "evidence_summary": "30778167 与 32117298 确认人 CD94/NKG2A 识别 HLA-E 借 ITIM→SHP-1/Vav1/Crk 抑制 NK；20189481 证实其抑制效力凌驾于 c-Cbl 敲降后的单受体激活之上。"
     },
     {
       "id": "nk_lilrb1",
@@ -814,7 +844,7 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_vav_pi3k"
+        "n_vav1"
       ],
       "signaling_steps": [
         "结合 HLA-I",
@@ -855,7 +885,7 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_tigit_ship",
-        "n_vav_pi3k",
+        "n_pi3k_akt",
         "n_cytotox",
         "n_cytokine"
       ],
@@ -933,7 +963,7 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_vav_pi3k"
+        "n_vav1"
       ],
       "signaling_steps": [
         "识别靶细胞表面唾液酸糖链",
@@ -1004,7 +1034,7 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_vav_pi3k"
+        "n_vav1"
       ],
       "signaling_steps": [
         "肿瘤细胞 PD-L1 结合诱导表达的 PD-1",
@@ -1788,8 +1818,8 @@
   "pathways": {
     "tyrosine_integration": {
       "id": "tyrosine_integration",
-      "title": "人源 NK 细胞酪氨酸模体激活协同与抑制截断整合图",
-      "subtitle": "展示 ITAM / hemITAM / YxxM / ITT-like / ITSM 五大激活与开关入口如何汇聚到 Vav1 / PI3K / PLCγ 枢纽，以及 ITIM 与 TIGIT ITT-like 如何精准截断",
+      "title": "人源 NK 细胞酪氨酸模体激活协同与抑制截断整合图（六层精确因果链）",
+      "subtitle": "清晰区分 ITAM 专属 LAT/NTAL 与协同整合支架 SLP-76 (Y128/Y113) → 核心检查点 Vav1 (突破 c-Cbl) → 下游 PLC-γ1/2 与 EVL/F-actin/NF-κB p65，以及 SHP-1 / c-Abl-Crk / SHIP-1 四重截断",
       "nodes": [
         {
           "id": "n_itam_rec",
@@ -1797,13 +1827,14 @@
           "sublabel": "NKp44 · KIR-S · NKG2C",
           "layer": "receptor",
           "polarity": "activating",
-          "description": "人源 NK 经典 ITAM 依赖激活受体：CD16/NKp46/NKp30 偶联 CD3ζ 与 FcRγ，NKp44/KIR-S/CD94-NKG2C 偶联 DAP12。",
+          "description": "人源 NK 经典 ITAM 依赖激活受体：CD16/NKp46/NKp30 偶联 CD3ζ 与 FcRγ，NKp44/KIR-S/CD94-NKG2C 偶联 DAP12。静息人 NK 中仅 CD16 可单独激发杀伤。",
           "x": 118,
-          "y": 80,
+          "y": 75,
           "pmids": [
             "35757695",
-            "9655483",
-            "15140575"
+            "16150947",
+            "23396805",
+            "9655483"
           ]
         },
         {
@@ -1812,9 +1843,9 @@
           "sublabel": "识别 AICL / KACL",
           "layer": "receptor",
           "polarity": "costimulatory",
-          "description": "NKC 编码的 C 型凝集素样受体，分别通过非典型 hemITAM 样模体与氨基端 hemITAM 传导激活/共激活信号，不依赖 ITAM 接头蛋白。",
+          "description": "NKC 编码的 C 型凝集素样受体，借单拷贝 hemITAM 直接招募 Syk（不依赖 ITAM 接头蛋白）；NKp80 第 6 位 Arg6 调低其单独杀伤力以偏重共激活。",
           "x": 333,
-          "y": 80,
+          "y": 75,
           "pmids": [
             "29208681",
             "23609447",
@@ -1827,13 +1858,14 @@
           "sublabel": "MICA / MICB / ULBPs",
           "layer": "receptor",
           "polarity": "activating",
-          "description": "人源 NK 核心应激识别激活受体，在人体中严格仅与同源二聚体接头 DAP10 偶联。",
+          "description": "人源 NK 核心应激激活受体，在人体中专一偶联同源二聚体 DAP10；静息 NK 中需与 2B4 等配对协同以突破 c-Cbl 抑制阈值。",
           "x": 548,
-          "y": 80,
+          "y": 75,
           "pmids": [
             "35757695",
-            "32075046",
-            "16582911"
+            "20189481",
+            "22786724",
+            "23396805"
           ]
         },
         {
@@ -1842,13 +1874,13 @@
           "sublabel": "CD155 / CD112",
           "layer": "receptor",
           "polarity": "costimulatory",
-          "description": "与 TIGIT、CD96 竞争结合 CD155 的激活共受体，依赖胞内 ITT-like 模体促进颗粒极化与杀伤。",
+          "description": "与 TIGIT、CD96 竞争结合 CD155 的共激活受体，借 ITT-like 模体结合 Grb2，在 Vav1 与 PI3K-Akt 层面与 2B4 协同激活杀伤与 NF-κB。",
           "x": 763,
-          "y": 80,
+          "y": 75,
           "pmids": [
             "26552706",
-            "25743219",
-            "32117298"
+            "27221592",
+            "25743219"
           ]
         },
         {
@@ -1857,13 +1889,14 @@
           "sublabel": "CD48 / 同源结合",
           "layer": "receptor",
           "polarity": "switch",
-          "description": "SLAM 家族双向开关受体，正常表达 SAP 时与其他激活受体协同，缺乏功能性 SAP 时转为抑制。",
+          "description": "SLAM 家族双向开关受体：正常表达 SAP 时招募 Fyn 并优先磷酸化 SLP-76 Tyr113，与 NKG2D/CD226 协同；缺乏 SAP（XLP1）时转为抑制。",
           "x": 978,
-          "y": 80,
+          "y": 75,
           "pmids": [
             "15713798",
-            "17215871",
-            "32117298"
+            "22786724",
+            "23396805",
+            "27221592"
           ]
         },
         {
@@ -1874,7 +1907,7 @@
           "polarity": "inhibitory",
           "description": "人源 NK 抑制性受体与检查点：HLA-I 特异性 KIR-L/NKG2A/LILRB1 及非 HLA-I 受体 TIGIT/CD96/Siglec-7,9/LAIR-1 与肿瘤诱导型 PD-1。",
           "x": 1193,
-          "y": 80,
+          "y": 75,
           "pmids": [
             "33013909",
             "32117298",
@@ -1888,12 +1921,13 @@
           "sublabel": "CD3ζ/FcRγ/DAP12 · SFKs",
           "layer": "motif",
           "polarity": "activating",
-          "description": "Src 家族激酶磷酸化接头蛋白 YxxL/Ix(6-8)YxxL/I 双酪氨酸后，招募并激活串联 SH2 激酶 Syk 与 ZAP-70。",
+          "description": "SFKs 磷酸化接头蛋白 YxxL/Ix(6-8)YxxL/I 后招募 Syk 与 ZAP-70（其中 Syk 可不完全依赖 SFKs 直接磷酸化 SLP-76 Y113/Y128）。",
           "x": 118,
-          "y": 220,
+          "y": 205,
           "pmids": [
             "35757695",
-            "38411263"
+            "23396805",
+            "28736554"
           ]
         },
         {
@@ -1902,9 +1936,9 @@
           "sublabel": "单拷贝酪氨酸 · 无接头",
           "layer": "motif",
           "polarity": "costimulatory",
-          "description": "NKp80/NKp65 胞内单拷贝 hemITAM 直接磷酸化并招募 Syk 激酶（不依赖 CD3ζ/FcRγ/DAP12）；NKp80 第 6 位 Arg6 主动调低 Syk 招募强度。",
+          "description": "NKp80/NKp65 胞内单拷贝 hemITAM 磷酸化后直接招募 Syk 驱动细胞毒性与促炎因子分泌（独立于 CD3ζ/FcRγ/DAP12）。",
           "x": 333,
-          "y": 220,
+          "y": 205,
           "pmids": [
             "29208681",
             "23609447",
@@ -1913,44 +1947,48 @@
         },
         {
           "id": "n_dap10_yinm",
-          "label": "DAP10 YxxM 模体",
-          "sublabel": "p85-PI3K + Grb2-Vav1",
+          "label": "DAP10 YINM 模体",
+          "sublabel": "p85-PI3K + Grb2 招募",
           "layer": "motif",
           "polarity": "activating",
-          "description": "DAP10 胞内 YxxM 磷酸化后必须同时结合 p85-PI3K 与 Grb2–Vav1 中间体，才能触发完整钙内流与细胞毒杀伤。",
+          "description": "SFKs 磷酸化 DAP10 胞内 YINM 后招募 p85-PI3K 与 Grb2，完全不依赖 Syk、ZAP-70、LAT 与 NTAL；且选择性促进 SLP-76 Tyr128 磷酸化。",
           "x": 548,
-          "y": 220,
+          "y": 205,
           "pmids": [
+            "23396805",
             "16582911",
-            "32075046",
-            "31235500"
+            "22786724",
+            "27221592"
           ]
         },
         {
           "id": "n_itt_grb2",
           "label": "ITT-like → Grb2",
-          "sublabel": "Src 激酶磷酸化",
+          "sublabel": "CD226 (Src 激酶磷酸化)",
           "layer": "motif",
           "polarity": "costimulatory",
-          "description": "CD226 的保守酪氨酸-天冬酰胺 ITT-like 模体磷酸化后结合 Grb2，向下游激活 Vav1、PI3K 与 PLC-γ1。",
+          "description": "CD226 胞内保守酪氨酸-天冬酰胺 ITT-like 模体磷酸化后结合 Grb2，向下游同时激活 Vav1 与 PI3K–Akt 及 PLC-γ1。",
           "x": 763,
-          "y": 220,
+          "y": 205,
           "pmids": [
             "26552706",
+            "27221592",
             "21324660"
           ]
         },
         {
           "id": "n_itsm_sap",
           "label": "ITSM → SAP + Fyn",
-          "sublabel": "TxYxx(V/I) 正向开关",
+          "sublabel": "TxYxx(V/I) 双向开关",
           "layer": "motif",
           "polarity": "switch",
-          "description": "SAP 结合磷酸化 ITSM 并招募 Fyn 激酶，同时阻断 SHP-1/SHP-2/SHIP/Csk 结合（无 SAP 时切向抑制）。",
+          "description": "SFKs 磷酸化 2B4 ITSM 后结合 SAP 并招募 Fyn，阻断磷酸酶结合且选择性触发 SLP-76 Tyr113 磷酸化（缺失 SAP 时翻转抑制）。",
           "x": 978,
-          "y": 220,
+          "y": 205,
           "pmids": [
             "15713798",
+            "22786724",
+            "23396805",
             "35408889"
           ]
         },
@@ -1960,70 +1998,71 @@
           "sublabel": "S/I/V/LxYxxI/V/L",
           "layer": "motif",
           "polarity": "inhibitory",
-          "description": "KIR-L、CD94/NKG2A 等 ITIM 磷酸化后招募 SHP-1/SHP-2，快速阻断激活突触。",
+          "description": "KIR-L、CD94/NKG2A 等 ITIM 磷酸化后招募 SHP-1/SHP-2，在多个核心节点（Vav1、LAT Tyr132、PLC-γ1/2）实施早期快速截断。",
           "x": 1193,
-          "y": 220,
+          "y": 205,
           "pmids": [
+            "12917349",
+            "27221712",
             "32117298",
-            "35408889",
-            "23516982"
+            "35408889"
           ]
         },
         {
-          "id": "n_lat_slp",
-          "label": "LAT / SLP-76 / PLCγ",
-          "sublabel": "Ca²⁺ 内流 · MAPK / ERK",
-          "layer": "hub",
+          "id": "n_lat_ntal",
+          "label": "LAT / NTAL 跨膜支架",
+          "sublabel": "ITAM 专属 · Tyr132 / Vav2,3",
+          "layer": "scaffold",
           "polarity": "hub",
-          "description": "Syk/ZAP-70 与共刺激通路共同汇聚至 LAT/SLP-76 支架与 PLCγ，驱动钙离子内流与 ERK/MAPK 活化。",
-          "x": 220,
-          "y": 385,
+          "description": "仅由 ITAM→Syk/ZAP-70 激活（非 ITAM 受体 NKG2D 不依赖 LAT/NTAL）。LAT Tyr132 磷酸化招募 PLC-γ1/2 并激活 PI3K 与 Vav2/Vav3；受 SHP-1 去磷酸化及 c-Cbl/Cbl-b 泛素化降解双重抑制。",
+          "x": 165,
+          "y": 350,
           "pmids": [
-            "35757695",
-            "26552706",
-            "11069065"
+            "23396805",
+            "27221712",
+            "28042374"
           ]
         },
         {
-          "id": "n_vav_pi3k",
-          "label": "Vav1 / PI3K / EVL 枢纽",
-          "sublabel": "F-actin 聚合 · Akt / JNK",
-          "layer": "hub",
+          "id": "n_slp76",
+          "label": "SLP-76 互补整合支架",
+          "sublabel": "Y128(NKG2D) + Y113(2B4)",
+          "layer": "scaffold",
           "polarity": "hub",
-          "description": "人源 NK 激活协同的核心整合点：ITAM、hemITAM、DAP10、CD226、2B4 共同驱动 Vav1、PI3K 及 EVL-WASP-VASP 介导的细胞骨架重排。",
-          "x": 585,
-          "y": 385,
+          "description": "【明确位于 Vav1 上游的关键整合支架】NKG2D 选择性磷酸化 Tyr128，2B4 选择性磷酸化 Tyr113，而 CD16/Syk 可同时磷酸化两位点；Y113 与 Y128 联合磷酸化后分别结合 Vav1，将 Vav1 磷酸化推升至协同水平。",
+          "x": 548,
+          "y": 350,
           "pmids": [
-            "35757695",
+            "22786724",
+            "23396805",
+            "28736554"
+          ]
+        },
+        {
+          "id": "n_pi3k_akt",
+          "label": "PI3K → Akt 并行分支",
+          "sublabel": "DAP10 p85 · CD226 · LAT",
+          "layer": "scaffold",
+          "polarity": "hub",
+          "description": "与 Vav1 互补协作的独立并行分支：由 NKG2D-DAP10 p85、CD226 与 LAT 驱动，除辅助脱颗粒外，更是与 Vav1 协同完成 NF-κB p65 分步磷酸化的必需信号。",
+          "x": 850,
+          "y": 350,
+          "pmids": [
             "16582911",
-            "31235500",
-            "26552706"
-          ]
-        },
-        {
-          "id": "n_crk_inh",
-          "label": "c-Abl → Crk 磷酸化失活",
-          "sublabel": "KIR / NKG2A 拆解突触",
-          "layer": "hub",
-          "polarity": "inhibitory",
-          "description": "KIR-L 与 CD94/NKG2A 抑制信号除借 SHP-1 去磷酸化 Vav1 外，还诱导 c-Abl 磷酸化并失活小接头 Crk 以拆解杀伤突触。",
-          "x": 935,
-          "y": 385,
-          "pmids": [
-            "32117298",
-            "23516982",
-            "23278746"
+            "27221592",
+            "26552706",
+            "17100877"
           ]
         },
         {
           "id": "n_tigit_ship",
           "label": "TIGIT ITT-like → SHIP-1",
           "sublabel": "Grb2 / β-arrestin 2 双支路",
-          "layer": "hub",
+          "layer": "scaffold",
           "polarity": "inhibitory",
-          "description": "TIGIT 磷酸化 Tyr225 后分别借 Grb2→SHIP-1 终止 PI3K/MAPK 抑杀伤，并借 β-arrestin 2→SHIP-1 抑制 TRAF6/NF-κB 阻断 IFN-γ。",
-          "x": 1193,
-          "y": 385,
+          "description": "TIGIT 磷酸化 Tyr225 后分别借 Grb2→SHIP-1 终止 PI3K/MAPK（抑颗粒极化杀伤）并借 β-arrestin 2→SHIP-1 阻断 TRAF6/NF-κB（抑 IFN-γ）。",
+          "x": 1185,
+          "y": 350,
           "pmids": [
             "23154388",
             "24817116",
@@ -2031,19 +2070,82 @@
           ]
         },
         {
+          "id": "n_vav1",
+          "label": "Vav1 核心激活检查点",
+          "sublabel": "突破 E3 连接酶 c-Cbl 抑制",
+          "layer": "checkpoint",
+          "polarity": "hub",
+          "description": "【位于 SLP-76 下游、PLC-γ2 与 F-actin/NF-κB 上游的开关式决策中心】单受体诱导的弱 Vav1 磷酸化受 E3 泛素连接酶 c-Cbl 压制；只有经 SLP-76 (Y113+Y128) 互补叠加实现足量 Vav1 磷酸化，才能冲破 c-Cbl 屏障；同时 Vav1 也是 SHP-1 最早期的直接去磷酸化底物。",
+          "x": 548,
+          "y": 495,
+          "pmids": [
+            "20189481",
+            "22786724",
+            "21632469",
+            "12917349",
+            "23396805"
+          ]
+        },
+        {
+          "id": "n_crk_inh",
+          "label": "c-Abl → Crk 磷酸化失活",
+          "sublabel": "KIR / NKG2A 解离 Crk-C3G",
+          "layer": "checkpoint",
+          "polarity": "inhibitory",
+          "description": "HLA-I 结合 KIR-L 或 CD94/NKG2A 在触发 SHP-1 去磷酸化 Vav1 的同时，诱导 c-Abl 磷酸化小接头 Crk，使其从鸟苷酸交换因子 C3G 解离，主动拆解杀伤突触。",
+          "x": 1035,
+          "y": 495,
+          "pmids": [
+            "18835194",
+            "23278746",
+            "23516982",
+            "32117298"
+          ]
+        },
+        {
+          "id": "n_plcg",
+          "label": "PLC-γ1 / PLC-γ2",
+          "sublabel": "Ca²⁺ 内流 · MAPK / ERK",
+          "layer": "execution",
+          "polarity": "hub",
+          "description": "【明确位于 Vav1 与 LAT 下游】ITAM 路径经 LAT Tyr132 冗余使用 PLC-γ1/2，而 NKG2D 与 2B4 高度依赖 Vav1 激活 PLC-γ2 触发内质网 Ca²⁺ 动员与 ERK/MAPK；抑制状态下 PLC-γ1/2 亦直接被 SHP-1 去磷酸化。",
+          "x": 330,
+          "y": 640,
+          "pmids": [
+            "20189481",
+            "23396805",
+            "27221712",
+            "26552706"
+          ]
+        },
+        {
+          "id": "n_actin_nfkb",
+          "label": "EVL/F-actin 与 NF-κB p65",
+          "sublabel": "骨架极化 · p65 分步磷酸化",
+          "layer": "execution",
+          "polarity": "hub",
+          "description": "【位于 Vav1 与 PI3K-Akt 下游】① Vav1 经 EVL–WASP–VASP 促进杀伤突触 F-actin 聚合与颗粒极化；② Vav1 协同并行 PI3K–Akt 信号完成 NF-κB p65 分步磷酸化驱动细胞因子转录。",
+          "x": 765,
+          "y": 640,
+          "pmids": [
+            "31235500",
+            "27221592"
+          ]
+        },
+        {
           "id": "n_cytotox",
-          "label": "颗粒极化与细胞毒杀伤",
+          "label": "颗粒极化与脱颗粒杀伤",
           "sublabel": "穿孔素 / 颗粒酶 · ADCC",
           "layer": "effector",
           "polarity": "effector",
-          "description": "当净信号超过激活阈值，F-actin 形成成熟杀伤突触并极化释放细胞毒颗粒，裂解病毒感染细胞或肿瘤靶细胞。",
+          "description": "需 Ca²⁺ 动员（PLC-γ）驱动脱颗粒与 F-actin 重排（Vav1/EVL）驱动颗粒极化双重就绪，最终释放穿孔素与颗粒酶裂解靶细胞。",
           "x": 380,
-          "y": 545,
+          "y": 775,
           "pmids": [
+            "17100877",
+            "23396805",
             "35757695",
-            "23516982",
-            "32075046",
-            "26552706"
+            "31235500"
           ]
         },
         {
@@ -2052,12 +2154,13 @@
           "sublabel": "IFN-γ / TNF-α 免疫放大",
           "layer": "effector",
           "polarity": "effector",
-          "description": "协同激活 MAPK/NF-κB 等下游通路，诱导 NK 细胞大量分泌 IFN-γ 与 TNF-α 塑造后续适应性免疫。",
+          "description": "由 NF-κB p65 分步磷酸化与 PLC-γ/MAPK/Ca²⁺ 协同驱动，释放 IFN-γ 与 TNF-α 放大抗病毒与抗肿瘤免疫应答。",
           "x": 860,
-          "y": 545,
+          "y": 775,
           "pmids": [
+            "27221592",
+            "16150947",
             "35757695",
-            "32075046",
             "24817116"
           ]
         }
@@ -2094,7 +2197,7 @@
           "label": "人源专一偶联 DAP10",
           "pmids": [
             "35757695",
-            "16582911"
+            "23396805"
           ]
         },
         {
@@ -2112,10 +2215,10 @@
           "from": "n_cd244",
           "to": "n_itsm_sap",
           "relation": "modulates",
-          "label": "ITSM 结合 SAP",
+          "label": "ITSM 结合 SAP+Fyn",
           "pmids": [
             "15713798",
-            "17215871"
+            "23396805"
           ]
         },
         {
@@ -2143,183 +2246,300 @@
         {
           "id": "e8",
           "from": "n_itam_syk",
-          "to": "n_lat_slp",
+          "to": "n_lat_ntal",
           "relation": "activates",
-          "label": "磷酸化 LAT/SLP-76/PLCγ",
+          "label": "磷酸化 LAT(Y132)/NTAL",
           "pmids": [
-            "35757695"
+            "23396805",
+            "27221712"
           ]
         },
         {
           "id": "e9",
           "from": "n_itam_syk",
-          "to": "n_vav_pi3k",
+          "to": "n_slp76",
           "relation": "activates",
-          "label": "激活 Vav / PI3K",
+          "label": "双位点磷酸化 Y113+Y128",
           "pmids": [
-            "35757695"
-          ]
-        },
-        {
-          "id": "e22",
-          "from": "n_hemitam_syk",
-          "to": "n_lat_slp",
-          "relation": "activates",
-          "label": "Syk 触发杀伤/因子",
-          "pmids": [
-            "29208681",
-            "20194751"
-          ]
-        },
-        {
-          "id": "e23",
-          "from": "n_hemitam_syk",
-          "to": "n_vav_pi3k",
-          "relation": "activates",
-          "label": "协同激活放大",
-          "pmids": [
-            "23609447",
-            "32117298"
+            "22786724",
+            "23396805",
+            "28736554"
           ]
         },
         {
           "id": "e10",
           "from": "n_dap10_yinm",
-          "to": "n_vav_pi3k",
+          "to": "n_slp76",
           "relation": "activates",
-          "label": "p85 + Grb2-Vav1 协同",
+          "label": "优先磷酸化 SLP-76 Y128",
           "pmids": [
-            "16582911",
-            "31235500"
+            "22786724",
+            "23396805"
           ]
         },
         {
           "id": "e11",
           "from": "n_dap10_yinm",
-          "to": "n_lat_slp",
+          "to": "n_pi3k_akt",
           "relation": "activates",
-          "label": "激活 PLCγ2 / 钙流",
+          "label": "p85 招募激活 PI3K-Akt",
           "pmids": [
-            "32075046",
-            "16582911"
+            "16582911",
+            "23396805",
+            "27221592"
           ]
         },
         {
           "id": "e12",
           "from": "n_itt_grb2",
-          "to": "n_vav_pi3k",
+          "to": "n_vav1",
           "relation": "activates",
-          "label": "激活 Vav1 / PI3K / Akt",
+          "label": "Grb2 协同激活 Vav1",
           "pmids": [
-            "26552706"
+            "26552706",
+            "27221592"
           ]
         },
         {
           "id": "e13",
-          "from": "n_itsm_sap",
-          "to": "n_vav_pi3k",
+          "from": "n_itt_grb2",
+          "to": "n_pi3k_akt",
           "relation": "activates",
-          "label": "Fyn 协同放大激活",
+          "label": "驱动 PI3K-Akt 分支",
           "pmids": [
-            "15713798",
-            "32117298"
+            "26552706",
+            "27221592"
           ]
         },
         {
           "id": "e14",
-          "from": "n_itim_shp",
-          "to": "n_vav_pi3k",
-          "relation": "inhibits",
-          "label": "SHP-1 去磷酸化 Vav1",
+          "from": "n_itsm_sap",
+          "to": "n_slp76",
+          "relation": "activates",
+          "label": "优先磷酸化 SLP-76 Y113",
           "pmids": [
-            "32117298",
-            "23516982"
+            "22786724",
+            "23396805"
+          ]
+        },
+        {
+          "id": "e22",
+          "from": "n_hemitam_syk",
+          "to": "n_cytotox",
+          "relation": "activates",
+          "label": "Syk 驱动细胞毒杀伤",
+          "pmids": [
+            "20194751",
+            "23609447",
+            "29208681"
+          ]
+        },
+        {
+          "id": "e23",
+          "from": "n_hemitam_syk",
+          "to": "n_cytokine",
+          "relation": "activates",
+          "label": "Syk 促炎症因子释放",
+          "pmids": [
+            "20194751",
+            "29208681"
           ]
         },
         {
           "id": "e15",
-          "from": "n_itim_shp",
-          "to": "n_crk_inh",
-          "relation": "modulates",
-          "label": "诱导 c-Abl 失活 Crk",
+          "from": "n_slp76",
+          "to": "n_vav1",
+          "relation": "activates",
+          "label": "Y113+Y128 结合并激活 Vav1",
           "pmids": [
-            "32117298",
-            "23516982"
-          ]
-        },
-        {
-          "id": "e24",
-          "from": "n_crk_inh",
-          "to": "n_cytotox",
-          "relation": "inhibits",
-          "label": "阻断突触极化杀伤",
-          "pmids": [
-            "23516982",
-            "23278746"
+            "22786724",
+            "23396805"
           ]
         },
         {
           "id": "e16",
-          "from": "n_tigit_ship",
-          "to": "n_vav_pi3k",
+          "from": "n_lat_ntal",
+          "to": "n_plcg",
+          "relation": "recruits",
+          "label": "LAT Y132 招募 PLC-γ1/2",
+          "pmids": [
+            "23396805",
+            "27221712"
+          ]
+        },
+        {
+          "id": "e17",
+          "from": "n_lat_ntal",
+          "to": "n_pi3k_akt",
+          "relation": "activates",
+          "label": "激活 PI3K 与 Vav2/3",
+          "pmids": [
+            "23396805"
+          ]
+        },
+        {
+          "id": "e18",
+          "from": "n_vav1",
+          "to": "n_plcg",
+          "relation": "activates",
+          "label": "冲破 c-Cbl 激活 PLC-γ2",
+          "pmids": [
+            "20189481",
+            "23396805"
+          ]
+        },
+        {
+          "id": "e19",
+          "from": "n_vav1",
+          "to": "n_actin_nfkb",
+          "relation": "activates",
+          "label": "驱动 EVL/F-actin 与 p65",
+          "pmids": [
+            "31235500",
+            "27221592"
+          ]
+        },
+        {
+          "id": "e20",
+          "from": "n_pi3k_akt",
+          "to": "n_actin_nfkb",
+          "relation": "activates",
+          "label": "协同 p65 分步磷酸化",
+          "pmids": [
+            "27221592"
+          ]
+        },
+        {
+          "id": "e21",
+          "from": "n_pi3k_akt",
+          "to": "n_cytotox",
+          "relation": "activates",
+          "label": "PI3K 协同促脱颗粒",
+          "pmids": [
+            "17100877",
+            "16582911"
+          ]
+        },
+        {
+          "id": "e24",
+          "from": "n_plcg",
+          "to": "n_cytotox",
+          "relation": "activates",
+          "label": "Ca²⁺ 内流触发脱颗粒",
+          "pmids": [
+            "23396805",
+            "20189481",
+            "17100877"
+          ]
+        },
+        {
+          "id": "e25",
+          "from": "n_plcg",
+          "to": "n_cytokine",
+          "relation": "activates",
+          "label": "Ca²⁺ / ERK 促因子分泌",
+          "pmids": [
+            "23396805",
+            "11069065",
+            "26552706"
+          ]
+        },
+        {
+          "id": "e26",
+          "from": "n_actin_nfkb",
+          "to": "n_cytotox",
+          "relation": "activates",
+          "label": "F-actin 驱动颗粒极化",
+          "pmids": [
+            "31235500",
+            "17100877"
+          ]
+        },
+        {
+          "id": "e27",
+          "from": "n_actin_nfkb",
+          "to": "n_cytokine",
+          "relation": "activates",
+          "label": "NF-κB 驱动 IFN-γ/TNF-α",
+          "pmids": [
+            "27221592"
+          ]
+        },
+        {
+          "id": "e28",
+          "from": "n_itim_shp",
+          "to": "n_vav1",
           "relation": "inhibits",
-          "label": "SHIP-1 截断 PI3K/MAPK",
+          "label": "SHP-1 直接去磷酸化 Vav1",
+          "pmids": [
+            "12917349",
+            "21632469",
+            "23516982"
+          ]
+        },
+        {
+          "id": "e29",
+          "from": "n_itim_shp",
+          "to": "n_lat_ntal",
+          "relation": "inhibits",
+          "label": "SHP-1 去磷酸化 LAT Y132+Cbl 降解",
+          "pmids": [
+            "27221712",
+            "28042374"
+          ]
+        },
+        {
+          "id": "e30",
+          "from": "n_itim_shp",
+          "to": "n_plcg",
+          "relation": "inhibits",
+          "label": "SHP-1 去磷酸化 PLC-γ1/2",
+          "pmids": [
+            "27221712",
+            "28042374"
+          ]
+        },
+        {
+          "id": "e31",
+          "from": "n_itim_shp",
+          "to": "n_crk_inh",
+          "relation": "modulates",
+          "label": "诱导 c-Abl 磷酸化 Crk",
+          "pmids": [
+            "18835194",
+            "23516982",
+            "32117298"
+          ]
+        },
+        {
+          "id": "e32",
+          "from": "n_crk_inh",
+          "to": "n_cytotox",
+          "relation": "inhibits",
+          "label": "解离 C3G 拆解杀伤突触",
+          "pmids": [
+            "18835194",
+            "23516982"
+          ]
+        },
+        {
+          "id": "e33",
+          "from": "n_tigit_ship",
+          "to": "n_pi3k_akt",
+          "relation": "inhibits",
+          "label": "Grb2→SHIP-1 截断 PI3K/MAPK",
           "pmids": [
             "23154388"
           ]
         },
         {
-          "id": "e17",
+          "id": "e34",
           "from": "n_tigit_ship",
           "to": "n_cytokine",
           "relation": "inhibits",
-          "label": "阻断 TRAF6/NF-κB 抑 IFN-γ",
+          "label": "β-arrestin 2→SHIP-1 抑 TRAF6/NF-κB",
           "pmids": [
             "24817116"
-          ]
-        },
-        {
-          "id": "e18",
-          "from": "n_lat_slp",
-          "to": "n_cytotox",
-          "relation": "activates",
-          "label": "Ca²⁺ 触发脱颗粒",
-          "pmids": [
-            "35757695",
-            "26552706"
-          ]
-        },
-        {
-          "id": "e19",
-          "from": "n_vav_pi3k",
-          "to": "n_cytotox",
-          "relation": "activates",
-          "label": "F-actin 与颗粒极化",
-          "pmids": [
-            "31235500",
-            "26552706"
-          ]
-        },
-        {
-          "id": "e20",
-          "from": "n_vav_pi3k",
-          "to": "n_cytokine",
-          "relation": "activates",
-          "label": "JNK / ERK 促因子分泌",
-          "pmids": [
-            "32075046",
-            "26552706"
-          ]
-        },
-        {
-          "id": "e21",
-          "from": "n_lat_slp",
-          "to": "n_cytokine",
-          "relation": "activates",
-          "label": "MAPK 促进 IFN-γ/TNF-α",
-          "pmids": [
-            "11069065",
-            "35757695"
           ]
         }
       ]
@@ -2612,19 +2832,26 @@
   "integration_modules": [
     {
       "id": "mod_acute_synapse",
-      "title": "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+      "title": "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
       "category": "acute_integration",
-      "summary": "在缺乏单一抗原特异性受体的前提下，人源 NK 细胞通过动态加和与门控整合多组激活受体与抑制受体的瞬时信号，决定是否启动杀伤与细胞因子分泌。",
+      "summary": "在静息人源 NK 细胞中，除 CD16 可单受体同时磷酸化 SLP-76 的 Tyr113 与 Tyr128 直接激活外，非 ITAM 受体必须遵循“SLP-76 互补磷酸化（上游）→ Vav1 突破 c-Cbl 阈值（中枢检查点）→ PLC-γ2 / EVL-F-actin / NF-κB p65（下游执行）”的严谨层级，并受抑制性受体多靶点精准拦截。",
       "key_points": [
-        "协同激活阈值：除 CD16 等强效 ITAM 受体外，静息 NK 细胞中往往没有单一激活受体占绝对主导，而是由 NKG2D、CD226、CD244 (2B4)、NKp80、NCRs 等组合发出协同信号突破阈值（PMID: 23516982, 32117298）。",
-        "ITIM 急性截断双节点：KIR-L 与 CD94/NKG2A 识别自身 HLA-I 后借 ITIM 招募 SHP-1 去磷酸化激活核心枢纽 Vav1，并经 c-Abl 磷酸化失活小接头 Crk，在早期直接拆解免疫突触（PMID: 23516982, 32117298, 23278746）。",
-        "非 HLA-I 抑制双分支：TIGIT 借 ITT-like (Tyr225) 同时偶联 Grb2–SHIP-1（终止 PI3K/MAPK 阻断颗粒极化）与 β-arrestin 2–SHIP-1（抑制 TRAF6 自身泛素化阻断 NF-κB 与 IFN-γ）（PMID: 23154388, 24817116）。",
-        "非酪氨酸增益通路：活化诱导的 4-1BB (TRAF→TAK1/NF-κB1/2) 与 TLR2/3/7/8 (TIR→MyD88/TRIF) 提供独立于 Src/Syk 的存活与 IFN-γ 放大维度（PMID: 30524423, 32377528）。"
+        "SLP-76 在 Vav1 上游（互补位点门控）：NKG2D–DAP10（不依赖 LAT/NTAL）优先磷酸化 SLP-76 Tyr128，2B4（CD244）优先磷酸化 SLP-76 Tyr113；只有两位点同时磷酸化并分别结合 Vav1，才能叠加推升 Vav1 磷酸化（CD16/Syk 则单受体即可磷酸化两位点）（PMID: 22786724, 23396805, 28736554, 16150947）。",
+        "Vav1 是核心检查点（突破 c-Cbl 阈下抑制）：单受体诱导的弱 Vav1 磷酸化受 E3 泛素连接酶 c-Cbl 压制；冲破 c-Cbl 后，Vav1 才在下游激活 PLC-γ2（Ca²⁺ 动员与脱颗粒）、EVL–WASP–VASP（F-actin 极化），并与并行 PI3K–Akt 分支共同完成 NF-κB p65 分步磷酸化（PMID: 20189481, 21632469, 27221592, 31235500）。",
+        "ITIM 抑制性受体三重阻断：① SHP-1 最早期直接去磷酸化 Vav1；② SHP-1 去磷酸化 LAT (Tyr132) 及 PLC-γ1/2，同时上调 c-Cbl/Cbl-b 泛素化降解 LAT 阻断 PLC-γ 募集；③ c-Abl 磷酸化 Crk 促其解离 C3G 主动拆解突触（且其主导抑制效力可凌驾于 c-Cbl 敲降之上）（PMID: 12917349, 27221712, 28042374, 18835194, 20189481）。",
+        "非 HLA-I 抑制双支路与非酪氨酸增益：TIGIT 借 ITT-like (Tyr225) 分别经 Grb2–SHIP-1（抑 PI3K/MAPK 与颗粒极化）和 β-arrestin 2–SHIP-1（抑 TRAF6/NF-κB 与 IFN-γ）双重制动；4-1BB (TRAF→TAK1/NF-κB1,2) 与 TLR (TIR→MyD88/TRIF) 提供独立存活与因子放大轴（PMID: 23154388, 24817116, 30524423, 32377528）。"
       ],
       "pmids": [
-        "23516982",
-        "32117298",
-        "23278746",
+        "22786724",
+        "20189481",
+        "23396805",
+        "27221712",
+        "28042374",
+        "12917349",
+        "18835194",
+        "27221592",
+        "21632469",
+        "16150947",
         "23154388",
         "24817116",
         "30524423",
@@ -2694,6 +2921,21 @@
         "通路:tyrosine_integration"
       ]
     },
+    "12917349": {
+      "pmid": "12917349",
+      "title": "Vav1 dephosphorylation by the tyrosine phosphatase SHP-1 as a mechanism for inhibition of cellular cytotoxicity.",
+      "authors": "Stebbins CC, Watzl C, Billadeau DD et al.",
+      "journal": "Molecular and cellular biology",
+      "pubdate": "2003 Sep",
+      "doi": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12917349/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "KIR-L (抑制性 KIR：KIR2DL/3DL)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "通路:tyrosine_integration"
+      ]
+    },
     "14751757": {
       "pmid": "14751757",
       "title": "TLR signaling pathways.",
@@ -2721,9 +2963,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/15140575/",
       "source_type": "abstract",
       "supported_topics": [
-        "CD94/NKG2A",
-        "CD94/NKG2C",
-        "通路:tyrosine_integration"
+        "CD94/NKG2C"
       ]
     },
     "15642149": {
@@ -2758,6 +2998,21 @@
         "通路:tyrosine_integration"
       ]
     },
+    "16150947": {
+      "pmid": "16150947",
+      "title": "Synergy among receptors on resting NK cells for the activation of natural cytotoxicity and cytokine secretion.",
+      "authors": "Bryceson YT, March ME, Ljunggren HG et al.",
+      "journal": "Blood",
+      "pubdate": "2006 Jan 01",
+      "doi": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16150947/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "CD16 (FcγRIIIa)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "通路:tyrosine_integration"
+      ]
+    },
     "16582911": {
       "pmid": "16582911",
       "title": "NKG2D-mediated signaling requires a DAP10-bound Grb2-Vav1 intermediate and phosphatidylinositol-3-kinase in human natural killer cells.",
@@ -2769,7 +3024,20 @@
       "source_type": "abstract",
       "supported_topics": [
         "NKG2D (KLRK1)",
-        "模体:YxxM / YMNM",
+        "模体:YINM / YMNM (YxxM)",
+        "通路:tyrosine_integration"
+      ]
+    },
+    "17100877": {
+      "pmid": "17100877",
+      "title": "Activation, coactivation, and costimulation of resting human natural killer cells.",
+      "authors": "Bryceson YT, March ME, Ljunggren HG et al.",
+      "journal": "Immunological reviews",
+      "pubdate": "2006 Dec",
+      "doi": "10.1111/j.1600-065X.2006.00457.x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17100877/",
+      "source_type": "abstract",
+      "supported_topics": [
         "通路:tyrosine_integration"
       ]
     },
@@ -2786,8 +3054,7 @@
         "CD244 (2B4, SLAMF4)",
         "NTB-A (SLAMF6)",
         "SLAM (CD150)",
-        "模体:ITSM",
-        "通路:tyrosine_integration"
+        "模体:ITSM"
       ]
     },
     "17633022": {
@@ -2816,8 +3083,23 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/18425106/",
       "source_type": "abstract",
       "supported_topics": [
-        "CD244 (2B4, SLAMF4)",
-        "NKG2D (KLRK1)"
+        "CD244 (2B4, SLAMF4)"
+      ]
+    },
+    "18835194": {
+      "pmid": "18835194",
+      "title": "Inhibitory receptor signaling via tyrosine phosphorylation of the adaptor Crk.",
+      "authors": "Peterson ME, Long EO",
+      "journal": "Immunity",
+      "pubdate": "2008 Oct 17",
+      "doi": "10.1016/j.immuni.2008.07.014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18835194/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "CD94/NKG2A",
+        "KIR-L (抑制性 KIR：KIR2DL/3DL)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "通路:tyrosine_integration"
       ]
     },
     "19144521": {
@@ -2848,6 +3130,23 @@
         "模体:ITAM"
       ]
     },
+    "20189481": {
+      "pmid": "20189481",
+      "title": "Synergistic signals for natural cytotoxicity are required to overcome inhibition by c-Cbl ubiquitin ligase.",
+      "authors": "Kim HS, Das A, Gross CC et al.",
+      "journal": "Immunity",
+      "pubdate": "2010 Feb 26",
+      "doi": "10.1016/j.immuni.2010.02.004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20189481/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "CD244 (2B4, SLAMF4)",
+        "CD94/NKG2A",
+        "NKG2D (KLRK1)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "通路:tyrosine_integration"
+      ]
+    },
     "20194751": {
       "pmid": "20194751",
       "title": "Interaction of C-type lectin-like receptors NKp65 and KACL facilitates dedicated immune recognition of human keratinocytes.",
@@ -2874,7 +3173,7 @@
       "source_type": "abstract",
       "supported_topics": [
         "TREM2 / DAP12 (+ DAP10)",
-        "模体:YxxM / YMNM"
+        "模体:YINM / YMNM (YxxM)"
       ]
     },
     "21324660": {
@@ -2889,6 +3188,20 @@
       "supported_topics": [
         "模体:ITT / ITT-like",
         "记忆 B 细胞膜 Ig (mIgG / mIgE)",
+        "通路:tyrosine_integration"
+      ]
+    },
+    "21632469": {
+      "pmid": "21632469",
+      "title": "Integration of activating and inhibitory receptor signaling by regulated phosphorylation of Vav1 in immune cells.",
+      "authors": "Mesecke S, Urlaub D, Busch H et al.",
+      "journal": "Science signaling",
+      "pubdate": "2011 May 31",
+      "doi": "10.1126/scisignal.2001325",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21632469/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
         "通路:tyrosine_integration"
       ]
     },
@@ -2907,6 +3220,24 @@
         "模体:hemITAM"
       ]
     },
+    "22786724": {
+      "pmid": "22786724",
+      "title": "Complementary phosphorylation sites in the adaptor protein SLP-76 promote synergistic activation of natural killer cells.",
+      "authors": "Kim HS, Long EO",
+      "journal": "Science signaling",
+      "pubdate": "2012 Jul 10",
+      "doi": "10.1126/scisignal.2002754",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22786724/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "CD16 (FcγRIIIa)",
+        "CD244 (2B4, SLAMF4)",
+        "NKG2D (KLRK1)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "模体:YINM / YMNM (YxxM)",
+        "通路:tyrosine_integration"
+      ]
+    },
     "23154388": {
       "pmid": "23154388",
       "title": "Recruitment of Grb2 and SHIP1 by the ITT-like motif of TIGIT suppresses granule polarization and cytotoxicity of NK cells.",
@@ -2918,7 +3249,7 @@
       "source_type": "abstract",
       "supported_topics": [
         "TIGIT",
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
         "模体:ITT / ITT-like",
         "通路:tyrosine_integration"
       ]
@@ -2933,7 +3264,24 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/23278746/",
       "source_type": "abstract",
       "supported_topics": [
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+        "通路:tyrosine_integration"
+      ]
+    },
+    "23396805": {
+      "pmid": "23396805",
+      "title": "Signaling for synergistic activation of natural killer cells.",
+      "authors": "Kwon HJ, Kim HS",
+      "journal": "Immune network",
+      "pubdate": "2012 Dec",
+      "doi": "10.4110/in.2012.12.6.240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23396805/",
+      "source_type": "pmc_oa_fulltext",
+      "supported_topics": [
+        "CD16 (FcγRIIIa)",
+        "CD244 (2B4, SLAMF4)",
+        "NKG2D (KLRK1)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "模体:YINM / YMNM (YxxM)",
         "通路:tyrosine_integration"
       ]
     },
@@ -2948,7 +3296,6 @@
       "source_type": "abstract",
       "supported_topics": [
         "KIR-L (抑制性 KIR：KIR2DL/3DL)",
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
         "模体:ITIM",
         "稳态教育/授权（Education / Licensing）与可逆阈值校准",
         "通路:tyrosine_integration"
@@ -2994,7 +3341,7 @@
       "source_type": "abstract",
       "supported_topics": [
         "TIGIT",
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
         "模体:ITT / ITT-like",
         "通路:tyrosine_integration"
       ]
@@ -3047,6 +3394,67 @@
         "OX40 (CD134) / 4-1BB (T 细胞)",
         "模体:TRAF-binding motif",
         "通路:non_tyrosine_branches"
+      ]
+    },
+    "27221592": {
+      "pmid": "27221592",
+      "title": "Stepwise phosphorylation of p65 promotes NF-κB activation and NK cell responses during target cell recognition.",
+      "authors": "Kwon HJ, Choi GE, Ryu S et al.",
+      "journal": "Nature communications",
+      "pubdate": "2016 May 25",
+      "doi": "10.1038/ncomms11686",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27221592/",
+      "source_type": "pmc_oa_fulltext",
+      "supported_topics": [
+        "CD226 (DNAM-1)",
+        "CD244 (2B4, SLAMF4)",
+        "NKG2D (KLRK1)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "模体:YINM / YMNM (YxxM)",
+        "通路:tyrosine_integration"
+      ]
+    },
+    "27221712": {
+      "pmid": "27221712",
+      "title": "Dephosphorylation of the adaptor LAT and phospholipase C-γ by SHP-1 inhibits natural killer cell cytotoxicity.",
+      "authors": "Matalon O, Fried S, Ben-Shmuel A et al.",
+      "journal": "Science signaling",
+      "pubdate": "2016 May 24",
+      "doi": "10.1126/scisignal.aad6182",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27221712/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "KIR-L (抑制性 KIR：KIR2DL/3DL)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "通路:tyrosine_integration"
+      ]
+    },
+    "28042374": {
+      "pmid": "28042374",
+      "title": "Cbl ubiquitin ligases mediate the inhibition of natural killer cell activity.",
+      "authors": "Matalon O, Barda-Saad M",
+      "journal": "Communicative & integrative biology",
+      "pubdate": "2016",
+      "doi": "10.1080/19420889.2016.1216739",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28042374/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "KIR-L (抑制性 KIR：KIR2DL/3DL)",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
+        "通路:tyrosine_integration"
+      ]
+    },
+    "28736554": {
+      "pmid": "28736554",
+      "title": "Differential Requirements for Src-Family Kinases in SYK or ZAP70-Mediated SLP-76 Phosphorylation in Lymphocytes.",
+      "authors": "Fasbender F, Claus M, Wingert S et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2017",
+      "doi": "10.3389/fimmu.2017.00789",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28736554/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "通路:tyrosine_integration"
       ]
     },
     "29208681": {
@@ -3154,7 +3562,7 @@
       "supported_topics": [
         "4-1BB (CD137, TNFRSF9)",
         "OX40 (CD134) / 4-1BB (T 细胞)",
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
         "模体:TRAF-binding motif",
         "通路:non_tyrosine_branches"
       ]
@@ -3170,11 +3578,11 @@
       "source_type": "abstract",
       "supported_topics": [
         "CD94/NKG2A",
-        "KIR-L (抑制性 KIR：KIR2DL/3DL)",
-        "NKG2D (KLRK1)",
         "NKp30 (NCR3)",
         "NKp44 (NCR2)",
-        "NKp46 (NCR1)"
+        "NKp46 (NCR1)",
+        "PD-1 (CD279, 肿瘤诱导型 NK)",
+        "PD-1 (T 细胞核心检查点)"
       ]
     },
     "31143186": {
@@ -3205,7 +3613,7 @@
       "source_type": "abstract",
       "supported_topics": [
         "NKG2D (KLRK1)",
-        "模体:YxxM / YMNM",
+        "模体:YINM / YMNM (YxxM)",
         "通路:tyrosine_integration"
       ]
     },
@@ -3219,10 +3627,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/32075046/",
       "source_type": "abstract",
       "supported_topics": [
-        "CD16 (FcγRIIIa)",
         "NKG2D (KLRK1)",
-        "模体:YxxM / YMNM",
-        "通路:tyrosine_integration"
+        "模体:YINM / YMNM (YxxM)"
       ]
     },
     "32117298": {
@@ -3238,9 +3644,9 @@
         "4-1BB (CD137, TNFRSF9)",
         "CD226 (DNAM-1)",
         "CD226 (T 细胞共刺激)",
-        "CD244 (2B4, SLAMF4)",
         "CD27 (TNFRSF7)",
-        "CD94/NKG2A"
+        "CD94/NKG2A",
+        "CD96 (TACTILE)"
       ]
     },
     "32377528": {
@@ -3257,7 +3663,7 @@
         "TLR3",
         "TLR4",
         "TLR7 / TLR8",
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+        "急性免疫突触整合：SLP-76 → Vav1 (vs. c-Cbl) 互补协同与 SHP-1 / Crk / SHIP-1 四重截断",
         "模体:TIR domain"
       ]
     },
@@ -3289,12 +3695,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/35408889/",
       "source_type": "pmc_oa_fulltext",
       "supported_topics": [
-        "CD244 (2B4, SLAMF4)",
         "CD28",
         "LAIR-1 (CD305)",
         "NTB-A (SLAMF6)",
         "PD-1 (CD279, 肿瘤诱导型 NK)",
-        "PD-1 (T 细胞核心检查点)"
+        "PD-1 (T 细胞核心检查点)",
+        "SLAM (CD150)"
       ]
     },
     "35757695": {
@@ -3326,7 +3732,6 @@
       "source_type": "pmc_oa_fulltext",
       "supported_topics": [
         "CD94/NKG2A",
-        "KIR-L (抑制性 KIR：KIR2DL/3DL)",
         "LILRB1 (ILT2 / CD85j)",
         "NKp44 (NCR2)",
         "NKp46 (NCR1)",
@@ -3391,8 +3796,7 @@
       "supported_topics": [
         "CD16 (FcγRIIIa)",
         "CD94/NKG2C",
-        "模体:ITAM",
-        "通路:tyrosine_integration"
+        "模体:ITAM"
       ]
     },
     "43078791": {

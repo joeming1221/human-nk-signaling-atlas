@@ -373,7 +373,7 @@
       selectedType: "receptor",
       selectedId: data.receptors[0] ? data.receptors[0].id : null,
       diagramId: "tyrosine_integration",
-      selectedNodeId: "n_vav_pi3k",
+      selectedNodeId: "n_vav1",
       matrixInspectType: "receptor",
       matrixInspectId: data.receptors[0] ? data.receptors[0].id : null,
       refSource: "all",
@@ -597,16 +597,35 @@
         })
         .join("");
 
-      const layerBands =
-        '<g opacity="0.58" font-size="11" font-weight="700" fill="#64748b">' +
-        '<text x="16" y="34">L1 膜表面受体层</text>' +
-        '<text x="16" y="176">L2 胞内模体与近端接头层</text>' +
-        '<text x="16" y="340">L3 核心信号整合 / 截断枢纽层</text>' +
-        '<text x="16" y="500">L4 下游免疫效应输出层</text>' +
-        "</g>";
+      const isSixLayer = state.diagramId === "tyrosine_integration";
+      const vbWidth = 1320;
+      const vbHeight = isSixLayer ? 840 : 620;
+      const layerBands = isSixLayer
+        ? '<g opacity="0.62" font-size="11" font-weight="700" fill="#64748b">' +
+          '<line x1="12" y1="142" x2="1308" y2="142" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<line x1="12" y1="278" x2="1308" y2="278" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<line x1="12" y1="422" x2="1308" y2="422" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<line x1="12" y1="568" x2="1308" y2="568" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<line x1="12" y1="708" x2="1308" y2="708" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<text x="16" y="30">L1 膜表面受体层</text>' +
+          '<text x="16" y="160">L2 胞内模体与近端激酶 / 磷酸酶层</text>' +
+          '<text x="16" y="298">L3 上游整合支架与并行分支层（LAT/NTAL vs. SLP-76 Y128/Y113 vs. PI3K-Akt）</text>' +
+          '<text x="16" y="442">L4 核心激活开关检查点（Vav1 突破 c-Cbl）与突触拆解层（c-Abl → Crk）</text>' +
+          '<text x="16" y="586">L5 下游效应执行枢纽层（PLC-γ1/2 · EVL/F-actin · NF-κB p65）</text>' +
+          '<text x="16" y="726">L6 最终 NK 细胞效应输出层</text>' +
+          "</g>"
+        : '<g opacity="0.62" font-size="11" font-weight="700" fill="#64748b">' +
+          '<line x1="12" y1="148" x2="1308" y2="148" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<line x1="12" y1="302" x2="1308" y2="302" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<line x1="12" y1="466" x2="1308" y2="466" stroke="#e2e8f0" stroke-dasharray="4 4" />' +
+          '<text x="16" y="32">L1 膜表面 / 内体受体层</text>' +
+          '<text x="16" y="168">L2 非酪氨酸胞内模体与近端接头层</text>' +
+          '<text x="16" y="322">L3 泛素化 / 抗病毒核心信号枢纽层</text>' +
+          '<text x="16" y="486">L4 下游免疫效应输出层</text>' +
+          "</g>";
 
       document.getElementById("pathway-svg-wrap").innerHTML =
-        '<svg class="pathway-svg" viewBox="0 0 1320 620">' +
+        '<svg class="pathway-svg" viewBox="0 0 ' + vbWidth + " " + vbHeight + '">' +
         "<defs>" +
         '<marker id="arrow-std" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" /></marker>' +
         '<marker id="arrow-hl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" /></marker>' +

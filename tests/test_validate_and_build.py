@@ -459,6 +459,46 @@ class TestValidateAndBuild(unittest.TestCase):
             "n_hemitam_rec must not connect directly into ITAM adaptor node n_itam_syk",
         )
 
+    def test_slp76_vav1_lat_plcg_causal_hierarchy(self) -> None:
+        data = json.loads((ROOT / "data" / "atlas_data.json").read_text(encoding="utf-8"))
+        diag = data["pathways"]["tyrosine_integration"]
+        nodes = {n["id"]: n for n in diag["nodes"]}
+        edge_pairs = {(e["from"], e["to"]): e for e in diag["edges"]}
+
+        # Separate explicit nodes for LAT/NTAL, SLP-76, PI3K-Akt, Vav1, PLCγ1/2, Cytoskeleton/NF-κB
+        for nid in ("n_lat_ntal", "n_slp76", "n_pi3k_akt", "n_vav1", "n_plcg", "n_actin_nfkb"):
+            self.assertIn(nid, nodes, f"Missing dedicated hierarchy node {nid}")
+
+        # Exact vertical ordering (strictly top-to-bottom causal layers):
+        # L3 (SLP-76 / LAT) < L4 (Vav1) < L5 (PLCγ / Actin+NF-κB) < L6 (Effectors)
+        self.assertLess(nodes["n_slp76"]["y"], nodes["n_vav1"]["y"])
+        self.assertLess(nodes["n_vav1"]["y"], nodes["n_plcg"]["y"])
+        self.assertLess(nodes["n_plcg"]["y"], nodes["n_cytotox"]["y"])
+
+        # Key PubMed-verified causal edges
+        required_edges = [
+            ("n_itam_syk", "n_lat_ntal"),
+            ("n_itam_syk", "n_slp76"),
+            ("n_dap10_yinm", "n_slp76"),
+            ("n_itsm_sap", "n_slp76"),
+            ("n_slp76", "n_vav1"),
+            ("n_vav1", "n_plcg"),
+            ("n_lat_ntal", "n_plcg"),
+            ("n_vav1", "n_actin_nfkb"),
+            ("n_pi3k_akt", "n_actin_nfkb"),
+            ("n_itim_shp", "n_vav1"),
+            ("n_itim_shp", "n_lat_ntal"),
+            ("n_itim_shp", "n_plcg"),
+        ]
+        for pair in required_edges:
+            self.assertIn(pair, edge_pairs, f"Missing required causal edge {pair}")
+
+        # NKG2D-DAP10 is LAT-independent (PMID: 23396805)
+        self.assertNotIn(("n_dap10_yinm", "n_lat_ntal"), edge_pairs)
+        # SHP-1 inhibition edges must be marked as relation == "inhibits"
+        for target in ("n_vav1", "n_lat_ntal", "n_plcg"):
+            self.assertEqual(edge_pairs[("n_itim_shp", target)]["relation"], "inhibits")
+
 
 if __name__ == "__main__":
     unittest.main()

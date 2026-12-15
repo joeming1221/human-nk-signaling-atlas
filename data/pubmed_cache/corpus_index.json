@@ -1,6 +1,6 @@
 {
-  "total": 52,
-  "oa_fulltext_count": 13,
+  "total": 64,
+  "oa_fulltext_count": 15,
   "pmids": {
     "35757695": {
       "pmid": "35757695",
@@ -534,6 +534,128 @@
       "doi": "10.1038/s41467-023-40755-3",
       "source_type": "abstract",
       "cache_file": "motif_exact_abstracts.json"
+    },
+    "22786724": {
+      "pmid": "22786724",
+      "title": "Complementary phosphorylation sites in the adaptor protein SLP-76 promote synergistic activation of natural killer cells.",
+      "authors": "Kim HS, Long EO",
+      "journal": "Science signaling",
+      "pubdate": "2012 Jul 10",
+      "doi": "10.1126/scisignal.2002754",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "20189481": {
+      "pmid": "20189481",
+      "title": "Synergistic signals for natural cytotoxicity are required to overcome inhibition by c-Cbl ubiquitin ligase.",
+      "authors": "Kim HS, Das A, Gross CC et al.",
+      "journal": "Immunity",
+      "pubdate": "2010 Feb 26",
+      "doi": "10.1016/j.immuni.2010.02.004",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "23396805": {
+      "pmid": "23396805",
+      "title": "Signaling for synergistic activation of natural killer cells.",
+      "authors": "Kwon HJ, Kim HS",
+      "journal": "Immune network",
+      "pubdate": "2012 Dec",
+      "doi": "10.4110/in.2012.12.6.240",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_23396805.json",
+      "abstract_file": "slp76_vav1_abstracts.json"
+    },
+    "27221712": {
+      "pmid": "27221712",
+      "title": "Dephosphorylation of the adaptor LAT and phospholipase C-γ by SHP-1 inhibits natural killer cell cytotoxicity.",
+      "authors": "Matalon O, Fried S, Ben-Shmuel A et al.",
+      "journal": "Science signaling",
+      "pubdate": "2016 May 24",
+      "doi": "10.1126/scisignal.aad6182",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "21632469": {
+      "pmid": "21632469",
+      "title": "Integration of activating and inhibitory receptor signaling by regulated phosphorylation of Vav1 in immune cells.",
+      "authors": "Mesecke S, Urlaub D, Busch H et al.",
+      "journal": "Science signaling",
+      "pubdate": "2011 May 31",
+      "doi": "10.1126/scisignal.2001325",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "12917349": {
+      "pmid": "12917349",
+      "title": "Vav1 dephosphorylation by the tyrosine phosphatase SHP-1 as a mechanism for inhibition of cellular cytotoxicity.",
+      "authors": "Stebbins CC, Watzl C, Billadeau DD et al.",
+      "journal": "Molecular and cellular biology",
+      "pubdate": "2003 Sep",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "18835194": {
+      "pmid": "18835194",
+      "title": "Inhibitory receptor signaling via tyrosine phosphorylation of the adaptor Crk.",
+      "authors": "Peterson ME, Long EO",
+      "journal": "Immunity",
+      "pubdate": "2008 Oct 17",
+      "doi": "10.1016/j.immuni.2008.07.014",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "16150947": {
+      "pmid": "16150947",
+      "title": "Synergy among receptors on resting NK cells for the activation of natural cytotoxicity and cytokine secretion.",
+      "authors": "Bryceson YT, March ME, Ljunggren HG et al.",
+      "journal": "Blood",
+      "pubdate": "2006 Jan 01",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "17100877": {
+      "pmid": "17100877",
+      "title": "Activation, coactivation, and costimulation of resting human natural killer cells.",
+      "authors": "Bryceson YT, March ME, Ljunggren HG et al.",
+      "journal": "Immunological reviews",
+      "pubdate": "2006 Dec",
+      "doi": "10.1111/j.1600-065X.2006.00457.x",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "27221592": {
+      "pmid": "27221592",
+      "title": "Stepwise phosphorylation of p65 promotes NF-κB activation and NK cell responses during target cell recognition.",
+      "authors": "Kwon HJ, Choi GE, Ryu S et al.",
+      "journal": "Nature communications",
+      "pubdate": "2016 May 25",
+      "doi": "10.1038/ncomms11686",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_27221592.json",
+      "abstract_file": "slp76_vav1_abstracts.json"
+    },
+    "28736554": {
+      "pmid": "28736554",
+      "title": "Differential Requirements for Src-Family Kinases in SYK or ZAP70-Mediated SLP-76 Phosphorylation in Lymphocytes.",
+      "authors": "Fasbender F, Claus M, Wingert S et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2017",
+      "doi": "10.3389/fimmu.2017.00789",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
+    },
+    "28042374": {
+      "pmid": "28042374",
+      "title": "Cbl ubiquitin ligases mediate the inhibition of natural killer cell activity.",
+      "authors": "Matalon O, Barda-Saad M",
+      "journal": "Communicative & integrative biology",
+      "pubdate": "2016",
+      "doi": "10.1080/19420889.2016.1216739",
+      "source_type": "abstract",
+      "cache_file": "slp76_vav1_abstracts.json"
     }
   }
 }
