@@ -492,7 +492,8 @@
       "pathway_diagram_id": "tyrosine_integration",
       "pathway_node_ids": [
         "n_hemitam_rec",
-        "n_itam_syk",
+        "n_hemitam_syk",
+        "n_vav_pi3k",
         "n_cytotox",
         "n_cytokine"
       ],
@@ -530,7 +531,8 @@
       "pathway_diagram_id": "tyrosine_integration",
       "pathway_node_ids": [
         "n_hemitam_rec",
-        "n_itam_syk",
+        "n_hemitam_syk",
+        "n_lat_slp",
         "n_cytotox",
         "n_cytokine"
       ],
@@ -731,7 +733,7 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_crk_ship",
+        "n_crk_inh",
         "n_vav_pi3k"
       ],
       "signaling_steps": [
@@ -773,7 +775,7 @@
       "pathway_node_ids": [
         "n_itim_rec",
         "n_itim_shp",
-        "n_crk_ship",
+        "n_crk_inh",
         "n_vav_pi3k"
       ],
       "signaling_steps": [
@@ -852,7 +854,7 @@
       "pathway_diagram_id": "tyrosine_integration",
       "pathway_node_ids": [
         "n_itim_rec",
-        "n_crk_ship",
+        "n_tigit_ship",
         "n_vav_pi3k",
         "n_cytotox",
         "n_cytokine"
@@ -889,7 +891,7 @@
       "human_ligands": [
         "CD155 (PVR，与 CD226、TIGIT 共享竞争轴)"
       ],
-      "adaptor_coupling": "胞内尾含 ITIM（注：人源 CD96 亦存 YXXM 潜在活化序列的文献争议，当前已检索摘要与 OA 全文将其归入含 ITIM 的抑制性检查点）",
+      "adaptor_coupling": "胞内尾直接携带 ITIM（当前已检索综述将其归入含 ITIM 的抑制性检查点）",
       "motif_ids": [
         "ITIM"
       ],
@@ -1091,8 +1093,7 @@
       "cross_lineage_comparison": "横跨人源 NK、T 与 B 细胞的 TNFRSF TRAF 依赖共刺激分子",
       "pmids": [
         "30405612",
-        "32117298",
-        "33013909"
+        "32117298"
       ],
       "evidence_summary": "30405612 确认 CD27 为 TRAF（含 TRAF5）依赖的淋巴细胞激活 TNFRSF 成员；32117298 记录人肿瘤浸润 CD27- NK 亚群失能特征。"
     },
@@ -1279,9 +1280,7 @@
       "lineage": "t",
       "is_nk_backbone": false,
       "role": "costimulatory",
-      "paired_with": [
-        "nk_tigit"
-      ],
+      "paired_with": [],
       "expression_context": "表达于人源 CD8+ T 细胞及部分效应 T 细胞亚群",
       "human_ligands": [
         "CD155 (PVR) 与 CD112 (Nectin-2)"
@@ -1298,13 +1297,14 @@
         "招募 Grb2 协同放大 T 细胞活化与杀伤"
       ],
       "downstream_effects": "促进 CD8+ T 细胞抗肿瘤与抗病毒效应，并与 TIGIT 形成配体竞争平衡",
-      "cross_lineage_comparison": "与 NK 细胞 CD226 共用同一受体与 ITT-like 信号模块，受肿瘤中 TIGIT 的竞争或纳米簇抑制",
+      "cross_lineage_comparison": "与 NK 细胞 CD226 共用同一受体与 ITT-like 信号模块，在人肿瘤与外周血 T 细胞中受 TIGIT 竞争或诱导纳米簇抑制",
       "pmids": [
         "26552706",
         "25743219",
-        "32117298"
+        "32117298",
+        "37596248"
       ],
-      "evidence_summary": "26552706、25743219 与 32117298 证实 CD226 在人 CD8+ T 细胞与 NK 细胞中共享配体及与 TIGIT 的竞争调控轴。"
+      "evidence_summary": "26552706、25743219 与 32117298 证实 CD226 在人 CD8+ T 细胞与 NK 细胞中共享配体竞争轴；37596248 在人肿瘤与外周血样本中证实 TIGIT 可独立于 CD226 经纳米簇抑制 T 细胞活化。"
     },
     {
       "id": "t_pd1",
@@ -1523,8 +1523,7 @@
       "cross_lineage_comparison": "典型“ITIM → 脂质磷酸酶 SHIP-1 耗竭 PIP3”范式，与 NK KIR-L/B 细胞 CD22 主走的“ITIM → 蛋白磷酸酶 SHP-1”形成教科书级对照",
       "pmids": [
         "29681901",
-        "11043768",
-        "35408889"
+        "11043768"
       ],
       "evidence_summary": "PMC OA 综述 29681901 与 11043768 明确 FcγRIIB 经 ITIM 招募 SHIP-1 水解 PIP3 为 PIP2 抑制 PI3K 通路（SHP-1 对其可替代/非必需）。"
     },
@@ -1799,8 +1798,8 @@
           "layer": "receptor",
           "polarity": "activating",
           "description": "人源 NK 经典 ITAM 依赖激活受体：CD16/NKp46/NKp30 偶联 CD3ζ 与 FcRγ，NKp44/KIR-S/CD94-NKG2C 偶联 DAP12。",
-          "x": 115,
-          "y": 75,
+          "x": 118,
+          "y": 80,
           "pmids": [
             "35757695",
             "9655483",
@@ -1813,9 +1812,9 @@
           "sublabel": "识别 AICL / KACL",
           "layer": "receptor",
           "polarity": "costimulatory",
-          "description": "NKC 编码的 C 型凝集素样受体，分别通过非典型 hemITAM 样模体与氨基端 hemITAM 传导激活/共激活信号。",
-          "x": 285,
-          "y": 75,
+          "description": "NKC 编码的 C 型凝集素样受体，分别通过非典型 hemITAM 样模体与氨基端 hemITAM 传导激活/共激活信号，不依赖 ITAM 接头蛋白。",
+          "x": 333,
+          "y": 80,
           "pmids": [
             "29208681",
             "23609447",
@@ -1829,8 +1828,8 @@
           "layer": "receptor",
           "polarity": "activating",
           "description": "人源 NK 核心应激识别激活受体，在人体中严格仅与同源二聚体接头 DAP10 偶联。",
-          "x": 445,
-          "y": 75,
+          "x": 548,
+          "y": 80,
           "pmids": [
             "35757695",
             "32075046",
@@ -1844,8 +1843,8 @@
           "layer": "receptor",
           "polarity": "costimulatory",
           "description": "与 TIGIT、CD96 竞争结合 CD155 的激活共受体，依赖胞内 ITT-like 模体促进颗粒极化与杀伤。",
-          "x": 595,
-          "y": 75,
+          "x": 763,
+          "y": 80,
           "pmids": [
             "26552706",
             "25743219",
@@ -1859,8 +1858,8 @@
           "layer": "receptor",
           "polarity": "switch",
           "description": "SLAM 家族双向开关受体，正常表达 SAP 时与其他激活受体协同，缺乏功能性 SAP 时转为抑制。",
-          "x": 750,
-          "y": 75,
+          "x": 978,
+          "y": 80,
           "pmids": [
             "15713798",
             "17215871",
@@ -1870,12 +1869,12 @@
         {
           "id": "n_itim_rec",
           "label": "KIR-L / NKG2A / LILRB1",
-          "sublabel": "Siglec-7/9 · TIGIT · PD-1*",
+          "sublabel": "Siglec-7,9 · TIGIT · PD-1*",
           "layer": "receptor",
           "polarity": "inhibitory",
           "description": "人源 NK 抑制性受体与检查点：HLA-I 特异性 KIR-L/NKG2A/LILRB1 及非 HLA-I 受体 TIGIT/CD96/Siglec-7,9/LAIR-1 与肿瘤诱导型 PD-1。",
-          "x": 925,
-          "y": 75,
+          "x": 1193,
+          "y": 80,
           "pmids": [
             "33013909",
             "32117298",
@@ -1889,23 +1888,38 @@
           "sublabel": "CD3ζ/FcRγ/DAP12 · SFKs",
           "layer": "motif",
           "polarity": "activating",
-          "description": "Src 家族激酶磷酸化 YxxL/Ix(6-8)YxxL/I 双酪氨酸后，招募并激活串联 SH2 激酶 Syk 与 ZAP-70。",
-          "x": 175,
-          "y": 205,
+          "description": "Src 家族激酶磷酸化接头蛋白 YxxL/Ix(6-8)YxxL/I 双酪氨酸后，招募并激活串联 SH2 激酶 Syk 与 ZAP-70。",
+          "x": 118,
+          "y": 220,
           "pmids": [
             "35757695",
             "38411263"
           ]
         },
         {
+          "id": "n_hemitam_syk",
+          "label": "hemITAM → Syk",
+          "sublabel": "单拷贝酪氨酸 · 无接头",
+          "layer": "motif",
+          "polarity": "costimulatory",
+          "description": "NKp80/NKp65 胞内单拷贝 hemITAM 直接磷酸化并招募 Syk 激酶（不依赖 CD3ζ/FcRγ/DAP12）；NKp80 第 6 位 Arg6 主动调低 Syk 招募强度。",
+          "x": 333,
+          "y": 220,
+          "pmids": [
+            "29208681",
+            "23609447",
+            "20194751"
+          ]
+        },
+        {
           "id": "n_dap10_yinm",
           "label": "DAP10 YxxM 模体",
-          "sublabel": "p85-PI3K + Grb2–Vav1",
+          "sublabel": "p85-PI3K + Grb2-Vav1",
           "layer": "motif",
           "polarity": "activating",
           "description": "DAP10 胞内 YxxM 磷酸化后必须同时结合 p85-PI3K 与 Grb2–Vav1 中间体，才能触发完整钙内流与细胞毒杀伤。",
-          "x": 445,
-          "y": 205,
+          "x": 548,
+          "y": 220,
           "pmids": [
             "16582911",
             "32075046",
@@ -1919,8 +1933,8 @@
           "layer": "motif",
           "polarity": "costimulatory",
           "description": "CD226 的保守酪氨酸-天冬酰胺 ITT-like 模体磷酸化后结合 Grb2，向下游激活 Vav1、PI3K 与 PLC-γ1。",
-          "x": 605,
-          "y": 205,
+          "x": 763,
+          "y": 220,
           "pmids": [
             "26552706",
             "21324660"
@@ -1933,8 +1947,8 @@
           "layer": "motif",
           "polarity": "switch",
           "description": "SAP 结合磷酸化 ITSM 并招募 Fyn 激酶，同时阻断 SHP-1/SHP-2/SHIP/Csk 结合（无 SAP 时切向抑制）。",
-          "x": 755,
-          "y": 205,
+          "x": 978,
+          "y": 220,
           "pmids": [
             "15713798",
             "35408889"
@@ -1947,8 +1961,8 @@
           "layer": "motif",
           "polarity": "inhibitory",
           "description": "KIR-L、CD94/NKG2A 等 ITIM 磷酸化后招募 SHP-1/SHP-2，快速阻断激活突触。",
-          "x": 925,
-          "y": 205,
+          "x": 1193,
+          "y": 220,
           "pmids": [
             "32117298",
             "35408889",
@@ -1963,7 +1977,7 @@
           "polarity": "hub",
           "description": "Syk/ZAP-70 与共刺激通路共同汇聚至 LAT/SLP-76 支架与 PLCγ，驱动钙离子内流与 ERK/MAPK 活化。",
           "x": 220,
-          "y": 355,
+          "y": 385,
           "pmids": [
             "35757695",
             "26552706",
@@ -1972,13 +1986,13 @@
         },
         {
           "id": "n_vav_pi3k",
-          "label": "Vav1 / PI3K / EVL 整合枢纽",
+          "label": "Vav1 / PI3K / EVL 枢纽",
           "sublabel": "F-actin 聚合 · Akt / JNK",
           "layer": "hub",
           "polarity": "hub",
-          "description": "人源 NK 激活协同的核心整合点：ITAM、DAP10、CD226、2B4 共同驱动 Vav1、PI3K 及 EVL-WASP-VASP 介导的细胞骨架重排。",
-          "x": 525,
-          "y": 355,
+          "description": "人源 NK 激活协同的核心整合点：ITAM、hemITAM、DAP10、CD226、2B4 共同驱动 Vav1、PI3K 及 EVL-WASP-VASP 介导的细胞骨架重排。",
+          "x": 585,
+          "y": 385,
           "pmids": [
             "35757695",
             "16582911",
@@ -1987,19 +2001,33 @@
           ]
         },
         {
-          "id": "n_crk_ship",
-          "label": "c-Abl/Crk 与 TIGIT→SHIP-1",
-          "sublabel": "Grb2/β-arrestin 2 双重抑制",
+          "id": "n_crk_inh",
+          "label": "c-Abl → Crk 磷酸化失活",
+          "sublabel": "KIR / NKG2A 拆解突触",
           "layer": "hub",
           "polarity": "inhibitory",
-          "description": "抑制信号双管齐下：① KIR/NKG2A 诱导 c-Abl 磷酸化失活 Crk 并借 SHP-1 去磷酸化 Vav1；② TIGIT 的 ITT-like 借 Grb2 与 β-arrestin 2 招募 SHIP-1 终止 PI3K/MAPK 与 TRAF6/NF-κB。",
-          "x": 865,
-          "y": 355,
+          "description": "KIR-L 与 CD94/NKG2A 抑制信号除借 SHP-1 去磷酸化 Vav1 外，还诱导 c-Abl 磷酸化并失活小接头 Crk 以拆解杀伤突触。",
+          "x": 935,
+          "y": 385,
           "pmids": [
             "32117298",
             "23516982",
+            "23278746"
+          ]
+        },
+        {
+          "id": "n_tigit_ship",
+          "label": "TIGIT ITT-like → SHIP-1",
+          "sublabel": "Grb2 / β-arrestin 2 双支路",
+          "layer": "hub",
+          "polarity": "inhibitory",
+          "description": "TIGIT 磷酸化 Tyr225 后分别借 Grb2→SHIP-1 终止 PI3K/MAPK 抑杀伤，并借 β-arrestin 2→SHIP-1 抑制 TRAF6/NF-κB 阻断 IFN-γ。",
+          "x": 1193,
+          "y": 385,
+          "pmids": [
             "23154388",
-            "24817116"
+            "24817116",
+            "32117298"
           ]
         },
         {
@@ -2009,8 +2037,8 @@
           "layer": "effector",
           "polarity": "effector",
           "description": "当净信号超过激活阈值，F-actin 形成成熟杀伤突触并极化释放细胞毒颗粒，裂解病毒感染细胞或肿瘤靶细胞。",
-          "x": 370,
-          "y": 505,
+          "x": 380,
+          "y": 545,
           "pmids": [
             "35757695",
             "23516982",
@@ -2020,13 +2048,13 @@
         },
         {
           "id": "n_cytokine",
-          "label": "细胞因子分泌 (IFN-γ / TNF-α)",
-          "sublabel": "免疫调节与抗肿瘤放大",
+          "label": "细胞因子分泌 (IFN-γ)",
+          "sublabel": "IFN-γ / TNF-α 免疫放大",
           "layer": "effector",
           "polarity": "effector",
           "description": "协同激活 MAPK/NF-κB 等下游通路，诱导 NK 细胞大量分泌 IFN-γ 与 TNF-α 塑造后续适应性免疫。",
-          "x": 695,
-          "y": 505,
+          "x": 860,
+          "y": 545,
           "pmids": [
             "35757695",
             "32075046",
@@ -2049,9 +2077,9 @@
         {
           "id": "e2",
           "from": "n_hemitam_rec",
-          "to": "n_itam_syk",
+          "to": "n_hemitam_syk",
           "relation": "activates",
-          "label": "hemITAM 招募 Syk",
+          "label": "单拷贝 hemITAM",
           "pmids": [
             "29208681",
             "23609447",
@@ -2104,9 +2132,9 @@
         {
           "id": "e7",
           "from": "n_itim_rec",
-          "to": "n_crk_ship",
+          "to": "n_tigit_ship",
           "relation": "recruits",
-          "label": "TIGIT ITT-like→SHIP-1",
+          "label": "TIGIT Tyr225 磷酸化",
           "pmids": [
             "23154388",
             "24817116"
@@ -2130,6 +2158,28 @@
           "label": "激活 Vav / PI3K",
           "pmids": [
             "35757695"
+          ]
+        },
+        {
+          "id": "e22",
+          "from": "n_hemitam_syk",
+          "to": "n_lat_slp",
+          "relation": "activates",
+          "label": "Syk 触发杀伤/因子",
+          "pmids": [
+            "29208681",
+            "20194751"
+          ]
+        },
+        {
+          "id": "e23",
+          "from": "n_hemitam_syk",
+          "to": "n_vav_pi3k",
+          "relation": "activates",
+          "label": "协同激活放大",
+          "pmids": [
+            "23609447",
+            "32117298"
           ]
         },
         {
@@ -2189,17 +2239,28 @@
         {
           "id": "e15",
           "from": "n_itim_shp",
-          "to": "n_crk_ship",
+          "to": "n_crk_inh",
           "relation": "modulates",
-          "label": "c-Abl 磷酸化失活 Crk",
+          "label": "诱导 c-Abl 失活 Crk",
           "pmids": [
             "32117298",
             "23516982"
           ]
         },
         {
+          "id": "e24",
+          "from": "n_crk_inh",
+          "to": "n_cytotox",
+          "relation": "inhibits",
+          "label": "阻断突触极化杀伤",
+          "pmids": [
+            "23516982",
+            "23278746"
+          ]
+        },
+        {
           "id": "e16",
-          "from": "n_crk_ship",
+          "from": "n_tigit_ship",
           "to": "n_vav_pi3k",
           "relation": "inhibits",
           "label": "SHIP-1 截断 PI3K/MAPK",
@@ -2209,7 +2270,7 @@
         },
         {
           "id": "e17",
-          "from": "n_crk_ship",
+          "from": "n_tigit_ship",
           "to": "n_cytokine",
           "relation": "inhibits",
           "label": "阻断 TRAF6/NF-κB 抑 IFN-γ",
@@ -2274,9 +2335,9 @@
           "sublabel": "TNFRSF 共刺激（CD137L）",
           "layer": "receptor",
           "polarity": "costimulatory",
-          "description": "人源活化 NK 细胞诱导表达的 TNFR 超家族受体，三聚体配体结合后不依赖酪氨酸磷酸化而借多酸性序列招募 TRAF。",
-          "x": 220,
-          "y": 75,
+          "description": "人源活化 NK 细胞诱导表达的 TNFR 超家族受体，三聚体配体结合后不依赖酪氨酸磷酸化而借胞内模体招募 TRAF。",
+          "x": 280,
+          "y": 80,
           "pmids": [
             "30524423",
             "26773716",
@@ -2290,8 +2351,8 @@
           "layer": "receptor",
           "polarity": "activating",
           "description": "人源 NK 细胞表达的表面（TLR2）与内体（TLR7/TLR8，尤其在 CD56bright NK）模式识别受体，走 MyD88 依赖分支。",
-          "x": 575,
-          "y": 75,
+          "x": 700,
+          "y": 80,
           "pmids": [
             "32377528",
             "37451320"
@@ -2304,8 +2365,8 @@
           "layer": "receptor",
           "polarity": "activating",
           "description": "唯一不依赖 MyD88、专一通过 TIR 结构域招募 TRIF (TICAM-1) 的人源 TLR。",
-          "x": 865,
-          "y": 75,
+          "x": 1080,
+          "y": 80,
           "pmids": [
             "32377528",
             "14751757"
@@ -2313,13 +2374,13 @@
         },
         {
           "id": "nt_traf_comp",
-          "label": "多酸性 TRAF 结合模体",
-          "sublabel": "TTQEE / PEEEE → TRAF1/2/3 + cIAP1/2",
+          "label": "TRAF 结合模体信号体",
+          "sublabel": "4-1BB(TTQEE/PEEEE) · CD27",
           "layer": "motif",
           "polarity": "costimulatory",
-          "description": "CD137 胞内尾 234TTQEE238 与 246PEEEE250 招募 TRAF1/2/3 与 cIAP1/2 组装泛素化信号体（CD27 经 TRAF2/5）。",
-          "x": 220,
-          "y": 205,
+          "description": "4-1BB 胞内尾 234TTQEE238 与 246PEEEE250 招募 TRAF1/2/3 与 cIAP1/2 组装泛素化信号体；CD27 经 TRAF（含 TRAF5）传导共刺激。",
+          "x": 280,
+          "y": 220,
           "pmids": [
             "30524423",
             "30405612"
@@ -2327,13 +2388,13 @@
         },
         {
           "id": "nt_myd88",
-          "label": "TIR 结构域 → MyD88 / IRAK",
+          "label": "TIR → MyD88 / IRAK",
           "sublabel": "TRAF6 + TAB2 复合物",
           "layer": "motif",
           "polarity": "activating",
           "description": "约 200 aa 胞内 TIR 结构域同源招募 MyD88，进而活化 IRAKs 并组装 TRAF6/TAB2 泛素信号复合物。",
-          "x": 575,
-          "y": 205,
+          "x": 700,
+          "y": 220,
           "pmids": [
             "32377528",
             "15642149",
@@ -2342,13 +2403,13 @@
         },
         {
           "id": "nt_trif",
-          "label": "TIR 结构域 → TRIF (TICAM-1)",
+          "label": "TIR → TRIF (TICAM-1)",
           "sublabel": "非 MyD88 专属接头",
           "layer": "motif",
           "polarity": "activating",
           "description": "TLR3 经胞内 TIR 结构域直接结合 TRIF（TICAM-1），启动非 MyD88 抗病毒信号分支。",
-          "x": 865,
-          "y": 205,
+          "x": 1080,
+          "y": 220,
           "pmids": [
             "32377528",
             "14751757"
@@ -2356,26 +2417,26 @@
         },
         {
           "id": "nt_nik",
-          "label": "TRAF3 K48 降解 → NIK",
+          "label": "TRAF3 降解 → NIK",
           "sublabel": "非经典 NF-κB2 分支",
           "layer": "hub",
           "polarity": "hub",
           "description": "cIAP1/2 对 TRAF3 进行 K48-泛素化降解，释放 NIK 激活非经典 NF-κB2 通路。",
-          "x": 135,
-          "y": 355,
+          "x": 170,
+          "y": 385,
           "pmids": [
             "30524423"
           ]
         },
         {
           "id": "nt_tak1",
-          "label": "K63-泛素化 → TAK1 枢纽",
-          "sublabel": "IKKβ/NF-κB1 · MKK/p38/ERK",
+          "label": "K63-泛素化 → TAK1",
+          "sublabel": "IKKβ/NF-κB1 · ERK / p38",
           "layer": "hub",
           "polarity": "hub",
           "description": "TRAF2（TNFRSF）与 TRAF6（TLR–MyD88）均以 K63-泛素化汇聚激活 TAK1，进而启动经典 NF-κB 与 MAPK（ERK/p38）级联。",
-          "x": 455,
-          "y": 355,
+          "x": 540,
+          "y": 385,
           "pmids": [
             "30524423",
             "32377528",
@@ -2389,8 +2450,8 @@
           "layer": "hub",
           "polarity": "hub",
           "description": "TRIF 下游独立驱动抗病毒干扰素应答与炎症因子产生，增强 NK 抗病毒活化。",
-          "x": 865,
-          "y": 355,
+          "x": 1080,
+          "y": 385,
           "pmids": [
             "32377528",
             "14751757"
@@ -2398,13 +2459,13 @@
         },
         {
           "id": "nt_survival",
-          "label": "抗凋亡、增殖与抗肿瘤共刺激",
-          "sublabel": "NF-κB1/2 协同维持 NK 存活",
+          "label": "抗凋亡与增殖共刺激",
+          "sublabel": "NF-κB1/2 维持 NK 存活",
           "layer": "effector",
           "polarity": "effector",
           "description": "4-1BB 等 TNFRSF 信号抑制活化免疫细胞凋亡，显著提升 NK 与 CTL 增殖及持久抗肿瘤效应。",
-          "x": 240,
-          "y": 505,
+          "x": 310,
+          "y": 545,
           "pmids": [
             "30524423",
             "26773716"
@@ -2412,13 +2473,13 @@
         },
         {
           "id": "nt_innate_out",
-          "label": "IFN-γ、α-防御素与趋化因子释放",
+          "label": "IFN-γ 与 α-防御素释放",
           "sublabel": "病原感知与抗肿瘤增敏",
           "layer": "effector",
           "polarity": "effector",
           "description": "TLR 信号在人源 NK 细胞（尤其 CD56bright 亚群）中诱导 IFN-γ、α-防御素与促炎因子分泌并提升杀伤活性。",
-          "x": 690,
-          "y": 505,
+          "x": 860,
+          "y": 545,
           "pmids": [
             "32377528",
             "37451320",
@@ -2432,9 +2493,10 @@
           "from": "nt_41bb",
           "to": "nt_traf_comp",
           "relation": "recruits",
-          "label": "三聚化招募 TRAF1/2/3",
+          "label": "三聚化招募 TRAF",
           "pmids": [
-            "30524423"
+            "30524423",
+            "30405612"
           ]
         },
         {
@@ -2871,7 +2933,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/23278746/",
       "source_type": "abstract",
       "supported_topics": [
-        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断"
+        "急性免疫突触整合：多受体协同激活 vs. 抑制受体精准截断",
+        "通路:tyrosine_integration"
       ]
     },
     "23516982": {
@@ -3208,12 +3271,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/33013909/",
       "source_type": "pmc_oa_fulltext",
       "supported_topics": [
-        "CD27 (TNFRSF7)",
         "CD94/NKG2A",
         "CD94/NKG2C",
         "CD96 (TACTILE)",
         "KIR-L (抑制性 KIR：KIR2DL/3DL)",
-        "KIR-S (激活性 KIR：KIR2DS/3DS)"
+        "KIR-S (激活性 KIR：KIR2DS/3DS)",
+        "LAIR-1 (CD305)"
       ]
     },
     "35408889": {
@@ -3228,10 +3291,10 @@
       "supported_topics": [
         "CD244 (2B4, SLAMF4)",
         "CD28",
-        "FcγRIIB (CD32B)",
         "LAIR-1 (CD305)",
         "NTB-A (SLAMF6)",
-        "PD-1 (CD279, 肿瘤诱导型 NK)"
+        "PD-1 (CD279, 肿瘤诱导型 NK)",
+        "PD-1 (T 细胞核心检查点)"
       ]
     },
     "35757695": {
@@ -3301,6 +3364,19 @@
         "Siglec-10 / LILRB1 (巨噬细胞)",
         "模体:ITIM",
         "模体:ITSM"
+      ]
+    },
+    "37596248": {
+      "pmid": "37596248",
+      "title": "TIGIT can inhibit T cell activation via ligation-induced nanoclusters, independent of CD226 co-stimulation.",
+      "authors": "Worboys JD, Vowell KN, Hare RK et al.",
+      "journal": "Nature communications",
+      "pubdate": "2023 Aug 18",
+      "doi": "10.1038/s41467-023-40755-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37596248/",
+      "source_type": "abstract",
+      "supported_topics": [
+        "CD226 (T 细胞共刺激)"
       ]
     },
     "38411263": {

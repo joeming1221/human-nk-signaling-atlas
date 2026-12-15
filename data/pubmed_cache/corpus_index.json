@@ -1,5 +1,5 @@
 {
-  "total": 51,
+  "total": 52,
   "oa_fulltext_count": 13,
   "pmids": {
     "35757695": {
@@ -524,6 +524,16 @@
       "doi": "10.1126/scisignal.2000500",
       "source_type": "abstract",
       "cache_file": "dap10_abstracts.json"
+    },
+    "37596248": {
+      "pmid": "37596248",
+      "title": "TIGIT can inhibit T cell activation via ligation-induced nanoclusters, independent of CD226 co-stimulation.",
+      "authors": "Worboys JD, Vowell KN, Hare RK et al.",
+      "journal": "Nature communications",
+      "pubdate": "2023 Aug 18",
+      "doi": "10.1038/s41467-023-40755-3",
+      "source_type": "abstract",
+      "cache_file": "motif_exact_abstracts.json"
     }
   }
 }

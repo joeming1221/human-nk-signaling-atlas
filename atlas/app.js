@@ -63,14 +63,16 @@
 
   function filterReceptors(data, filters) {
     const motifMap = getMotifMap(data);
-    const lineages = new Set((filters && filters.lineages) || []);
+    const hasExplicitLineages = Boolean(filters && Array.isArray(filters.lineages));
+    if (hasExplicitLineages && filters.lineages.length === 0) return [];
+    const lineages = new Set(hasExplicitLineages ? filters.lineages : []);
     const system = (filters && filters.system) || "all";
     const role = (filters && filters.role) || "all";
     const motifId = (filters && filters.motifId) || "all";
     const query = ((filters && filters.query) || "").trim().toLowerCase();
 
     return (data.receptors || []).filter(function (rec) {
-      if (lineages.size > 0 && !lineages.has(rec.lineage)) return false;
+      if (hasExplicitLineages && !lineages.has(rec.lineage)) return false;
       if (role !== "all" && rec.role !== role) return false;
       if (motifId !== "all" && !(rec.motif_ids || []).includes(motifId)) return false;
       if (system !== "all") {
@@ -523,8 +525,12 @@
       const sub = activeNode ? getConnectedSubgraph(diag, activeNode.id) : { nodeIds: new Set(), edgeIds: new Set() };
       const hasSel = Boolean(activeNode);
 
-      const boxW = 166;
-      const boxH = 58;
+      const boxW = 186;
+      const boxH = 60;
+      const hlEdges = diag.edges.filter(function (e) { return hasSel && sub.edgeIds.has(e.id); });
+      const hlIndexMap = {};
+      hlEdges.forEach(function (e, i) { hlIndexMap[e.id] = i; });
+      const staggerTs = [0.34, 0.52, 0.68, 0.42, 0.60];
 
       const edgesSvg = diag.edges
         .map(function (e) {
@@ -539,28 +545,34 @@
           const x2 = dst.x;
           const y2 = dst.y - boxH / 2;
           let d;
+          let mx;
+          let my;
           if (Math.abs(src.y - dst.y) < 20) {
             const leftToRight = src.x < dst.x;
             const sx = leftToRight ? src.x + boxW / 2 : src.x - boxW / 2;
             const ex = leftToRight ? dst.x - boxW / 2 : dst.x + boxW / 2;
-            const cy = src.y - 26;
+            const cy = src.y - 34;
             d = "M " + sx + " " + src.y + " Q " + (sx + ex) / 2 + " " + cy + " " + ex + " " + dst.y;
+            mx = (sx + ex) / 2;
+            my = src.y - 24;
           } else {
             const midY = (y1 + y2) / 2;
             d = "M " + x1 + " " + y1 + " C " + x1 + " " + midY + ", " + x2 + " " + midY + ", " + x2 + " " + y2;
+            const t = hl ? staggerTs[hlIndexMap[e.id] % staggerTs.length] : 0.5;
+            const mt = 1 - t;
+            mx = mt * mt * mt * x1 + 3 * mt * mt * t * x1 + 3 * mt * t * t * x2 + t * t * t * x2;
+            my = mt * mt * mt * y1 + 3 * mt * mt * t * midY + 3 * mt * t * t * midY + t * t * t * y2;
           }
           const stroke = isInh ? "#dc2626" : hl ? "#1d4ed8" : "#64748b";
           const dash = isInh ? ' stroke-dasharray="6 4"' : "";
           const marker = isInh ? ' marker-end="url(#tbar-inh)"' : hl ? ' marker-end="url(#arrow-hl)"' : ' marker-end="url(#arrow-std)"';
-          const mx = (x1 + x2) / 2;
-          const my = Math.abs(src.y - dst.y) < 20 ? src.y - 20 : (y1 + y2) / 2;
           const cls = "svg-edge" + (hl ? " highlighted" : "") + (dim ? " dimmed" : "");
           return (
             '<g class="' + cls + '">' +
             '<path d="' + d + '" fill="none" stroke="' + stroke + '" stroke-width="' + (hl ? 2.6 : 1.7) + '"' + dash + marker + " />" +
             (hl
-              ? '<rect x="' + (mx - 66) + '" y="' + (my - 10) + '" width="132" height="18" rx="4" fill="#ffffff" stroke="' + stroke + '" stroke-width="0.9" opacity="0.96" />' +
-                '<text x="' + mx + '" y="' + (my + 3) + '" text-anchor="middle" font-size="10.5" font-weight="600" fill="' + stroke + '">' + escapeHtml(e.label) + "</text>"
+              ? '<rect x="' + (mx - 68) + '" y="' + (my - 10) + '" width="136" height="19" rx="4" fill="#ffffff" stroke="' + stroke + '" stroke-width="0.9" opacity="0.97" />' +
+                '<text x="' + mx + '" y="' + (my + 3.5) + '" text-anchor="middle" font-size="10.2" font-weight="600" fill="' + stroke + '">' + escapeHtml(e.label) + "</text>"
               : "") +
             "</g>"
           );
@@ -578,23 +590,23 @@
           return (
             '<g class="' + cls + '" data-node-id="' + escapeHtml(n.id) + '" role="button" tabindex="0">' +
             '<rect x="' + rx + '" y="' + ry + '" width="' + boxW + '" height="' + boxH + '" rx="9" fill="' + pal.fill + '" stroke="' + (isActive ? "#0f172a" : pal.stroke) + '" stroke-width="' + (isActive ? 2.8 : 1.6) + '" />' +
-            '<text x="' + n.x + '" y="' + (n.y - 4) + '" text-anchor="middle" font-size="12" font-weight="700" fill="' + pal.text + '">' + escapeHtml(n.label) + "</text>" +
-            '<text x="' + n.x + '" y="' + (n.y + 14) + '" text-anchor="middle" font-size="10.2" fill="#475569">' + escapeHtml(n.sublabel) + "</text>" +
+            '<text x="' + n.x + '" y="' + (n.y - 5) + '" text-anchor="middle" font-size="11.8" font-weight="700" fill="' + pal.text + '">' + escapeHtml(n.label) + "</text>" +
+            '<text x="' + n.x + '" y="' + (n.y + 14) + '" text-anchor="middle" font-size="10" fill="#475569">' + escapeHtml(n.sublabel) + "</text>" +
             "</g>"
           );
         })
         .join("");
 
       const layerBands =
-        '<g opacity="0.55" font-size="11" font-weight="700" fill="#64748b">' +
-        '<text x="14" y="34">L1 膜表面受体层</text>' +
-        '<text x="14" y="162">L2 胞内模体与近端接头层</text>' +
-        '<text x="14" y="312">L3 核心信号整合 / 截断枢纽层</text>' +
-        '<text x="14" y="462">L4 下游免疫效应输出层</text>' +
+        '<g opacity="0.58" font-size="11" font-weight="700" fill="#64748b">' +
+        '<text x="16" y="34">L1 膜表面受体层</text>' +
+        '<text x="16" y="176">L2 胞内模体与近端接头层</text>' +
+        '<text x="16" y="340">L3 核心信号整合 / 截断枢纽层</text>' +
+        '<text x="16" y="500">L4 下游免疫效应输出层</text>' +
         "</g>";
 
       document.getElementById("pathway-svg-wrap").innerHTML =
-        '<svg class="pathway-svg" viewBox="0 0 1040 575">' +
+        '<svg class="pathway-svg" viewBox="0 0 1320 620">' +
         "<defs>" +
         '<marker id="arrow-std" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" /></marker>' +
         '<marker id="arrow-hl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" /></marker>' +
@@ -725,19 +737,39 @@
         .join("");
     }
 
-    function resetFilters() {
-      state.filters = { lineages: ["nk"], system: "all", role: "all", motifId: "all", query: "" };
-      document.getElementById("global-search").value = "";
+    function resetFilterControlsFromState() {
+      document.getElementById("global-search").value = state.filters.query;
       document.querySelectorAll('input[name="lineage"]').forEach(function (cb) {
-        cb.checked = cb.value === "nk";
+        cb.checked = state.filters.lineages.includes(cb.value);
       });
       document.querySelectorAll("#filter-system .seg-btn").forEach(function (b) {
-        b.classList.toggle("active", b.dataset.system === "all");
+        b.classList.toggle("active", b.dataset.system === state.filters.system);
       });
       document.querySelectorAll("#filter-role .pill").forEach(function (b) {
-        b.classList.toggle("active", b.dataset.role === "all");
+        b.classList.toggle("active", b.dataset.role === state.filters.role);
       });
       renderMotifFilterPills();
+    }
+
+    function ensureReceptorVisible(rid) {
+      const r = recMap[rid];
+      if (!r) return;
+      if (!state.filters.lineages.includes(r.lineage)) {
+        state.filters.lineages.push(r.lineage);
+      }
+      const curHits = filterReceptors(data, state.filters);
+      if (!curHits.some(function (item) { return item.id === rid; })) {
+        state.filters.system = "all";
+        state.filters.role = "all";
+        state.filters.motifId = "all";
+        state.filters.query = "";
+      }
+      resetFilterControlsFromState();
+    }
+
+    function resetFilters() {
+      state.filters = { lineages: ["nk"], system: "all", role: "all", motifId: "all", query: "" };
+      resetFilterControlsFromState();
       renderExplorer();
     }
 
@@ -847,13 +879,7 @@
         } else {
           state.selectedType = "receptor";
           state.selectedId = rid;
-          const r = recMap[rid];
-          if (r && !state.filters.lineages.includes(r.lineage)) {
-            state.filters.lineages.push(r.lineage);
-            document.querySelectorAll('input[name="lineage"]').forEach(function (cb) {
-              cb.checked = state.filters.lineages.includes(cb.value);
-            });
-          }
+          ensureReceptorVisible(rid);
           renderExplorer();
         }
         return;
@@ -863,8 +889,10 @@
       if (filterByMotif) {
         state.filters.motifId = filterByMotif.dataset.filterByMotif;
         state.filters.lineages = ["nk", "t", "b", "myeloid"];
-        document.querySelectorAll('input[name="lineage"]').forEach(function (cb) { cb.checked = true; });
-        renderMotifFilterPills();
+        state.filters.system = "all";
+        state.filters.role = "all";
+        state.filters.query = "";
+        resetFilterControlsFromState();
         switchView("explorer");
         renderExplorer();
         return;
@@ -883,6 +911,7 @@
         const rid = jumpRec.dataset.jumpReceptor;
         state.selectedType = "receptor";
         state.selectedId = rid;
+        ensureReceptorVisible(rid);
         switchView("explorer");
         renderExplorer();
         return;
@@ -910,6 +939,15 @@
         renderMatrixView();
         return;
       }
+    });
+
+    // Keyboard accessibility (Enter / Space) for interactive cards and SVG nodes
+    document.querySelector(".app-main").addEventListener("keydown", function (ev) {
+      if (ev.key !== "Enter" && ev.key !== " ") return;
+      const target = ev.target.closest(".rec-card, .svg-node");
+      if (!target) return;
+      if (ev.key === " ") ev.preventDefault();
+      target.click();
     });
 
     document.getElementById("pathway-subtabs").addEventListener("click", function (ev) {

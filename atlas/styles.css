@@ -74,9 +74,6 @@ a:hover {
   color: #f8fafc;
   padding: 18px 24px 0;
   border-bottom: 1px solid #334155;
-  position: sticky;
-  top: 0;
-  z-index: 20;
 }
 
 .header-top {
@@ -276,8 +273,8 @@ a:hover {
   padding: 16px;
   box-shadow: var(--shadow);
   position: sticky;
-  top: 126px;
-  max-height: calc(100vh - 146px);
+  top: 16px;
+  max-height: calc(100vh - 32px);
   overflow-y: auto;
 }
 

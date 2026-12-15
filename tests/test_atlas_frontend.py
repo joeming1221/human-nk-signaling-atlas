@@ -112,6 +112,65 @@ class TestAtlasFrontend(unittest.TestCase):
         self.assertEqual(res.returncode, 0, f"Node test failed:\nSTDOUT:{res.stdout}\nSTDERR:{res.stderr}")
         self.assertIn("NODE_FRONTEND_TESTS_OK", res.stdout)
 
+    def test_svg_no_overlapping_nodes_and_within_viewbox(self) -> None:
+        import json
+
+        js = (ATLAS_DIR / "app.js").read_text(encoding="utf-8")
+        data = json.loads((ROOT / "data" / "atlas_data.json").read_text(encoding="utf-8"))
+
+        bw_m = re.search(r"const\s+boxW\s*=\s*(\d+)", js)
+        bh_m = re.search(r"const\s+boxH\s*=\s*(\d+)", js)
+        vb_m = re.search(r'viewBox="0 0 (\d+) (\d+)"', js)
+        self.assertIsNotNone(bw_m)
+        self.assertIsNotNone(bh_m)
+        self.assertIsNotNone(vb_m)
+        box_w, box_h = int(bw_m.group(1)), int(bh_m.group(1))
+        vb_w, vb_h = int(vb_m.group(1)), int(vb_m.group(2))
+
+        for diag_id, diag in data["pathways"].items():
+            nodes = diag["nodes"]
+            for n in nodes:
+                self.assertGreaterEqual(n["x"] - box_w / 2, 4, f"{diag_id}:{n['id']} clips left edge")
+                self.assertLessEqual(n["x"] + box_w / 2, vb_w - 4, f"{diag_id}:{n['id']} clips right edge")
+                self.assertGreaterEqual(n["y"] - box_h / 2, 4, f"{diag_id}:{n['id']} clips top edge")
+                self.assertLessEqual(n["y"] + box_h / 2, vb_h - 4, f"{diag_id}:{n['id']} clips bottom edge")
+            for i in range(len(nodes)):
+                for j in range(i + 1, len(nodes)):
+                    a, b = nodes[i], nodes[j]
+                    overlap_x = abs(a["x"] - b["x"]) < (box_w + 8)
+                    overlap_y = abs(a["y"] - b["y"]) < (box_h + 8)
+                    self.assertFalse(
+                        overlap_x and overlap_y,
+                        f"Overlapping SVG nodes in {diag_id}: {a['id']} ({a['x']},{a['y']}) vs {b['id']} ({b['x']},{b['y']})",
+                    )
+
+    def test_empty_lineage_selection_keyboard_and_sticky_header_fixes(self) -> None:
+        js = (ATLAS_DIR / "app.js").read_text(encoding="utf-8")
+        css = (ATLAS_DIR / "styles.css").read_text(encoding="utf-8")
+
+        # Important 1: empty lineages array [] must return 0 receptors (not all 43)
+        script = f"""
+        global.window = {{}};
+        require({str(DATA_JS)!r});
+        const atlas = require({str(ATLAS_DIR / "app.js")!r});
+        const data = global.window.ATLAS_DATA;
+        const noneSelected = atlas.filterReceptors(data, {{ lineages: [], system: "all", role: "all", motifId: "all", query: "" }});
+        if (noneSelected.length !== 0) throw new Error("Empty lineages [] should return 0, got " + noneSelected.length);
+        console.log("EMPTY_LINEAGES_OK");
+        """
+        res = subprocess.run(["node", "-e", script], capture_output=True, text=True, check=False)
+        self.assertEqual(res.returncode, 0, f"Empty lineage check failed: {res.stderr}")
+        self.assertIn("EMPTY_LINEAGES_OK", res.stdout)
+
+        # Important 2: cross-view motif filter resets conflicting system/role/query
+        self.assertIn("resetFilterControlsFromState", js)
+
+        # Important 4: keyboard accessibility for Enter/Space on cards & SVG nodes
+        self.assertIn('addEventListener("keydown"', js)
+
+        # Important 5: avoid hardcoded top: 126px colliding with sticky header
+        self.assertNotIn("top: 126px;", css)
+
 
 if __name__ == "__main__":
     unittest.main()

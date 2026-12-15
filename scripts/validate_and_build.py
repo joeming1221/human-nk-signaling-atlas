@@ -424,6 +424,16 @@ def validate_markdown_consistency(md_text: str, data: dict[str, Any]) -> list[st
         errors.append(f"Markdown missing PubMed URL for registered PMID: {p}")
     for p in extra_pmids:
         errors.append(f"Markdown cites unregistered PMID URL: {p}")
+
+    # Verify AUTO blocks are in sync with atlas_data.json while ignoring prose/user notes outside markers
+    has_all_markers = all(
+        f"<!-- AUTO:{name}:START -->" in md_text and f"<!-- AUTO:{name}:END -->" in md_text
+        for name in ("RECEPTOR_TABLE", "CROSS_LINEAGE_MATRIX", "REFERENCES")
+    )
+    if has_all_markers:
+        expected_md = sync_markdown_blocks(md_text, data)
+        if expected_md != md_text:
+            errors.append("Markdown AUTO blocks are out of sync with data/atlas_data.json; run --sync-md")
     return errors
 
 
@@ -464,13 +474,21 @@ def main(argv: list[str] | None = None) -> int:
         md_path.write_text(synced, encoding="utf-8")
         print(f"Synced AUTO blocks in {md_path}")
 
-    if args.check and md_path.exists():
-        md_errors = validate_markdown_consistency(md_path.read_text(encoding="utf-8"), data)
-        if md_errors:
-            print(f"MARKDOWN CONSISTENCY FAILED ({len(md_errors)} errors):", file=sys.stderr)
-            for err in md_errors:
-                print(f"  - {err}", file=sys.stderr)
+    if args.check:
+        expected_js = render_atlas_js(data)
+        if not atlas_js_path.exists():
+            print(f"JS SYNC CHECK FAILED: missing {atlas_js_path}; run --build-js", file=sys.stderr)
             return 1
+        if atlas_js_path.read_text(encoding="utf-8") != expected_js:
+            print(f"JS SYNC CHECK FAILED: {atlas_js_path} is out of sync with {atlas_json_path}; run --build-js", file=sys.stderr)
+            return 1
+        if md_path.exists():
+            md_errors = validate_markdown_consistency(md_path.read_text(encoding="utf-8"), data)
+            if md_errors:
+                print(f"MARKDOWN CONSISTENCY FAILED ({len(md_errors)} errors):", file=sys.stderr)
+                for err in md_errors:
+                    print(f"  - {err}", file=sys.stderr)
+                return 1
 
     print("OK: 0 validation errors.")
     return 0

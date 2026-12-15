@@ -408,6 +408,57 @@ class TestValidateAndBuild(unittest.TestCase):
         self.assertGreaterEqual(md_text.count("```mermaid"), 2)
         self.assertEqual(vb.validate_markdown_consistency(md_text, data), [])
 
+    def test_check_detects_stale_atlas_js_and_auto_blocks(self) -> None:
+        import validate_and_build as vb
+
+        data = make_minimal_valid_atlas()
+        with tempfile.TemporaryDirectory() as tmp:
+            troot = Path(tmp)
+            (troot / "data" / "pubmed_cache").mkdir(parents=True)
+            (troot / "docs").mkdir(parents=True)
+            (troot / "data" / "pubmed_cache" / "corpus_index.json").write_text(
+                json.dumps({"pmids": {k: {"title": v["title"], "source_type": "abstract", "cache_file": "x.json"} for k, v in data["references"].items()}}),
+                encoding="utf-8",
+            )
+            (troot / "data" / "atlas_data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            # Stale atlas_data.js must fail --check
+            (troot / "data" / "atlas_data.js").write_text("window.ATLAS_DATA = {};\n", encoding="utf-8")
+            md_ok = vb.sync_markdown_blocks(
+                "<!-- AUTO:RECEPTOR_TABLE:START -->\n<!-- AUTO:RECEPTOR_TABLE:END -->\n"
+                "<!-- AUTO:CROSS_LINEAGE_MATRIX:START -->\n<!-- AUTO:CROSS_LINEAGE_MATRIX:END -->\n"
+                "<!-- AUTO:REFERENCES:START -->\n<!-- AUTO:REFERENCES:END -->\n",
+                data,
+            )
+            (troot / "docs" / "human-nk-signaling-study-guide.md").write_text(md_ok, encoding="utf-8")
+            self.assertEqual(vb.main(["--root", str(troot), "--check"]), 1)
+
+            # Fresh JS + drifted AUTO block must also fail --check
+            (troot / "data" / "atlas_data.js").write_text(vb.render_atlas_js(data), encoding="utf-8")
+            drifted_md = md_ok.replace("低亲和力 IgG Fc 受体 IIIa", "过期旧描述")
+            (troot / "docs" / "human-nk-signaling-study-guide.md").write_text(drifted_md, encoding="utf-8")
+            self.assertEqual(vb.main(["--root", str(troot), "--check"]), 1)
+
+    def test_production_citations_and_hemitam_pathway_accuracy(self) -> None:
+        data = json.loads((ROOT / "data" / "atlas_data.json").read_text(encoding="utf-8"))
+        by_id = {r["id"]: r for r in data["receptors"]}
+
+        # Critical 1: zero unbacked claims / mismatched PMIDs
+        self.assertNotIn("YXXM", by_id["nk_cd96"]["adaptor_coupling"])
+        self.assertNotIn("33013909", by_id["nk_cd27"]["pmids"])
+        self.assertNotIn("35408889", by_id["b_fcgr2b"]["pmids"])
+        if "纳米簇" in by_id["t_cd226"]["cross_lineage_comparison"]:
+            self.assertIn("37596248", by_id["t_cd226"]["pmids"])
+            self.assertIn("37596248", data["references"])
+
+        # Critical 2: hemITAM receptors must connect to a dedicated hemITAM node, not ITAM adaptor node
+        diag = data["pathways"]["tyrosine_integration"]
+        hemitam_edges = [e for e in diag["edges"] if e["from"] == "n_hemitam_rec"]
+        self.assertTrue(hemitam_edges, "Missing edge from n_hemitam_rec")
+        self.assertTrue(
+            all(e["to"] != "n_itam_syk" for e in hemitam_edges),
+            "n_hemitam_rec must not connect directly into ITAM adaptor node n_itam_syk",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
