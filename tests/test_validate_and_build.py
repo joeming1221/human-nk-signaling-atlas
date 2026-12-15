@@ -392,6 +392,22 @@ class TestValidateAndBuild(unittest.TestCase):
         js_text = js_path.read_text(encoding="utf-8")
         self.assertTrue(js_text.startswith("window.ATLAS_DATA = "))
 
+    def test_production_markdown_consistent_with_atlas_data(self) -> None:
+        import validate_and_build as vb
+
+        md_path = ROOT / "docs" / "human-nk-signaling-study-guide.md"
+        atlas_path = ROOT / "data" / "atlas_data.json"
+        md_text = md_path.read_text(encoding="utf-8")
+        data = json.loads(atlas_path.read_text(encoding="utf-8"))
+
+        self.assertIn("https://pubmed.ncbi.nlm.nih.gov/disclaimer/", md_text)
+        self.assertIn("https://www.ncbi.nlm.nih.gov/home/about/policies/", md_text)
+        for marker in ("RECEPTOR_TABLE", "CROSS_LINEAGE_MATRIX", "REFERENCES"):
+            self.assertIn(f"<!-- AUTO:{marker}:START -->", md_text)
+            self.assertIn(f"<!-- AUTO:{marker}:END -->", md_text)
+        self.assertGreaterEqual(md_text.count("```mermaid"), 2)
+        self.assertEqual(vb.validate_markdown_consistency(md_text, data), [])
+
 
 if __name__ == "__main__":
     unittest.main()
