@@ -1,0 +1,529 @@
+{
+  "total": 51,
+  "oa_fulltext_count": 13,
+  "pmids": {
+    "35757695": {
+      "pmid": "35757695",
+      "title": "Role of the ITAM-Bearing Receptors Expressed by Natural Killer Cells in Cancer.",
+      "authors": "Medjouel Khlifi H, Guia S, Vivier E et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2022",
+      "doi": "10.3389/fimmu.2022.898745",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_35757695.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "33013909": {
+      "pmid": "33013909",
+      "title": "Inhibitory Receptors and Checkpoints in Human NK Cells, Implications for the Immunotherapy of Cancer.",
+      "authors": "Sivori S, Della Chiesa M, Carlomagno S et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2020",
+      "doi": "10.3389/fimmu.2020.02156",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_33013909.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "32117298": {
+      "pmid": "32117298",
+      "title": "NK Cell-Based Immune Checkpoint Inhibition.",
+      "authors": "Khan M, Arooj S, Wang H",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2020",
+      "doi": "10.3389/fimmu.2020.00167",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_32117298.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "35408889": {
+      "pmid": "35408889",
+      "title": "Immune Checkpoint Receptors Signaling in T Cells.",
+      "authors": "Baldanzi G",
+      "journal": "International journal of molecular sciences",
+      "pubdate": "2022 Mar 24",
+      "doi": "10.3390/ijms23073529",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_35408889.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "36742337": {
+      "pmid": "36742337",
+      "title": "NK cell education: Physiological and pathological influences.",
+      "authors": "Rascle P, Woolley G, Jost S et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2023",
+      "doi": "10.3389/fimmu.2023.1087155",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_36742337.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "32377528": {
+      "pmid": "32377528",
+      "title": "Toll-Like Receptors in Natural Killer Cells and Their Application for Immunotherapy.",
+      "authors": "Noh JY, Yoon SR, Kim TD et al.",
+      "journal": "Journal of immunology research",
+      "pubdate": "2020",
+      "doi": "10.1155/2020/2045860",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_32377528.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "30405612": {
+      "pmid": "30405612",
+      "title": "Role of TRAFs in Signaling Pathways Controlling T Follicular Helper Cell Differentiation and T Cell-Dependent Antibody Responses.",
+      "authors": "Pedros C, Altman A, Kong KF",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2018",
+      "doi": "10.3389/fimmu.2018.02412",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_30405612.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "30524423": {
+      "pmid": "30524423",
+      "title": "CD137 (4-1BB) Signalosome: Complexity Is a Matter of TRAFs.",
+      "authors": "Zapata JM, Perez-Chacon G, Carr-Baena P et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2018",
+      "doi": "10.3389/fimmu.2018.02618",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_30524423.json",
+      "abstract_file": "extra_abstracts.json"
+    },
+    "29681901": {
+      "pmid": "29681901",
+      "title": "Putting on the Brakes: Regulatory Kinases and Phosphatases Maintaining B Cell Anergy.",
+      "authors": "Franks SE, Cambier JC",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2018",
+      "doi": "10.3389/fimmu.2018.00665",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_29681901.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "30127720": {
+      "pmid": "30127720",
+      "title": "Microglial TREM2/DAP12 Signaling: A Double-Edged Sword in Neural Diseases.",
+      "authors": "Konishi H, Kiyama H",
+      "journal": "Frontiers in cellular neuroscience",
+      "pubdate": "2018",
+      "doi": "10.3389/fncel.2018.00206",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_30127720.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "37484024": {
+      "pmid": "37484024",
+      "title": "New hope for tumor immunotherapy: the macrophage-related \"do not eat me\" signaling pathway.",
+      "authors": "Deng H, Wang G, Zhao S et al.",
+      "journal": "Frontiers in pharmacology",
+      "pubdate": "2023",
+      "doi": "10.3389/fphar.2023.1228962",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_37484024.json",
+      "abstract_file": "extra_abstracts.json"
+    },
+    "31143186": {
+      "pmid": "31143186",
+      "title": "Sugar Free: Novel Immunotherapeutic Approaches Targeting Siglecs and Sialic Acids to Enhance Natural Killer Cell Cytotoxicity Against Cancer.",
+      "authors": "Daly J, Carlsten M, O'Dwyer M",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2019",
+      "doi": "10.3389/fimmu.2019.01047",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_31143186.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "24639677": {
+      "pmid": "24639677",
+      "title": "Human NK cells: from surface receptors to the therapy of leukemias and solid tumors.",
+      "authors": "Moretta L, Pietra G, Montaldo E et al.",
+      "journal": "Frontiers in immunology",
+      "pubdate": "2014",
+      "doi": "10.3389/fimmu.2014.00087",
+      "source_type": "pmc_oa_fulltext",
+      "cache_file": "oa_24639677.json",
+      "abstract_file": "all_abstracts.json"
+    },
+    "23516982": {
+      "pmid": "23516982",
+      "title": "Controlling natural killer cell responses: integration of signals for activation and inhibition.",
+      "authors": "Long EO, Kim HS, Liu D et al.",
+      "journal": "Annual review of immunology",
+      "pubdate": "2013",
+      "doi": "10.1146/annurev-immunol-020711-075005",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "33899224": {
+      "pmid": "33899224",
+      "title": "Human NK cells, their receptors and function.",
+      "authors": "Quatrini L, Della Chiesa M, Sivori S et al.",
+      "journal": "European journal of immunology",
+      "pubdate": "2021 Jul",
+      "doi": "10.1002/eji.202049028",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "30778167": {
+      "pmid": "30778167",
+      "title": "Human NK cells: surface receptors, inhibitory checkpoints, and translational applications.",
+      "authors": "Sivori S, Vacca P, Del Zotto G et al.",
+      "journal": "Cellular & molecular immunology",
+      "pubdate": "2019 May",
+      "doi": "10.1038/s41423-019-0206-4",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "38411263": {
+      "pmid": "38411263",
+      "title": "ITAM-based receptors in natural killer cells.",
+      "authors": "Aguilar OA, Fong LK, Lanier LL",
+      "journal": "Immunological reviews",
+      "pubdate": "2024 May",
+      "doi": "10.1111/imr.13313",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "29512837": {
+      "pmid": "29512837",
+      "title": "Natural killer cell cytotoxicity and its regulation by inhibitory receptors.",
+      "authors": "Kumar S",
+      "journal": "Immunology",
+      "pubdate": "2018 Jul",
+      "doi": "10.1111/imm.12921",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "25743219": {
+      "pmid": "25743219",
+      "title": "Balancing natural killer cell activation through paired receptors.",
+      "authors": "Martinet L, Smyth MJ",
+      "journal": "Nature reviews. Immunology",
+      "pubdate": "2015 Apr",
+      "doi": "10.1038/nri3799",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "18425106": {
+      "pmid": "18425106",
+      "title": "Up on the tightrope: natural killer cell activation and inhibition.",
+      "authors": "Lanier LL",
+      "journal": "Nature immunology",
+      "pubdate": "2008 May",
+      "doi": "10.1038/ni1581",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "18759921": {
+      "pmid": "18759921",
+      "title": "Negative signaling by inhibitory receptors: the NK cell paradigm.",
+      "authors": "Long EO",
+      "journal": "Immunological reviews",
+      "pubdate": "2008 Aug",
+      "doi": "10.1111/j.1600-065X.2008.00660.x",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "23278746": {
+      "pmid": "23278746",
+      "title": "Building tolerance by dismantling synapses: inhibitory receptor signaling in natural killer cells.",
+      "authors": "Huse M, Catherine Milanoski S, Abeyweera TP",
+      "journal": "Immunological reviews",
+      "pubdate": "2013 Jan",
+      "doi": "10.1111/imr.12014",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "21324660": {
+      "pmid": "21324660",
+      "title": "The signaling tool box for tyrosine-based costimulation of lymphocytes.",
+      "authors": "Engels N, Wienands J",
+      "journal": "Current opinion in immunology",
+      "pubdate": "2011 Jun",
+      "doi": "10.1016/j.coi.2011.01.005",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "17215871": {
+      "pmid": "17215871",
+      "title": "The role of SLAM family receptors in immune cell signaling.",
+      "authors": "Ostrakhovitch EA, Li SS",
+      "journal": "Biochemistry and cell biology = Biochimie et biologie cellulaire",
+      "pubdate": "2006 Dec",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "19295630": {
+      "pmid": "19295630",
+      "title": "Cross-regulation of signaling by ITAM-associated receptors.",
+      "authors": "Ivashkiv LB",
+      "journal": "Nature immunology",
+      "pubdate": "2009 Apr",
+      "doi": "10.1038/ni.1706",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "38842526": {
+      "pmid": "38842526",
+      "title": "Five decades of natural killer cell discovery.",
+      "authors": "Lanier LL",
+      "journal": "The Journal of experimental medicine",
+      "pubdate": "2024 Aug 05",
+      "doi": "10.1084/jem.20231222",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "10404635": {
+      "pmid": "10404635",
+      "title": "DAP12: a key accessory protein for relaying signals by natural killer cell receptors.",
+      "authors": "Campbell KS, Colonna M",
+      "journal": "The international journal of biochemistry & cell biology",
+      "pubdate": "1999 Jun",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "29208681": {
+      "pmid": "29208681",
+      "title": "HemITAM: A single tyrosine motif that packs a punch.",
+      "authors": "Bauer B, Steinle A",
+      "journal": "Science signaling",
+      "pubdate": "2017 Dec 05",
+      "doi": "10.1126/scisignal.aan3676",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "23609447": {
+      "pmid": "23609447",
+      "title": "Attenuated natural killer (NK) cell activation through C-type lectin-like receptor NKp80 is due to an anomalous hemi-immunoreceptor tyrosine-based activation motif (HemITAM) with impaired Syk kinase recruitment capacity.",
+      "authors": "Rückrich T, Steinle A",
+      "journal": "The Journal of biological chemistry",
+      "pubdate": "2013 Jun 14",
+      "doi": "10.1074/jbc.M113.453548",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "20194751": {
+      "pmid": "20194751",
+      "title": "Interaction of C-type lectin-like receptors NKp65 and KACL facilitates dedicated immune recognition of human keratinocytes.",
+      "authors": "Spreu J, Kuttruff S, Stejfova V et al.",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "pubdate": "2010 Mar 16",
+      "doi": "10.1073/pnas.0913108107",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "22469950": {
+      "pmid": "22469950",
+      "title": "HemITAM signaling by CEACAM3, a human granulocyte receptor recognizing bacterial pathogens.",
+      "authors": "Buntru A, Roth A, Nyffenegger-Jann NJ et al.",
+      "journal": "Archives of biochemistry and biophysics",
+      "pubdate": "2012 Aug 01",
+      "doi": "10.1016/j.abb.2012.03.020",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "26552706": {
+      "pmid": "26552706",
+      "title": "DNAM-1 controls NK cell activation via an ITT-like motif.",
+      "authors": "Zhang Z, Wu N, Lu Y et al.",
+      "journal": "The Journal of experimental medicine",
+      "pubdate": "2015 Nov 16",
+      "doi": "10.1084/jem.20150792",
+      "source_type": "abstract",
+      "cache_file": "motif_exact_abstracts.json"
+    },
+    "23154388": {
+      "pmid": "23154388",
+      "title": "Recruitment of Grb2 and SHIP1 by the ITT-like motif of TIGIT suppresses granule polarization and cytotoxicity of NK cells.",
+      "authors": "Liu S, Zhang H, Li M et al.",
+      "journal": "Cell death and differentiation",
+      "pubdate": "2013 Mar",
+      "doi": "10.1038/cdd.2012.141",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "24817116": {
+      "pmid": "24817116",
+      "title": "T-cell immunoglobulin and ITIM domain (TIGIT) receptor/poliovirus receptor (PVR) ligand engagement suppresses interferon-γ production of natural killer cells via β-arrestin 2-mediated negative signaling.",
+      "authors": "Li M, Xia P, Du Y et al.",
+      "journal": "The Journal of biological chemistry",
+      "pubdate": "2014 Jun 20",
+      "doi": "10.1074/jbc.M114.572420",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "15713798": {
+      "pmid": "15713798",
+      "title": "Molecular basis for positive and negative signaling by the natural killer cell receptor 2B4 (CD244).",
+      "authors": "Eissmann P, Beauchamp L, Wooters J et al.",
+      "journal": "Blood",
+      "pubdate": "2005 Jun 15",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "motif_exact_abstracts.json"
+    },
+    "16582911": {
+      "pmid": "16582911",
+      "title": "NKG2D-mediated signaling requires a DAP10-bound Grb2-Vav1 intermediate and phosphatidylinositol-3-kinase in human natural killer cells.",
+      "authors": "Upshaw JL, Arneson LN, Schoon RA et al.",
+      "journal": "Nature immunology",
+      "pubdate": "2006 May",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "dap10_abstracts.json"
+    },
+    "32075046": {
+      "pmid": "32075046",
+      "title": "Recent Advances in Molecular Mechanisms of the NKG2D Pathway in Hepatocellular Carcinoma.",
+      "authors": "Wang J, Li CD, Sun L",
+      "journal": "Biomolecules",
+      "pubdate": "2020 Feb 14",
+      "doi": "10.3390/biom10020301",
+      "source_type": "abstract",
+      "cache_file": "dap10_abstracts.json"
+    },
+    "31235500": {
+      "pmid": "31235500",
+      "title": "NKG2D-DAP10 signaling recruits EVL to the cytotoxic synapse to generate F-actin and promote NK cell cytotoxicity.",
+      "authors": "Wilton KM, Overlee BL, Billadeau DD",
+      "journal": "Journal of cell science",
+      "pubdate": "2019 Jul 18",
+      "doi": "10.1242/jcs.230508",
+      "source_type": "abstract",
+      "cache_file": "dap10_abstracts.json"
+    },
+    "9655483": {
+      "pmid": "9655483",
+      "title": "Association of DAP12 with activating CD94/NKG2C NK cell receptors.",
+      "authors": "Lanier LL, Corliss B, Wu J et al.",
+      "journal": "Immunity",
+      "pubdate": "1998 Jun",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "motif_exact_abstracts.json"
+    },
+    "15140575": {
+      "pmid": "15140575",
+      "title": "Human NKG2F is expressed and can associate with DAP12.",
+      "authors": "Kim DK, Kabat J, Borrego F et al.",
+      "journal": "Molecular immunology",
+      "pubdate": "2004 May",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "motif_exact_abstracts.json"
+    },
+    "11069065": {
+      "pmid": "11069065",
+      "title": "Mitogen-activated protein kinase activity is involved in effector functions triggered by the CD94/NKG2-C NK receptor specific for HLA-E.",
+      "authors": "Carretero M, Llano M, Navarro F et al.",
+      "journal": "European journal of immunology",
+      "pubdate": "2000 Oct",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "motif_exact_abstracts.json"
+    },
+    "26773716": {
+      "pmid": "26773716",
+      "title": "Deciphering CD137 (4-1BB) signaling in T-cell costimulation for translation into successful cancer immunotherapy.",
+      "authors": "Sanchez-Paulete AR, Labiano S, Rodriguez-Ruiz ME et al.",
+      "journal": "European journal of immunology",
+      "pubdate": "2016 Mar",
+      "doi": "10.1002/eji.201445388",
+      "source_type": "abstract",
+      "cache_file": "extra_abstracts.json"
+    },
+    "14751757": {
+      "pmid": "14751757",
+      "title": "TLR signaling pathways.",
+      "authors": "Takeda K, Akira S",
+      "journal": "Seminars in immunology",
+      "pubdate": "2004 Feb",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "15642149": {
+      "pmid": "15642149",
+      "title": "Toll-like receptor downstream signaling.",
+      "authors": "Kawai T, Akira S",
+      "journal": "Arthritis research & therapy",
+      "pubdate": "2005",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "37451320": {
+      "pmid": "37451320",
+      "title": "Human toll-like receptor 8 (TLR8) in NK cells: Implication for cancer immunotherapy.",
+      "authors": "Veneziani I, Alicata C, Moretta L et al.",
+      "journal": "Immunology letters",
+      "pubdate": "2023 Sep",
+      "doi": "10.1016/j.imlet.2023.07.003",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "17633022": {
+      "pmid": "17633022",
+      "title": "Molecular basis for the unique specificity of TRAF6.",
+      "authors": "Chung JY, Lu M, Yin Q et al.",
+      "journal": "Advances in experimental medicine and biology",
+      "pubdate": "2007",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "43078791": {
+      "pmid": "43078791",
+      "title": "A Molecular Review of the T-Cell Receptor: CD3 Molecule Structure, Activation Pathways, and Clustering.",
+      "authors": "Buttigieg JP, Bright R",
+      "journal": "Immunology",
+      "pubdate": "2026 Nov 24",
+      "doi": "10.1111/imm.70238",
+      "source_type": "abstract",
+      "cache_file": "extra_abstracts.json"
+    },
+    "11043768": {
+      "pmid": "11043768",
+      "title": "Bilevel control of B-cell activation by the inositol 5-phosphatase SHIP.",
+      "authors": "Brauweiler AM, Tamir I, Cambier JC",
+      "journal": "Immunological reviews",
+      "pubdate": "2000 Aug",
+      "doi": "",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "19144521": {
+      "pmid": "19144521",
+      "title": "Functions and molecular mechanisms of the CD47-SIRPalpha signalling pathway.",
+      "authors": "Matozaki T, Murata Y, Okazawa H et al.",
+      "journal": "Trends in cell biology",
+      "pubdate": "2009 Feb",
+      "doi": "10.1016/j.tcb.2008.12.001",
+      "source_type": "abstract",
+      "cache_file": "extra_abstracts.json"
+    },
+    "29413815": {
+      "pmid": "29413815",
+      "title": "Natural killer cell education in human health and disease.",
+      "authors": "Boudreau JE, Hsu KC",
+      "journal": "Current opinion in immunology",
+      "pubdate": "2018 Feb",
+      "doi": "10.1016/j.coi.2017.11.003",
+      "source_type": "abstract",
+      "cache_file": "all_abstracts.json"
+    },
+    "20484116": {
+      "pmid": "20484116",
+      "title": "TREM2- and DAP12-dependent activation of PI3K requires DAP10 and is inhibited by SHIP1.",
+      "authors": "Peng Q, Malhotra S, Torchia JA et al.",
+      "journal": "Science signaling",
+      "pubdate": "2010 May 18",
+      "doi": "10.1126/scisignal.2000500",
+      "source_type": "abstract",
+      "cache_file": "dap10_abstracts.json"
+    }
+  }
+}

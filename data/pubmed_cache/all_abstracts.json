@@ -1,0 +1,1165 @@
+[
+  {
+    "pmid": "23516982",
+    "title": "Controlling natural killer cell responses: integration of signals for activation and inhibition.",
+    "authors": [
+      "Long EO",
+      "Kim HS",
+      "Liu D",
+      "Peterson ME",
+      "Rajagopalan S"
+    ],
+    "journal": "Annual review of immunology",
+    "pubdate": "2013",
+    "doi": "10.1146/annurev-immunol-020711-075005",
+    "abstract": "Understanding how signals are integrated to control natural killer (NK) cell responsiveness in the absence of antigen-specific receptors has been a challenge, but recent work has revealed some underlying principles that govern NK cell responses. NK cells use an array of innate receptors to sense their environment and respond to alterations caused by infections, cellular stress, and transformation. No single activation receptor dominates; instead, synergistic signals from combinations of receptors are integrated to activate natural cytotoxicity and cytokine production. Inhibitory receptors for major histocompatibility complex class I (MHC-I) have a critical role in controlling NK cell responses and, paradoxically, in maintaining NK cells in a state of responsiveness to subsequent activation events, a process referred to as licensing. MHC-I-specific inhibitory receptors both block activation signals and trigger signals to phosphorylate and inactivate the small adaptor Crk. These different facets of inhibitory signaling are incorporated into a revocable license model for the reversible tuning of NK cell responsiveness."
+  },
+  {
+    "pmid": "33899224",
+    "title": "Human NK cells, their receptors and function.",
+    "authors": [
+      "Quatrini L",
+      "Della Chiesa M",
+      "Sivori S",
+      "Mingari MC",
+      "Pende D",
+      "Moretta L"
+    ],
+    "journal": "European journal of immunology",
+    "pubdate": "2021 Jul",
+    "doi": "10.1002/eji.202049028",
+    "abstract": "NK cells are cytotoxic components of innate lymphoid cells (ILC) that provide a first line of defense against viral infections and contribute to control tumor growth and metastasis. Their function is finely regulated by an array of HLA-specific and non-HLA-specific inhibitory and activating receptors which allow to discriminate between healthy and altered cells. Human NK cells gained a major attention in recent years because of the important progresses in understanding their biology and of some promising data in tumor therapy. In this review, we will outline well-established issues of human NK cells and discuss some of the open questions, debates, and recent advances regarding their origin, differentiation, and tissue distribution. Newly defined NK cell specializations, including the impact of inhibitory checkpoints on their function, their crosstalk with other cell types, and the remarkable adaptive features acquired in response to certain virus infections will also be discussed."
+  },
+  {
+    "pmid": "30778167",
+    "title": "Human NK cells: surface receptors, inhibitory checkpoints, and translational applications.",
+    "authors": [
+      "Sivori S",
+      "Vacca P",
+      "Del Zotto G",
+      "Munari E",
+      "Mingari MC",
+      "Moretta L"
+    ],
+    "journal": "Cellular & molecular immunology",
+    "pubdate": "2019 May",
+    "doi": "10.1038/s41423-019-0206-4",
+    "abstract": "NK cells play important roles in innate defenses against viruses and in the control of tumor growth and metastasis. The regulation/induction of NK cell function is mediated by an array of activating or inhibitory surface receptors. In humans, major activating receptors involved in target cell killing are the natural cytotoxicity receptors (NCRs) and NKG2D. Activating receptors recognize ligands that are overexpressed or expressed de novo upon cell stress, viral infection, or tumor transformation. The HLA-class I-specific inhibitory receptors, including KIRs recognizing HLA-class I allotypic determinants and CD94/NKG2A recognizing the class-Ib HLA-E, constitute a fail-safe mechanism to avoid unwanted NK-mediated damage to healthy cells. Other receptors such as PD-1, primarily expressed by activated T lymphocytes, are important inhibitory checkpoints of immune responses that ensure T-cell tolerance. PD-1 also may be expressed by NK cells in cancer patients. Since PD-1 ligand (PD-L1) may be expressed by different tumors, PD-1/PD-L1 interactions inactivate both T and NK cells. Thus, the reliable evaluation of PD-L1 expression in tumors has become a major issue to select patients who may benefit from therapy with mAbs disrupting PD-1/PD-L1 interactions. Recently, NKG2A was revealed to be an important checkpoint controlling both NK and T-cell activation. Since most tumors express HLA-E, mAbs targeting NKG2A has been used alone or in combination with other therapeutic mAbs targeting PD-1 or tumor antigens (e.g., EGFR), with encouraging results. The translational value of NK cells and their receptors is evidenced by the extraordinary therapeutic success of haploidentical HSCT to cure otherwise fatal high-risk leukemias."
+  },
+  {
+    "pmid": "38411263",
+    "title": "ITAM-based receptors in natural killer cells.",
+    "authors": [
+      "Aguilar OA",
+      "Fong LK",
+      "Lanier LL"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2024 May",
+    "doi": "10.1111/imr.13313",
+    "abstract": "The ability of cells of the immune system to acquire features such as increased longevity and enhanced secondary responses was long thought to be restricted to cells of the adaptive immune system. Natural killer (NK) cells have challenged this notion by demonstrating that they can also gain adaptive features. This has been observed in both humans and mice during infection with cytomegalovirus (CMV). The generation of adaptive NK cells requires antigen-specific recognition of virally infected cells through stimulatory NK receptors. These receptors lack the ability to signal on their own and rather rely on adaptor molecules that contain ITAMs for driving signals. Here, we highlight our understanding of how these receptors influence the production of adaptive NK cells and propose areas in the field that merit further investigation."
+  },
+  {
+    "pmid": "35757695",
+    "title": "Role of the ITAM-Bearing Receptors Expressed by Natural Killer Cells in Cancer.",
+    "authors": [
+      "Medjouel Khlifi H",
+      "Guia S",
+      "Vivier E",
+      "Narni-Mancinelli E"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2022",
+    "doi": "10.3389/fimmu.2022.898745",
+    "abstract": "Natural Killer (NK) cells are innate lymphoid cells (ILCs) capable of recognizing and directly killing tumor cells. They also secrete cytokines and chemokines, which participate in the shaping of the adaptive response. NK cells identify tumor cells and are activated through a net positive signal from inhibitory and activating receptors. Several activating NK cell receptors are coupled to adaptor molecules containing an immunoreceptor tyrosine-based activation motif (ITAM). These receptors include CD16 and the natural cytotoxic receptors NKp46, NKp44, NKp30 in humans. The powerful antitumor NK cell response triggered by these activating receptors has made them attractive targets for exploitation in immunotherapy. In this review, we will discuss the different activating receptors associated with ITAM-bearing cell surface receptors expressed on NK cells, their modulations in the tumor context and the various therapeutic tools developed to boost NK cell responses in cancer patients."
+  },
+  {
+    "pmid": "29512837",
+    "title": "Natural killer cell cytotoxicity and its regulation by inhibitory receptors.",
+    "authors": [
+      "Kumar S"
+    ],
+    "journal": "Immunology",
+    "pubdate": "2018 Jul",
+    "doi": "10.1111/imm.12921",
+    "abstract": "Natural killer (NK) cells express an array of germ-line encoded receptors that are capable of triggering cytotoxicity. NK cells tend to express many members of a given family of signalling molecules. The presence of many activating receptors and many members of a given family of signalling molecules can enable NK cells to detect different kinds of target cells, and to mount different kinds of responses. This contributes also to the robustness of NK cells responses; cytotoxic functions of NK cells often remain unaffected in the absence of selected signalling molecules. NK cells express many MHC-I-specific inhibitory receptors. Signals from MHC-I-specific inhibitory receptors tightly control NK cell cytotoxicity and, paradoxically, maintain NK cells in a state of proper responsiveness. This review provides a brief overview of the events that underlie NK cell activation, and how signals from inhibitory receptors intercept NK cell activation to prevent inappropriate triggering of cytotoxicity."
+  },
+  {
+    "pmid": "25743219",
+    "title": "Balancing natural killer cell activation through paired receptors.",
+    "authors": [
+      "Martinet L",
+      "Smyth MJ"
+    ],
+    "journal": "Nature reviews. Immunology",
+    "pubdate": "2015 Apr",
+    "doi": "10.1038/nri3799",
+    "abstract": "Natural killer (NK) cells are innate lymphocytes that are crucial for the control of infections and malignancies. NK cells express a variety of inhibitory and activating receptors that facilitate fine discrimination between damaged and healthy cells. Among them, a family of molecules that bind nectin and nectin-like proteins has recently emerged and has been shown to function as an important regulator of NK cell functions. These molecules include CD226, T cell immunoreceptor with immunoglobulin and ITIM domains (TIGIT), CD96, and cytotoxic and regulatory T cell molecule (CRTAM). In this Review, we focus on the recent advances in our understanding of how these receptors regulate NK cell biology and of their roles in pathologies such as cancer, infection and autoimmunity."
+  },
+  {
+    "pmid": "18425106",
+    "title": "Up on the tightrope: natural killer cell activation and inhibition.",
+    "authors": [
+      "Lanier LL"
+    ],
+    "journal": "Nature immunology",
+    "pubdate": "2008 May",
+    "doi": "10.1038/ni1581",
+    "abstract": "Natural killer (NK) cells circulate through the blood, lymphatics and tissues, on patrol for the presence of transformed or pathogen-infected cells. As almost all NK cell receptors bind to host-encoded ligands, signals are constantly being transmitted into NK cells, whether they interact with normal or abnormal cells. The sophisticated repertoire of activating and inhibitory receptors that has evolved to regulate NK cell activity ensures that NK cells protect hosts against pathogens, yet prevents deleterious NK cell-driven autoimmune responses. Here I highlight recent advances in our understanding of the structural properties and signaling pathways of the inhibitory and activating NK cell receptors, with a particular focus on the ITAM-dependent activating receptors, the NKG2D-DAP10 receptor complexes and the CD244 receptor system."
+  },
+  {
+    "pmid": "18759921",
+    "title": "Negative signaling by inhibitory receptors: the NK cell paradigm.",
+    "authors": [
+      "Long EO"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2008 Aug",
+    "doi": "10.1111/j.1600-065X.2008.00660.x",
+    "abstract": "Receptors carrying immunoreceptor tyrosine-based inhibition motifs (ITIMs) in their cytoplasmic tail control a vast array of cellular responses, ranging from autoimmunity, allergy, phagocytosis of red blood cells, graft versus host disease, to even neuronal plasticity in the brain. The inhibitory function of many receptors has been deduced on the basis of cytoplasmic ITIM sequences. Tight regulation of natural killer (NK) cell cytotoxicity and cytokine production by inhibitory receptors specific for major histocompatibility complex class I molecules has served as a model system to study the negative signaling pathway triggered by an ITIM-containing receptor in the physiological context of NK-target cell interactions. Advances in our understanding of the molecular details of inhibitory signaling in NK cells have provided a conceptual framework to address how ITIM-mediated regulation controls cellular reactivity in diverse cell types."
+  },
+  {
+    "pmid": "23278746",
+    "title": "Building tolerance by dismantling synapses: inhibitory receptor signaling in natural killer cells.",
+    "authors": [
+      "Huse M",
+      "Catherine Milanoski S",
+      "Abeyweera TP"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2013 Jan",
+    "doi": "10.1111/imr.12014",
+    "abstract": "Cell surface receptors bearing immunotyrosine-based inhibitory motifs (ITIMs) maintain natural killer (NK) cell tolerance to normal host tissues. These receptors are difficult to analyze mechanistically because they block activating responses in a rapid and comprehensive manner. The advent of high-resolution single cell imaging techniques has enabled investigators to explore the cell biological basis of the inhibitory response. Recent studies using these approaches indicate that ITIM-containing receptors function at least in part by structurally undermining the immunological synapse between the NK cell and its target. In this review, we discuss these new advances and how they might relate to what is known about the biochemistry of inhibitory signaling in NK cells and other cell types."
+  },
+  {
+    "pmid": "21324660",
+    "title": "The signaling tool box for tyrosine-based costimulation of lymphocytes.",
+    "authors": [
+      "Engels N",
+      "Wienands J"
+    ],
+    "journal": "Current opinion in immunology",
+    "pubdate": "2011 Jun",
+    "doi": "10.1016/j.coi.2011.01.005",
+    "abstract": "Triggering lymphocyte effector functions is controlled by a diverse array of immune cell coreceptors that dampen or potentiate the primary activation signal from antigen receptors. Attenuation of lymphocyte activation has been shown to be accomplished by immunoreceptor tyrosine-based inhibition motifs that upon phosphorylation recruit protein or lipid phosphatases. By contrast, a general concept of signal amplification and/or diversification is still out. However, the recent discovery of antigen receptor-intrinsic costimulation by membrane-bound immunoglobulins in class-switched memory B cells identified a consensus phosphorylation motif that can boost antigen-induced signal chains and is also employed by costimulatory receptors on T and Natural Killer cells to provide secondary signals for cellular activation. Here we define a common basis of tyrosine-based lymphocyte costimulation comprising immunoglobulin tail tyrosine (ITT)-like phosphorylation motifs and their proximal effectors, growth factor receptor-bound protein (Grb) 2 and phosphatidylinositol-3 kinase (PI3K) enzymes of class IA."
+  },
+  {
+    "pmid": "17215871",
+    "title": "The role of SLAM family receptors in immune cell signaling.",
+    "authors": [
+      "Ostrakhovitch EA",
+      "Li SS"
+    ],
+    "journal": "Biochemistry and cell biology = Biochimie et biologie cellulaire",
+    "pubdate": "2006 Dec",
+    "doi": null,
+    "abstract": "The signaling lymphocyte-activating molecule (SLAM) family immunoreceptors are expressed in a wide array of immune cells, including both T and B lymphocytes. By virtue of their ability to transduce tyrosine phosphorylation signals through the so-called ITSM (immunoreceptor tyrosine-based switch motif) sequences, they play an important part in regulating both innate and adaptive immune responses. The critical role of the SLAM immunoreceptors in mediating normal immune reactions was highlighted in recent findings that SAP, a SLAM-associated protein, modulates the activities of various immune cells through interactions with different members of the SLAM family expressed in these cells. Importantly, mutations or deletions of the sap gene in humans result in the X-linked lymphoproliferative syndrome. In this review, we summarize current knowledge and survey the latest developments in signal transduction events triggered by the activation of SLAM family receptors in different cell types."
+  },
+  {
+    "pmid": "16109839",
+    "title": "Insights into seven and single transmembrane-spanning domain receptors and their signaling pathways in human natural killer cells.",
+    "authors": [
+      "Maghazachi AA"
+    ],
+    "journal": "Pharmacological reviews",
+    "pubdate": "2005 Sep",
+    "doi": null,
+    "abstract": "Human natural killer (NK) cells are important cells of the innate immune system. These cells perform two prominent functions: the first is recognizing and destroying virally infected cells and transformed cells; the second is secreting various cytokines that shape up the innate and adaptive immune re-sponses. For these cells to perform these activities, they express different sets of receptors. The receptors used by NK cells to extravasate into sites of injury belong to the seven transmembrane (7TM) family of receptors, which characteristically bind heterotrimeric G proteins. These receptors allow NK cells to sense the chemotactic gradients and activate second messengers, which aid NK cells in polarizing and migrating toward the sites of injured tissues. In addition, these receptors determine how and why human resting NK cells are mainly found in the bloodstream, whereas activated NK cells extravasate into inflammatory sites. Receptors for chemokines and lysophospholipids belong to the 7TM family. On the other hand, NK cells recognize invading or transformed cells through another set of receptors that belong to the single transmembrane-spanning domain family. These receptors are either inhibitory or activating. Inhibitory receptors contain the immune receptor tyrosine-based inhibitory motif, and activating receptors belong to either those that associate with adaptor molecules containing the immune receptor tyrosine-based activating motif (ITAM) or those that associate with adaptor molecules containing motifs other than ITAM. This article will describe the nature of these receptors and examine the intracellular signaling pathways induced in NK cells after ligating both types of receptors. These pathways are crucial for NK cell biology, development, and functions."
+  },
+  {
+    "pmid": "19295630",
+    "title": "Cross-regulation of signaling by ITAM-associated receptors.",
+    "authors": [
+      "Ivashkiv LB"
+    ],
+    "journal": "Nature immunology",
+    "pubdate": "2009 Apr",
+    "doi": "10.1038/ni.1706",
+    "abstract": "An important function of receptors that signal through immunoreceptor tyrosine-based activation motifs (ITAMs) is to regulate signaling by heterologous receptors. This review describes mechanisms by which ITAM-associated receptors modulate signaling by Toll-like receptors (TLRs), tumor necrosis factor receptor family members and cytokine receptors that use the Jak-STAT signaling pathway, and the biological importance of this signal transduction cross-talk. ITAM-mediated cross-regulation can either augment or dampen signaling by other receptors. Conversely, TLRs and cytokines modulate ITAM-mediated signaling, by means including activation of beta2 integrins that are coupled to the ITAM-containing adaptors DAP12 and FcRgamma. Integration of ITAM signaling into signaling networks through cross-talk with other signal transduction pathways results in tight regulation and fine tuning of cellular responses to various extracellular stimuli and contributes to induction of specific activation and differentiation pathways."
+  },
+  {
+    "pmid": "38842526",
+    "title": "Five decades of natural killer cell discovery.",
+    "authors": [
+      "Lanier LL"
+    ],
+    "journal": "The Journal of experimental medicine",
+    "pubdate": "2024 Aug 05",
+    "doi": "10.1084/jem.20231222",
+    "abstract": "The first descriptions of \"non-specific\" killing of tumor cells by lymphocytes were reported in 1973, and subsequently, the mediators of the activity were named \"natural killer\" (NK) cells by Rolf Kiessling and colleagues at the Karolinska Institute in 1975. The activity was detected in mice, rats, and humans that had no prior exposure to the tumors, major histocompatibility complex (MHC) antigen matching of the effectors and tumor cells was not required, and the cells responsible were distinct from MHC-restricted, antigen-specific T cells. In the ensuing five decades, research by many labs has extended knowledge of NK cells beyond an in vitro curiosity to demonstrate their in vivo relevance in host defense against tumors and microbial pathogens and their role in regulation of the immune system. This brief Perspective highlights a timeline of a few selected advancements in NK cell biology from a personal perspective of being involved in this quest."
+  },
+  {
+    "pmid": "10358776",
+    "title": "Regulation of immune responses through inhibitory receptors.",
+    "authors": [
+      "Long EO"
+    ],
+    "journal": "Annual review of immunology",
+    "pubdate": "1999",
+    "doi": null,
+    "abstract": "Major histocompatibility complex class I-specific inhibitory receptors on natural killer cells prevent the lysis of healthy autologous cells. The outcome of this negative signal is not anergy or apoptosis of natural killer cells but a transient abortion of activation signals. The natural killer inhibitory receptors fulfill this function by recruiting the tyrosine phosphatase SHP-1 through a cytoplasmic immunoreceptor tyrosine-based inhibition motif. This immunoreceptor tyrosine-based inhibition motif has become the hallmark of a growing family of receptors with inhibitory potential, which are expressed in various cell types such as monocytes, macrophages, dendritic cells, leukocytes, and mast cells. Most of the natural killer inhibitory receptors and two members of a monocyte inhibitory-receptor family bind major histocompatibility complex class I molecules. Ligands for many of the other receptors have yet to be identified. The inhibitory-receptor superfamily appears to regulate many types of immune responses by blocking cellular activation signals."
+  },
+  {
+    "pmid": "10361574",
+    "title": "Inhibitory pathways triggered by ITIM-containing receptors.",
+    "authors": [
+      "Bolland S",
+      "Ravetch JV"
+    ],
+    "journal": "Advances in immunology",
+    "pubdate": "1999",
+    "doi": null,
+    "abstract": null
+  },
+  {
+    "pmid": "10404635",
+    "title": "DAP12: a key accessory protein for relaying signals by natural killer cell receptors.",
+    "authors": [
+      "Campbell KS",
+      "Colonna M"
+    ],
+    "journal": "The international journal of biochemistry & cell biology",
+    "pubdate": "1999 Jun",
+    "doi": null,
+    "abstract": "DAP12 is a 12 kDa transmembrane protein recently recognized as a key signal transduction receptor element in Natural Killer (NK) cells. It is a disulfide-linked homodimer that non-covalently associates with several activating receptors expressed on NK cells. Activation signals initiated through DAP12 are predicted to play strategic roles in triggering NK cell cytotoxicity responses toward certain tumor cells and virally infected cells. The cytoplasmic domain of DAP12 contains an Immunoreceptor Tyrosine-based Activation Motif (ITAM). Phosphorylation of ITAM tyrosines mediates associations with protein tyrosine kinases, which is a resonant feature of signalling through these motifs in T and B cell antigen receptors. In addition, its expression in other tissues, including dendritic cells and monocytes, suggests that DAP12 transduces ITAM-mediated activation signals for an extended array of receptors in those cells as well."
+  },
+  {
+    "pmid": "21214544",
+    "title": "Structure/function of human killer cell immunoglobulin-like receptors: lessons from polymorphisms, evolution, crystal structures and mutations.",
+    "authors": [
+      "Campbell KS",
+      "Purdy AK"
+    ],
+    "journal": "Immunology",
+    "pubdate": "2011 Mar",
+    "doi": "10.1111/j.1365-2567.2010.03398.x",
+    "abstract": "Stimulation or tolerance of natural killer (NK) cells is achieved through a cross-talk of signals derived from cell surface activating and inhibitory receptors. Killer cell immunoglobulin-like receptors (KIR) are a family of highly polymorphic activating and inhibitory receptors that serve as key regulators of human NK cell function. Distinct structural domains in different KIR family members determine function by providing docking sites for ligands or signalling proteins. Here, we review a growing body of literature that has identified important structural elements on KIR that contribute to function through studies of engineered mutants, natural polymorphic sequence variants, crystal structure data and the conservation of protein sequences throughout primate evolution. Extensive natural polymorphism is associated with both human KIR and their ligands, MHC class I (HLA-A, -B and -C) molecules, and numerous studies have demonstrated associations between inheritance of certain combinations of KIR and HLA genes and susceptibility to several diseases, including viral infections, autoimmune disorders and cancers. In addition, certain KIR/HLA combinations can influence pregnancy and the outcome of haematopoietic stem cell transplantation. In view of the significant regulatory influences of KIR on immune function and human health, it is essential to fully understand the impacts of these polymorphic sequence variations on ligand recognition, expression and function of the receptor."
+  },
+  {
+    "pmid": "24639677",
+    "title": "Human NK cells: from surface receptors to the therapy of leukemias and solid tumors.",
+    "authors": [
+      "Moretta L",
+      "Pietra G",
+      "Montaldo E",
+      "Vacca P",
+      "Pende D",
+      "Falco M",
+      "Del Zotto G",
+      "Locatelli F",
+      "Moretta A",
+      "Mingari MC"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2014",
+    "doi": "10.3389/fimmu.2014.00087",
+    "abstract": "Natural Killer (NK) cells are major effector cells of the innate immunity. The discovery, over two decades ago, of major histocompatibility complex-class I-specific inhibitory NK receptors and subsequently of activating receptors, recognizing ligands expressed by tumor or virus-infected cells, paved the way to our understanding of the mechanisms of selective recognition and killing of tumor cells. Although NK cells can efficiently kill tumor cells of different histotypes in vitro, their activity may be limited in vivo by their inefficient trafficking to tumor lesions and by the inhibition of their function induced by tumor cells themselves and by the tumor microenvironment. On the other hand, the important role of NK cells has been clearly demonstrated in the therapy of high risk leukemias in the haploidentical hematopoietic stem cell (HSC) transplantation setting. NK cells derived from donor HSC kill leukemic cells residual after the conditioning regimen, thus preventing leukemia relapses. In addition, they also kill residual dendritic cells and T lymphocytes, thus preventing both GvH disease and graft rejection."
+  },
+  {
+    "pmid": "26636629",
+    "title": "Inhibitory leukocyte immunoglobulin-like receptors: Immune checkpoint proteins and tumor sustaining factors.",
+    "authors": [
+      "Kang X",
+      "Kim J",
+      "Deng M",
+      "John S",
+      "Chen H",
+      "Wu G",
+      "Phan H",
+      "Zhang CC"
+    ],
+    "journal": "Cell cycle (Georgetown, Tex.)",
+    "pubdate": "2016",
+    "doi": "10.1080/15384101.2015.1121324",
+    "abstract": "Inhibitory leukocyte immunoglobulin-like receptors (LILRBs 1-5) transduce signals via intracellular immunoreceptor tyrosine-based inhibitory motifs (ITIMs) that recruit protein tyrosine phosphatase non-receptor type 6 (PTPN6 or SHP-1), protein tyrosine phosphatase non-receptor type 11 (PTPN11 or SHP-2), or Src homology 2 domain-containing inositol phosphatase (SHIP), leading to negative regulation of immune cell activation. Certain of these receptors also play regulatory roles in neuronal activity and osteoclast development. The activation of LILRBs on immune cells by their ligands may contribute to immune evasion by tumors. Recent studies found that several members of LILRB family are expressed by tumor cells, notably hematopoietic cancer cells, and may directly regulate cancer development and relapse as well as the activity of cancer stem cells. LILRBs thus have dual concordant roles in tumor biology - as immune checkpoint molecules and as tumor-sustaining factors. Importantly, the study of knockout mice indicated that LILRBs do not affect hematopoiesis and normal development. Therefore LILRBs may represent ideal targets for tumor treatment. This review aims to summarize current knowledge on expression patterns, ligands, signaling, and functions of LILRB family members in the context of cancer development."
+  },
+  {
+    "pmid": "36153172",
+    "title": "Non-canonical roles of Siglecs: Beyond sialic acid-binding and immune cell modulation.",
+    "authors": [
+      "Siddiqui SS"
+    ],
+    "journal": "Molecular aspects of medicine",
+    "pubdate": "2023 Apr",
+    "doi": "10.1016/j.mam.2022.101145",
+    "abstract": "Siglecs (Sialic acid-binding immunoglobulin-type lectins) are I-type lectins that bind with sialic acid ligands (Sia). Most are expressed on the surface of leukocytes and are involved in immune regulation and possess immune tyrosine-based inhibitory motif (ITIM) in the intracellular domain, thus leading to inhibition of the immune response. This signaling is instrumental in maintaining quiescence under physiological conditions and acts as a brake for inflammatory cascades. By contrast, activating Siglecs carry positively charged residues in the transmembrane domain and interact with immune tyrosine-based activating motif (ITAM)-containing proteins, a DNAX-activating protein of 10-12\u00a0kDa (DAP10/12), to activate immune cells. There are various characteristics of Siglecs that do not fit within the classification of Siglec receptors as being either inhibitory or activating in nature. This review focuses on elucidating the non-canonical functions and interactions of Siglec receptors, which include Sia-independent interactions such as protein-protein interactions and interactions with lipids or other sugars. This review also summarizes Siglec expression and function on non-immune cells, and non-classical signaling of the receptor. Thus, this review will be beneficial to researchers interested in the field of Siglecs and sialic acid biology."
+  },
+  {
+    "pmid": "35408889",
+    "title": "Immune Checkpoint Receptors Signaling in T Cells.",
+    "authors": [
+      "Baldanzi G"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2022 Mar 24",
+    "doi": "10.3390/ijms23073529",
+    "abstract": "The characterization of the receptors negatively modulating lymphocyte function is rapidly advancing, driven by success in tumor immunotherapy. As a result, the number of immune checkpoint receptors characterized from a functional perspective and targeted by innovative drugs continues to expand. This review focuses on the less explored area of the signaling mechanisms of these receptors, of those expressed in T cells. Studies conducted mainly on PD-1, CTLA-4, and BTLA have evidenced that the extracellular parts of some of the receptors act as decoy receptors for activating ligands, but in all instances, the tyrosine phosphorylation of their cytoplasmatic tail drives a crucial inhibitory signal. This negative signal is mediated by a few key signal transducers, such as tyrosine phosphatase, inositol phosphatase, and diacylglycerol kinase, which allows them to counteract TCR-mediated activation. The characterization of these signaling pathways is of great interest in the development of therapies for counteracting tumor-infiltrating lymphocyte exhaustion/anergy independently from the receptors involved."
+  },
+  {
+    "pmid": "32117298",
+    "title": "NK Cell-Based Immune Checkpoint Inhibition.",
+    "authors": [
+      "Khan M",
+      "Arooj S",
+      "Wang H"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2020",
+    "doi": "10.3389/fimmu.2020.00167",
+    "abstract": "Immunotherapy, with an increasing number of therapeutic dimensions, is becoming an important mode of treatment for cancer patients. The inhibition of immune checkpoints, which are the source of immune escape for various cancers, is one such immunotherapeutic dimension. It has mainly been aimed at T cells in the past, but NK cells are a newly emerging target. Simultaneously, the number of checkpoints identified has been increasing in recent times. In addition to the classical NK cell receptors KIRs, LIRs, and NKG2A, several other immune checkpoints have also been shown to cause dysfunction of NK cells in various cancers and chronic infections. These checkpoints include the revolutionized CTLA-4, PD-1, and recently identified B7-H3, as well as LAG-3, TIGIT & CD96, TIM-3, and the most recently acknowledged checkpoint-members of the Siglecs family (Siglec-7/9), CD200 and CD47. An interesting dimension of immune checkpoints is their candidacy for dual-checkpoint inhibition, resulting in therapeutic synergism. Furthermore, the combination of immune checkpoint inhibition with other NK cell cytotoxicity restoration strategies could also strengthen its efficacy as an antitumor therapy. Here, we have undertaken a comprehensive review of the literature to date regarding NK cell-based immune checkpoints."
+  },
+  {
+    "pmid": "32985199",
+    "title": "Immunotherapy approaches on innate immunity for SARS-Cov-2.",
+    "authors": [
+      "Arslan BA",
+      "Timucin AC"
+    ],
+    "journal": "Acta virologica",
+    "pubdate": "2020",
+    "doi": "10.4149/av_2020_401",
+    "abstract": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has caused fatal outbreaks of pneumonia. The similarity of S protein of SARS-CoV-2 with SARS-CoV and RaTG13 is about 76% and 97%, respectively. Also its potential receptor-binding domain (RBD) shows similarity with approximately 74% and 90.1% for SARS-CoV and RaTG13, respectively. SARS-CoV-2 has been shown to use the SARS-CoV receptor ACE2 for entry and serine protease TMPRSS2 for S protein priming. Sialic acids are primarily expressed by vertebrates and some microbial pathogens improving the ability to avoid immune system of vertebrate host. Interactions of sialic acid-binding Ig-like lectins (Siglecs) with their ligands play an important role in modulating immune cell function activities as their regulators. Therefore, while Siglecs help immune cells to distinguish between self and non-self, non-self ligands of some sialylated pathogens can recognize Siglecs and reduce immune cell responses or escape from immune surveillance. In this review, innate immunity in SARS-Cov-2 infection was discussed through Siglecs, especially Siglec-7, Siglec-3, NKG2A and neuraminidases. Keywords: SARS-Cov-2; siglecs; NK cells; NKG2A; neuraminidases."
+  },
+  {
+    "pmid": "28258691",
+    "title": "Viewing Siglecs through the lens of tumor immunology.",
+    "authors": [
+      "Fraschilla I",
+      "Pillai S"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2017 Mar",
+    "doi": "10.1111/imr.12526",
+    "abstract": "Many Siglecs function as inhibitory receptors on innate and adaptive immune cells and may contribute to the attenuation of immune responses to tumors. Siglec 9 on neutrophils and Siglec 7 on NK cells are prominent examples of inhibitory Siglecs that can potentially dampen anti-tumor immunity. CD169 is a Siglec that may function as an adhesion molecule and a facilitator of the recognition and internalization of sialic acid decorated apoptotic bodies and exosomes derived from tumors. It can potentially contribute to both the attenuation as well as the facilitation of anti-tumor immunity. Siglecs have been best studied in the tumor context in animal models of cancer. Modulators of Siglec function are likely to be developed and investigated clinically in a cancer context over the next few years."
+  },
+  {
+    "pmid": "26573914",
+    "title": "A Comprehensive Review of Immunoreceptor Regulation of Osteoclasts.",
+    "authors": [
+      "Humphrey MB",
+      "Nakamura MC"
+    ],
+    "journal": "Clinical reviews in allergy & immunology",
+    "pubdate": "2016 Aug",
+    "doi": "10.1007/s12016-015-8521-8",
+    "abstract": "Osteoclasts require coordinated co-stimulation by several signaling pathways to initiate and regulate their cellular differentiation. Receptor activator for NF-\u03baB ligand (RANKL or TNFSF11), a tumor necrosis factor (TNF) superfamily member, is the master cytokine required for osteoclastogenesis with essential co-stimulatory signals mediated by immunoreceptor tyrosine-based activation motif (ITAM)-signaling adaptors, DNAX-associated protein 12\u00a0kDa size (DAP12) and Fc\u03b5RI gamma chain (FcR\u03b3). The ITAM-signaling adaptors do not have an extracellular ligand-binding domain and, therefore, must pair with ligand-binding immunoreceptors to interact with their extracellular environment. DAP12 pairs with a number of different immunoreceptors including triggering receptor expressed on myeloid cells 2 (TREM2), myeloid DAP12-associated lectin (MDL-1), and sialic acid-binding immunoglobulin-type lectin 15 (Siglec-15); while FcR\u03b3 pairs with a different set of receptors including osteoclast-specific activating receptor (OSCAR), paired immunoglobulin receptor A (PIR-A), and Fc receptors. The ligands for many of these receptors in the bone microenvironment remain unknown. Here, we will review immunoreceptors known to pair with either DAP12 or FcR\u03b3 that have been shown to regulate osteoclastogenesis. Co-stimulation and the effects of ITAM-signaling have turned out to be complex, and now include paradoxical findings that ITAM-signaling adaptor-associated receptors can inhibit osteoclastogenesis and immunoreceptor tyrosine-based inhibitory motif (ITIM) receptors can promote osteoclastogenesis. Thus, co-stimulation of osteoclastogenesis continues to reveal additional complexities that are important in the regulatory mechanisms that seek to maintain bone homeostasis."
+  },
+  {
+    "pmid": "31143186",
+    "title": "Sugar Free: Novel Immunotherapeutic Approaches Targeting Siglecs and Sialic Acids to Enhance Natural Killer Cell Cytotoxicity Against Cancer.",
+    "authors": [
+      "Daly J",
+      "Carlsten M",
+      "O'Dwyer M"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2019",
+    "doi": "10.3389/fimmu.2019.01047",
+    "abstract": "Natural Killer (NK) cells are cytotoxic lymphocytes that play a key role in the immune system, targeting and destroying invading pathogens and malignantly transformed cells. Evading NK cell-mediated immunosurveillance is therefore critical to facilitating cancer cell survival and metastasis. Signals from a range of inhibitory and activating receptors located on the NK cell surface regulate NK cell cytotoxicity. Recently, attention has turned to the role of hypersialylated tumor cell surfaces in mediating immune-evasion of NK cells. Two inhibitory sialic acid-binding immunoglobulin-like lectin (Siglec) receptors are expressed by NK cells: Siglec-7 and Siglec-9. The abundance of sialic acids on tumor cell surface is hypothesized to regulate NK cell-mediated cytotoxicity by interacting with Siglec-7 and Siglec-9, causing a dampening of NK cell activation pathways. Targeting Siglec-7 and Siglec-9, or the sialic acid coated tumor cell surface is therefore being investigated as a novel therapeutic approach to enhance the NK cell response against cancer. In this review we report on the currently published documentation of the role for Siglec-7 and Siglec-9 receptors on NK cells and their ligands expressed by tumor cells. We also discuss the strategies currently explored to target Siglec-7, Siglec-9 and the sialylated tumor cell surface as well as the impact abrogation of these interactions have on NK cell cytotoxicity against several cancer types."
+  },
+  {
+    "pmid": "30038567",
+    "title": "TREM2-Dependent Effects on Microglia in Alzheimer's Disease.",
+    "authors": [
+      "Zhou Y",
+      "Ulland TK",
+      "Colonna M"
+    ],
+    "journal": "Frontiers in aging neuroscience",
+    "pubdate": "2018",
+    "doi": "10.3389/fnagi.2018.00202",
+    "abstract": "Alzheimer's disease (AD) is a late-onset dementia characterized by the deposition of amyloid plaques and formation of neurofibrillary tangles (NFTs) which lead to neuronal loss and cognitive deficits. Abnormal protein aggregates in the AD brain are also associated with reactive microglia and astrocytes. Whether this glial response is beneficial or detrimental in AD pathology is under debate. Microglia are the resident innate immune cells in the central nervous system (CNS) that survey the surrounding environment. Genome-wide association studies (GWAS) have identified the R47H variant of triggering receptor expressed on myeloid cell 2 (TREM2) as a risk factor for late-onset AD (LOAD) with an odds ratio of 4.5. TREM2 is an immunoreceptor primarily present on microglia in the CNS that binds to polyanionic molecules. The transmembrane domain of TREM2 signals through DAP12, an adaptor protein that contains an immunoreceptor tyrosine-based activation motif (ITAM), which mediates TREM2 signaling and promotes microglial activation and survival. In mouse models of AD, Trem2 haplodeficiency and deficiency lead to reduced microglial clustering around amyloid \u03b2 (A\u03b2) plaques, suggesting TREM2 is required for plaque-associated microglial responses. Recently, TREM2 has been shown to enhance microglial metabolism through the mammalian target of rapamycin (mTOR) pathway. Although aberrant metabolism has long been associated with AD, not much was known regarding how metabolism in microglia might affect disease progression. In this review, we discuss the role of TREM2 and metabolism in AD pathology, highlighting how TREM2-mediated microglial metabolism modulates AD pathogenesis."
+  },
+  {
+    "pmid": "22615186",
+    "title": "Microglial activatory (immunoreceptor tyrosine-based activation motif)- and inhibitory (immunoreceptor tyrosine-based inhibition motif)-signaling receptors for recognition of the neuronal glycocalyx.",
+    "authors": [
+      "Linnartz B",
+      "Neumann H"
+    ],
+    "journal": "Glia",
+    "pubdate": "2013 Jan",
+    "doi": "10.1002/glia.22359",
+    "abstract": "Microglia sense intact or lesioned cells of the central nervous system (CNS) and respond accordingly. To fulfill this task, microglia express a whole set of recognition receptors. Fc receptors and DAP12 (TYROBP)-associated receptors such as microglial triggering receptor expressed on myeloid cells-2 (TREM2) and the complement receptor-3 (CR3, CD11b/CD18) trigger the immunoreceptor tyrosine-based activation motif (ITAM)-signaling cascade, resulting in microglial activation, migration, and phagocytosis. Those receptors are counter-regulated by immunoreceptor tyrosine-based inhibition motif (ITIM)-signaling receptors, such as sialic acid-binding immunoglobulin superfamily lectins (Siglecs). Siglecs recognize the sialic acid cap of healthy neurons thus leading to an ITIM signaling that turns down microglial immune responses and phagocytosis. In contrast, desialylated neuronal processes are phagocytosed by microglial CR3 signaling via an adaptor protein containing an ITAM. Thus, the aberrant terminal glycosylation of neuronal surface glycoproteins and glycolipids could serve as a flag for microglia, which display a multitude of diverse carbohydrate-binding receptors that monitor the neuronal physical condition and respond via their ITIM- or ITAM-signaling cascade accordingly."
+  },
+  {
+    "pmid": "26566804",
+    "title": "Inhibitory leukocyte immunoglobulin-like receptors in cancer development.",
+    "authors": [
+      "Zhang F",
+      "Zheng J",
+      "Kang X",
+      "Deng M",
+      "Lu Z",
+      "Kim J",
+      "Zhang C"
+    ],
+    "journal": "Science China. Life sciences",
+    "pubdate": "2015 Dec",
+    "doi": "10.1007/s11427-015-4925-1",
+    "abstract": "Inhibitory leukocyte immunoglobulin-like receptors (LILRB1-5) signal through immunoreceptor tyrosine-based inhibitory motifs (ITIMs) in their intracellular domains and recruit phosphatases protein tyrosine phosphatase, non-receptor type 6 (PTPN6, SHP-1), protein tyrosine phosphatase, non-receptor type 6 (PTPN6, SHP-2), or Src homology 2 domain containing inositol phosphatase (SHIP) to negatively regulate immune cell activation. These receptors are known to play important regulatory roles in immune and neuronal functions. Recent studies demonstrated that several of these receptors are expressed by cancer cells. Importantly, they may directly regulate development, drug resistance, and relapse of cancer, and the activity of cancer stem cells. Although counterintuitive, these findings are consistent with the generally immune-suppressive and thus tumor-promoting roles of the inhibitory receptors in the immune system. This review focuses on the ligands, expression pattern, signaling, and function of LILRB family in the context of cancer development. Because inhibition of the signaling of certain LILRBs directly blocks cancer growth and stimulates immunity that may suppress tumorigenesis, but does not disturb normal development, LILRB signaling pathways may represent ideal targets for treating hematological malignancies and perhaps other tumors."
+  },
+  {
+    "pmid": "27683578",
+    "title": "Features of Memory-Like and PD-1(+) Human NK Cell Subsets.",
+    "authors": [
+      "Della Chiesa M",
+      "Pesce S",
+      "Muccio L",
+      "Carlomagno S",
+      "Sivori S",
+      "Moretta A",
+      "Marcenaro E"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2016",
+    "doi": "10.3389/fimmu.2016.00351",
+    "abstract": "Human NK cells are distinguished into CD56(bright)CD16(-) cells and CD56(dim)CD16(+) cells. These two subsets are conventionally associated with differential functional outcomes and are heterogeneous with respect to the expression of KIR and CD94/NKG2 heterodimers that represent the two major types of HLA-class I-specific receptors. Recent studies indicated that immature CD56(bright) NK cells, homogeneously expressing the inhibitory CD94/NKG2A receptor, are precursors of CD56(dim) NK cells that, in turn, during their process of differentiation, lose expression of CD94/NKG2A and subsequentially acquire inhibitory KIRs and LIR-1. The terminally differentiated phenotype of CD56(dim) cells is marked by the expression of the CD57 molecule that is associated with poor responsiveness to cytokine stimulation, but retained cytolytic capacity. Remarkably, this NKG2A(-)KIR(+)LIR-1(+)CD57(+)CD56(dim) NK cell subset when derived from individuals previously exposed to pathogens, such as human cytomegalovirus (HCMV), may contain \"memory-like\" NK cells. These cells are generally characterized by an upregulation of the activating receptor CD94/NKG2C and a downregulation of the inhibitory receptor Siglec-7. The \"memory-like\" NK cells are persistent over time and display some hallmarks of adaptive immunity, i.e., clonal expansion, more effective antitumor and antiviral immune responses, longevity, as well as given epigenetic modifications. Interestingly, unknown cofactors associated with HCMV infection may induce the onset of a recently identified fully mature NK cell subset, characterized by marked downregulation of the activating receptors NKp30 and NKp46 and by the unexpected expression of the inhibitory PD-1 receptor. This phenotype correlates with an impaired antitumor NK cell activity that can be partially restored by antibody-mediated disruption of PD-1/PD-L interaction."
+  },
+  {
+    "pmid": "33013909",
+    "title": "Inhibitory Receptors and Checkpoints in Human NK Cells, Implications for the Immunotherapy of Cancer.",
+    "authors": [
+      "Sivori S",
+      "Della Chiesa M",
+      "Carlomagno S",
+      "Quatrini L",
+      "Munari E",
+      "Vacca P",
+      "Tumino N",
+      "Mariotti FR",
+      "Mingari MC",
+      "Pende D",
+      "Moretta L"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2020",
+    "doi": "10.3389/fimmu.2020.02156",
+    "abstract": "The highly destructive mechanisms by which the immune system faces microbial infections is under the control of a series of inhibitory receptors. While most of these receptors prevent unwanted/excessive responses of individual effector cells, others play a more general role in immunity, acting as true inhibitory checkpoints controlling both innate and adaptive immunity. Regarding human NK cells, their function is finely regulated by HLA-class I-specific inhibitory receptors which allow discrimination between HLA-I+, healthy cells and tumor or virus-infected cells displaying loss or substantial alterations of HLA-I molecules, including allelic losses that are sensed by KIRs. A number of non-HLA-specific receptors have been identified which recognize cell surface or extracellular matrix ligands and may contribute to the physiologic control of immune responses and tolerance. Among these receptors, Siglec 7 (p75/AIRM-1), LAIR-1 and IRp60, recognize ligands including sialic acids, extracellular matrix/collagen or aminophospholipids, respectively. These ligands may be expressed at the surface of tumor cells, thus inhibiting NK cell function. Expression of the PD-1 checkpoint by NK cells requires particular cytokines (IL-15, IL-12, IL-18) together with cortisol, a combination that may occur in the microenvironment of different tumors. Blocking of single or combinations of inhibitory receptors unleashes NK cells and restore their anti-tumor activity, with obvious implications for tumor immunotherapy."
+  },
+  {
+    "pmid": "30127720",
+    "title": "Microglial TREM2/DAP12 Signaling: A Double-Edged Sword in Neural Diseases.",
+    "authors": [
+      "Konishi H",
+      "Kiyama H"
+    ],
+    "journal": "Frontiers in cellular neuroscience",
+    "pubdate": "2018",
+    "doi": "10.3389/fncel.2018.00206",
+    "abstract": "Microglia are activated after neuronal injury and in neurodegenerative diseases, and trigger neuroinflammation in the central nervous system (CNS). Microglia-derived neuroinflammation has both beneficial and detrimental effects on neurons. Because the timing and magnitude of microglial activation is thought to be a critical determinant of neuronal fate, understanding the molecular mechanisms underlying microglial activation is required to enable establishment of microglia-targeted therapies for neural diseases. Plasma membrane receptors play primary roles as activators of microglia and in this review, we focus on a receptor complex involving triggering receptor expressed on myeloid cells 2 (TREM2) and DNAX-activating protein of 12 kDa (DAP12), both of which are causative genes for Nasu-Hakola disease, a dementia with bone cysts. Recent transcriptome approaches demonstrated TREM2/DAP12 signaling as the principal regulator that transforms microglia from a homeostatic to a neural disease-associated state. Furthermore, animal model studies revealed critical roles for TREM2/DAP12 in the regulation of microglial activity, including survival, phagocytosis, and cytokine production, not only in Alzheimer's disease but also in other neural diseases, such as Parkinson's disease, demyelinating disease, ischemia, and peripheral nerve injury. Intriguingly, while TREM2/DAP12-mediated microglial activation is detrimental for some diseases, including peripheral nerve injury, it is beneficial for other diseases. As the role of activated microglia differs among disease models, TREM2/DAP12 signaling may result in different outcomes in different diseases. In this review we discuss recent perspectives on the role of TREM2/DAP12 in microglia and their contribution to neural diseases."
+  },
+  {
+    "pmid": "29208681",
+    "title": "HemITAM: A single tyrosine motif that packs a punch.",
+    "authors": [
+      "Bauer B",
+      "Steinle A"
+    ],
+    "journal": "Science signaling",
+    "pubdate": "2017 Dec 05",
+    "doi": "10.1126/scisignal.aan3676",
+    "abstract": "Innate immune cells sense danger through a plethora of germline-encoded receptors that recognize pathogen-associated molecular patterns (PAMPs) or cellular molecules that are exposed only by stressed, infected, malignant, or dead cells. Many of these danger-sensing receptors belong to the C-type lectin-like superfamily (CLSF) and therefore are called C-type lectin-like receptors (CTLRs). Certain activating CTLRs, namely, CLEC-2, Dectin-1, DNGR-1, NKp80, and NKp65, which are encoded by genes that are clustered together in a subregion of the mammalian natural killer gene complex (NKC), use a single copy tyrosine signaling module termed the hemi-immunoreceptor tyrosine-based activation motif (hemITAM). These hemITAM-bearing CTLRs are present on myeloid cells and innate lymphocytes and stimulate various functions, such as phagocytosis, cytokine production, and cytotoxicity. Proximal signaling mechanisms involve the tyrosine phosphorylation of the hemITAM and the subsequent activation of the kinase Syk. Signaling and Syk recruitment by the hemITAM appear to be tuned by variable amino acids within or near the hemITAM, which give rise to differences in downstream signaling events and diverging functional outcomes among hemITAM-bearing receptors."
+  },
+  {
+    "pmid": "29681901",
+    "title": "Putting on the Brakes: Regulatory Kinases and Phosphatases Maintaining B Cell Anergy.",
+    "authors": [
+      "Franks SE",
+      "Cambier JC"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2018",
+    "doi": "10.3389/fimmu.2018.00665",
+    "abstract": "B cell antigen receptor (BCR) signaling is a tightly regulated process governed by both positive and negative mediators/regulators to ensure appropriate responses to exogenous and autologous antigens. Upon na\u00efve B cell recognition of antigen CD79 [the immunoreceptor tyrosine-based activation motif (ITAM)-containing signaling subunit of the BCR] is phosphorylated and recruits Src and Syk family kinases that then phosphorylate proximal intermediaries linked to downstream activating signaling circuitry. This plasma membrane localized signalosome activates PI3K leading to generation of PIP3 critical for membrane localization and activation of plecktrin homology domain-containing effectors. Conversely, in anergic B cells, chronic antigen stimulation drives biased monophosphorylation of CD79 ITAMs leading to recruitment of Lyn, but not Syk, which docks only to bi-phosphorylated ITAMS. In this context, Lyn appears to function primarily as a driver of inhibitory signaling pathways promoting the inhibition of the PI3K pathway by inositol phosphatases, SHIP-1 and PTEN, which hydrolyze PIP3 to PIP2. Lyn may also exert negative regulation of signaling through recruitment of SHP-1, a tyrosine phosphatase that dephosphorylates activating signaling molecules. Alleles of genes that encode or regulate expression of components of this axis, including SHIP-1, SHP-1, Csk/PTPn22, and Lyn, have been shown to confer risk of autoimmunity. This review will discuss functional interplay of components of this pathway and the impact of risk alleles on its function."
+  },
+  {
+    "pmid": "12875708",
+    "title": "Signaling transduction by IgG receptors.",
+    "authors": [
+      "Pan L",
+      "Pei P"
+    ],
+    "journal": "Chinese medical journal",
+    "pubdate": "2003 Apr",
+    "doi": null,
+    "abstract": "OBJECTIVE: To review and summarize literature regarding stimulatory and inhibitory signaling pathways from different types of Fc gamma receptors (FcgammaRs).\nDATA SOURCE: Articles were obtained from Medline from January 1991 to April 2002.\nSTUDY SELECTION: Over 100 English language papers and reviews published over the last 11 years were selected.\nRESULTS AND CONCLUSIONS: Stimulatory Fcgamma receptors include FcgammaRI, FcgammaRIIA, FcgammaRIIC, and FcgammaRIII A. They transduce signals through the immunoreceptor tyrosine-based activation motif (ITAM) in subunits or in the cytoplasmic domain. Inhibitory Fcgamma receptors, such as FcgammaRIIB, are single chain receptors, transducing signals through an immunoreceptor tyrosine-based inhibitory motif (ITIM) in cytoplasmic domains. Stimulatory signals include protein phosphorylation, increase in intracellular free calcium, the production of 1,4,5-triphosphate inositol (IP(3)) and diacylglycerol (DAG) mainly through the Src-family kinases, phosphoinositide 3-kinase (PI3-K) and phospholipase C (PLC). Inhibitory signaling has been implicated in the repression of the above activities as well as inhibition of B cell responses through Src homology 2-containing inositol phosphatase (SHIP)."
+  },
+  {
+    "pmid": "23175328",
+    "title": "[Mast cell inhibitory receptors].",
+    "authors": [
+      "B\u0105bolewska E",
+      "Brzezi\u0144ska-B\u0142aszczyk E"
+    ],
+    "journal": "Postepy higieny i medycyny doswiadczalnej (Online)",
+    "pubdate": "2012 Oct 22",
+    "doi": "10.5604/17322693.1015039",
+    "abstract": "\u00a0Mast cells play an important role in diverse physiological mechanisms as well as taking part in antimicrobial defense. What is more, these cells are important regulators of a number of pathophysiological processes, involving allergic reactions. Therefore, it seems to be very important to know and understand the factors and receptors influencing mast cell activity. Nowadays it is well established that activating signals are counterbalanced by negative or inhibition signals transmitted by inhibitory receptors containing immunoreceptor tyrosine-based inhibitory motifs (ITIMs). Inhibitory receptor engagement leads to ITIM tyrosine phosphorylation, the recruitment and activation of protein tyrosine phosphatases such as SHP-1, SHP-2 and/or SHIP, and the dephosphorylation of activating receptor associated proteins. There is growing evidence that a number of inhibitory receptors have been identified on mast cells. The scope of this paper is to present the current knowledge on mast cell-associated inhibitory receptors, such as Fc\u03b3RIIB, paired immunoglobulin-like receptor B (PIR-B), CD300, CD172a, gp49B1, CD200R, sialic acid-binding immunoglobulin-like lectin (Siglec) molecules, CD305, allergin-1, mast cell function-associated antigen (MAFA), and CD72. The role of these inhibitory receptors in regulation mast cell activity is also discussed."
+  },
+  {
+    "pmid": "11339363",
+    "title": "CD19 regulates intrinsic B lymphocyte signal transduction and activation through a novel mechanism of processive amplification.",
+    "authors": [
+      "Fujimoto M",
+      "Poe JC",
+      "Hasegawa M",
+      "Tedder TF"
+    ],
+    "journal": "Immunologic research",
+    "pubdate": "2000",
+    "doi": null,
+    "abstract": "The fate of B lymphocytes is dependent on intrinsic and B cell antigen receptor (BCR)-induced signals. These signals are interpreted and modified by response regulators such as CD19 that govern mature B cell activation. The current understanding of how CD19 governs B lymphocyte signaling is outlined in this review. Primarily, CD19 establishes a novel Src-family kinase amplification loop that regulates basal signal transduction thresholds in resting B cells. Moreover, CD19 amplifies Src-family kinase activation following BCR ligation. CD19 amplification of Lyn activity leads to processive phosphorylation of CD19 and downstream substrates including CD22. Phosphorylated CD19 recruits other effector molecules including Vav, Grb2, phosphoinositide 3-kinase, phospholipase Cgamma2, and c-Abl, which may contribute to CD19 regulation of B cell function. CD19/Lyn complex formation also regulates phosphorylation of CD22 and FcgammaRIIB, which inhibit B cell signal transduction through the recruitment of the SHPI and SHIP phosphatases. These observations provide insight into how CD19 governs the molecular ordering and intensity of signals transduced in B cells, and how perturbations in CD19 expression or signaling function may contribute to autoimmunity."
+  },
+  {
+    "pmid": "22469950",
+    "title": "HemITAM signaling by CEACAM3, a human granulocyte receptor recognizing bacterial pathogens.",
+    "authors": [
+      "Buntru A",
+      "Roth A",
+      "Nyffenegger-Jann NJ",
+      "Hauck CR"
+    ],
+    "journal": "Archives of biochemistry and biophysics",
+    "pubdate": "2012 Aug 01",
+    "doi": "10.1016/j.abb.2012.03.020",
+    "abstract": "Carcinoembryonic antigen-related cell adhesion molecules (CEACAMs) belong to the immunoglobulin superfamily and contribute to cell-cell adhesion and signal modulation in various tissues. In humans, several CEACAMs are targeted by pathogenic bacteria. One peculiar member of this family, CEACAM3, is exclusively expressed by human granulocytes and functions as an opsonin-independent phagocytic receptor for CEACAM-binding bacteria. Here, we will discuss CEACAM3-dependent processes by summarizing recent insight into the phosphotyrosine-based signaling complex formed upon CEACAM3 engagement. Compared to different well-studied phagocytic receptors, such as Fc\u03b3 receptors and Dectin-1, CEACAM3 appears as an example of a hemITAM-containing innate immune receptor, which promotes rapid internalization and intracellular destruction of a diverse group of CEACAM-binding bacteria. The particular efficiency of CEACAM3 arises from the direct coupling of upstream activators and downstream effectors of the small GTPase Rac by the cytoplasmic domain of CEACAM3, which co-ordinates actin cytoskeleton re-arrangements and bactericidal effector mechanisms of granulocytes."
+  },
+  {
+    "pmid": "9799710",
+    "title": "The complement system and adaptive immunity.",
+    "authors": [
+      "Fearon DT"
+    ],
+    "journal": "Seminars in immunology",
+    "pubdate": "1998 Oct",
+    "doi": null,
+    "abstract": "The complement system covalently attaches C3d to microbial antigens which binds to CR2 on B lymphocytes, leading to a markedly enhanced adaptive immune response to that antigen. The enhancement is mediated by the cross-linking of the CR2-CD19 complex to mIg which augments the activation of several intracellular signalling pathways. Two additional receptors of the B lymphocyte, FcgammaRIIB and CD22, have opposing effects when cross-linked to mIg, the former suppressing signalling by recruiting the inositol phosphatase, SHIP, and the latter by activating the phosphotyrosine phosphatase, SHP-1. Two principles emerge from these studies: innate immunity guides the adaptive immune response, and activation of the B lymphocyte is determined by co-receptors which evaluate the biological characteristics of antigen."
+  },
+  {
+    "pmid": "12217398",
+    "title": "Negative regulation of mast cell proliferation by FcgammaRIIB.",
+    "authors": [
+      "Malbec O",
+      "Attal JP",
+      "Fridman WH",
+      "Da\u00ebron M"
+    ],
+    "journal": "Molecular immunology",
+    "pubdate": "2002 Sep",
+    "doi": null,
+    "abstract": "FcgammaRIIB are single-chain low-affinity receptors for the Fc portion of IgG antibodies that are widely expressed by hematopoietic cells including mast cells. We previously demonstrated that FcgammaRIIB negatively regulate cell activation triggered by receptors that possess Immunoreceptor Tyrosine-based Activation Motifs (ITAMs) including high-affinity IgE receptors (FcepsilonRI). FcgammaRIIB possess an Immunoreceptor Tyrosine-based Inhibition Motif (ITAM) whose deletion or mutation abolishes inhibition. When coaggregated with FcepsilonRI, the FcgammaRIIB ITIM is tyrosyl-phosphorylated by the src family protein tyrosine kinase lyn, and recruits the SH2 domain-containing inositol 5-phosphatase SHIP that accounts for inhibition of cell activation. We found recently that, when coaggregated with Kit, FcgammaRIIB can also inhibit mast cell proliferation: thymidine incorporation is inhibited, cells do not enter the G1 phase of the cell cycle, the induction of cyclins D2, D3 and A is inhibited, the activation of the MAP kinases Erk1/2, JNK and p38 is decreased, Akt phosphorylation is inhibited, and SHIP coprecipitates with FcgammaRIIB. Although inhibition of Akt phosphorylation and Erk activation was abrogated in SHIP(-/-) cells, inhibition of thymidine incorporation was only partially reduced. FcgammaRIIB-dependent inhibition of Kit-mediated mast cell proliferation was however mimicked by FcgammaRIIB whose intracytoplasmic domain was replaced by the catalytic domain of SHIP. We also found that FcgammaRIIB can inhibit the proliferation of cells whose proliferation was rendered growth factor-independent because they express a mutated form of Kit that renders this RTK constitutively activated. Based on these results we developed models aiming at using FcgammaRIIB as targets for new therapeutic approaches of disease associated with mast cell activation such as allergies and diseases associated with mast cell proliferation such as mastocytosis, mastocytomas or mast cell leukemias."
+  },
+  {
+    "pmid": "11043768",
+    "title": "Bilevel control of B-cell activation by the inositol 5-phosphatase SHIP.",
+    "authors": [
+      "Brauweiler AM",
+      "Tamir I",
+      "Cambier JC"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2000 Aug",
+    "doi": null,
+    "abstract": "The balanced interplay between positive and negative signals pathways emanating from surface receptors has emerged as a common paradigm for regulation of cell function and the immune response. Here, we will review the recent progress in analysis of signaling pathways initiated upon antigen receptor (BCR) aggregation, and co-aggregation with the inhibitory IgG receptor FcgammaRIIB. Particular attention is paid to the function of the inositol 5-phosphatase SHIP and its effector p62i(Dok), a RasGAP adapter protein. SHIP and Dok function in FcgammaRIIB-mediated inhibition as well as in feedback regulation of signals generated through the BCR. These inhibitory molecules may play critical roles in the prevention of immune system hyperactivity and resulting autoimmunity."
+  },
+  {
+    "pmid": "9597134",
+    "title": "NK cell receptors.",
+    "authors": [
+      "Lanier LL"
+    ],
+    "journal": "Annual review of immunology",
+    "pubdate": "1998",
+    "doi": null,
+    "abstract": "NK cells are regulated by opposing signals from receptors that activate and inhibit effector function. While positive stimulation may be initiated by an array of costimulatory receptors, specificity is provided by inhibitory signals transduced by receptors for MHC class I. Three distinct receptor families, Ly49, CD94/NKG2, and KIR, are involved in NK cell recognition of polymorphic MHC class I molecules. A common pathway of inhibitory signaling is provided by ITIM sequences in the cytoplasmic domains of these otherwise structurally diverse receptors. Upon ligand binding and activation, the inhibitory NK cell receptors become tyrosine phosphorylated and recruit tyrosine phosphatases, SHP-1 and possibly SHP-2, resulting in inhibition of NK cell-mediated cytotoxicity and cytokine expression. Recent studies suggest these inhibitory NK cell receptors are members of a larger superfamily containing ITIM sequences, the inhibitory receptor superfamily (IRS)."
+  },
+  {
+    "pmid": "34335592",
+    "title": "Mechanosensation and Mechanotransduction in Natural Killer Cells.",
+    "authors": [
+      "Santoni G",
+      "Amantini C",
+      "Santoni M",
+      "Maggi F",
+      "Morelli MB",
+      "Santoni A"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2021",
+    "doi": "10.3389/fimmu.2021.688918",
+    "abstract": "Natural killer (NK) cells are a main subset of innate lymphocytes that contribute to host immune protection against viruses and tumors by mediating target cell killing and secreting a wide array of cytokines. Their functions are finely regulated by a balance between activating and inhibitory receptors and involve also adhesive interactions. Mechanotransduction is the process in which physical forces sensed by mechanosensors are translated into chemical signaling. Herein, we report findings on the involvement of this mechanism that is mainly mediated by actin cytoskeleton, in the regulation of NK cell adhesion, migration, tissue infiltration and functions. Actin represents the structural basis for NK cell immunological synapse (NKIS) and polarization of secretory apparatus. NK-target cell interaction involves the formation of both uropods and membrane nanotubes that allow target cell interaction over long distances. Actin retrograde flow (ARF) regulates NK cell signaling and controls the equilibrium between activation versus inhibition. Activating NKIS is associated with rapid lamellipodial ARF, whereas lower centripetal actin flow is present during inhibitory NKIS where \u03b2 actin can associate with the tyrosine phosphatase SHP-1. Overall, a better knowledge of mechanotransduction might represent a future challenge: Realization of nanomaterials tailored for NK cells, would be important to translate in vitro studies in in vivo new immunotherapeutic approaches."
+  },
+  {
+    "pmid": "36742337",
+    "title": "NK cell education: Physiological and pathological influences.",
+    "authors": [
+      "Rascle P",
+      "Woolley G",
+      "Jost S",
+      "Manickam C",
+      "Reeves RK"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2023",
+    "doi": "10.3389/fimmu.2023.1087155",
+    "abstract": "Natural killer (NK) cells represent a critical defense against viral infections and cancers. NK cells require integration of activating and inhibitory NK cell receptors to detect target cells and the balance of these NK cell inputs defines the global NK cell response. The sensitivity of the response is largely defined by interactions between self-major histocompatibility complex class I (MHC-I) molecules and specific inhibitory NK cell receptors, so-called NK cell education. Thus, NK cell education is a crucial process to generate tuned effector NK cell responses in different diseases. In this review, we discuss the relationship between NK cell education and physiologic factors (type of self-MHC-I, self-MHC-I allelic variants, variant of the self-MHC-I-binding peptides, cytokine effects and inhibitory KIR expression) underlying NK cell education profiles (effector function or metabolism). Additionally, we describe the broad-spectrum of effector educated NK cell functions on different pathologies (such as HIV-1, CMV and tumors, among others)."
+  },
+  {
+    "pmid": "29413815",
+    "title": "Natural killer cell education in human health and disease.",
+    "authors": [
+      "Boudreau JE",
+      "Hsu KC"
+    ],
+    "journal": "Current opinion in immunology",
+    "pubdate": "2018 Feb",
+    "doi": "10.1016/j.coi.2017.11.003",
+    "abstract": "Natural killer (NK) cells maintain immune homeostasis by detecting and eliminating damaged cells. Simultaneous activating and inhibitory input are integrated by NK cells, with the net signal prompting cytotoxicity and cytokine production, or inhibition. Chief among the inhibitory ligands for NK cells are 'self' human leukocyte antigen (HLA) molecules, which are sensed by killer immunoglobulin-like receptors (KIR). Through a process called 'education', the functional capabilities of each NK cell are counterbalanced by their sensitivity for inhibition by co-inherited 'self' HLA. HLA and their ligands, the killer immunoglobulin-like receptors (KIR), are encoded by polymorphic, polygenic gene loci that segregate independently, therefore, NK education and function differ even between related individuals. In this review, we describe how variation in NK education, reactivity and sensitivity for inhibition impacts reproductive success, infection, cancer, inflammatory and autoimmune diseases."
+  },
+  {
+    "pmid": "27264685",
+    "title": "NK cell education via nonclassical MHC and non-MHC ligands.",
+    "authors": [
+      "He Y",
+      "Tian Z"
+    ],
+    "journal": "Cellular & molecular immunology",
+    "pubdate": "2017 Apr",
+    "doi": "10.1038/cmi.2016.26",
+    "abstract": "Natural killer (NK) cell education, a process for achieving functional maturation and self-tolerance, has been previously defined by the interaction between self-major histocompatibility complex class I (MHC-I) molecules and their specific inhibitory receptors. Over the past several years, growing evidence has highlighted the important roles of nonclassical MHC-I and non-MHC-I molecules in NK cell education. Herein, we review the current knowledge of NK cell education, with a particular focus on nonclassical MHC-I- and non-MHC-I-dependent education, and compare them with the classical MHC-I-dependent education theory. In addition, we update and extend this theory by presenting the 'Confining Model', discussing cis and trans characteristics, reassessing quantity and quality control, and elucidating the redundancy of NK cell education in tumor and virus infection."
+  },
+  {
+    "pmid": "20850008",
+    "title": "Natural killer cell education and tolerance.",
+    "authors": [
+      "Orr MT",
+      "Lanier LL"
+    ],
+    "journal": "Cell",
+    "pubdate": "2010 Sep 17",
+    "doi": "10.1016/j.cell.2010.08.031",
+    "abstract": "Natural killer (NK) cells play a key role in the immune response to certain infections and malignancies by direct cytolysis of infected or transformed cells and by secretion of potent immune mediators. NK cells express an array of activating receptors that recognize self-molecules. If not restrained by inhibitory receptors recognizing major histocompatibility complex (MHC) class I proteins on the surface of self cells, NK cells are able to kill normal, healthy cells. Not all NK cells express inhibitory receptors for self-MHC class I; thus, other tolerance mechanisms are necessary to prevent NK cell-mediated autoimmunity. Here we review the major mechanisms of NK cell education and tolerance."
+  },
+  {
+    "pmid": "26284479",
+    "title": "Newtonian cell interactions shape natural killer cell education.",
+    "authors": [
+      "Goodridge JP",
+      "\u00d6nfelt B",
+      "Malmberg KJ"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2015 Sep",
+    "doi": "10.1111/imr.12325",
+    "abstract": "Newton's third law of motion states that for every action on a physical object there is an equal and opposite reaction. The dynamic change in functional potential of natural killer (NK) cells during education bears many features of such classical mechanics. Cumulative physical interactions between cells, under a constant influence of homeostatic drivers of differentiation, lead to a reactive spectrum that ultimately shapes the functionality of each NK cell. Inhibitory signaling from an array of self-specific receptors appear not only to suppress self-reactivity but also aid in the persistence of effector functions over time, thereby allowing the cell to gradually build up a functional potential. Conversely, the frequent non-cytolytic interactions between normal cells in the absence of such inhibitory signaling result in continuous stimulation of the cells and attenuation of effector function. Although an innate cell, the degree to which the fate of the NK cell is predetermined versus its ability to adapt to its own environment can be revealed through a Newtonian view of NK cell education, one which is both chronological and dynamic. As such, the development of NK cell functional diversity is the product of qualitatively different physical interactions with host cells, rather than simply the sum of their signals or an imprint based on intrinsically different transcriptional programs."
+  },
+  {
+    "pmid": "26284477",
+    "title": "Selection, tuning, and adaptation in mouse NK cell education.",
+    "authors": [
+      "Kadri N",
+      "Thanh TL",
+      "H\u00f6glund P"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2015 Sep",
+    "doi": "10.1111/imr.12330",
+    "abstract": "Natural killer (NK) cells recognize transformed cells with an array of germline-encoded inhibitory and activating receptors. Inhibitory Ly49 receptors bind major histocompatibility complex class I (MHC-I) molecules, providing a mechanism by which NK cells maintain self-tolerance yet eliminate cells expressing reduced levels of MHC-I. Additionally, MHC-I molecules are required for NK cell education, a process in which NK cells acquire responsiveness. In this review, we discuss three facets of MHC class I-dependent education of mouse NK cells: skewing of the inhibitory receptor repertoire, induction of functional responsiveness, and tuning in response to changes in MHC-I expression. We discuss prevailing models for education such as licensing and disarming and propose a model for positive selection of 'useful' NK cell subsets. Furthermore, we argue that both repertoire skewing and functional NK cell education may be altered in mature NK cells subject to changes in MHC-I input and suggest that this process may provide increased dynamics to the NK cell system."
+  },
+  {
+    "pmid": "21842363",
+    "title": "Natural killer cell licensing during viral infection.",
+    "authors": [
+      "Orr MT",
+      "Lanier LL"
+    ],
+    "journal": "Advances in experimental medicine and biology",
+    "pubdate": "2011",
+    "doi": "10.1007/978-1-4419-5632-3_4",
+    "abstract": "Natural Killer (NK) cell functionality is controlled by inhibitory receptors that recognize self-MHC class I. NK cells that do not interact with self-MHC class I are hypo-responsive to many stimuli and fail to reject MHC class I-deficient cells. Thus, although the mechanisms are unknown, interactions with MHC class I \"licensed\" NK cells respond efficiently. Surprisingly, these licensed NK cells fail to control viral infection. During mouse cytomegalovirus (MCMV) infection, SHP-1 signaling downstream of inhibitory receptors for MHC class I limits NK cell proliferation. Interactions with MHC class I prevent licensed NK cells from controlling of MCMV replication and pathogenesis; rather, it is the unlicensed NK cells that are not inhibited by self-MHC class I that efficiently control MCMV infection. Therefore, the licensing hypothesis is not sufficient to explain NK cell functionality during viral infection."
+  },
+  {
+    "pmid": "28883824",
+    "title": "Natural Killer (NK) Cell Education Differentially Influences HIV Antibody-Dependent NK Cell Activation and Antibody-Dependent Cellular Cytotoxicity.",
+    "authors": [
+      "Bernard NF",
+      "Kiani Z",
+      "Tremblay-McLean A",
+      "Kant SA",
+      "Leeks CE",
+      "Dupuy FP"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2017",
+    "doi": "10.3389/fimmu.2017.01033",
+    "abstract": "Immunotherapy using broadly neutralizing antibodies (bNAbs) endowed with Fc-mediated effector functions has been shown to be critical for protecting or controlling viral replication in animal models. In human, the RV144 Thai trial was the first trial to demonstrate a significant protection against HIV infection following vaccination. Analysis of the correlates of immune protection in this trial identified an association between the presence of antibody-dependent cellular cytotoxicity (ADCC) mediated by immunoglobulin G (IgG) antibodies (Abs) to HIV envelope (Env) V1/V2 loop structures and protection from infection, provided IgA Abs with competing specificity were not present. Systems serology analyses implicated a broader range of Ab-dependent functions in protection from HIV infection, including but not limited to ADCC and Ab-dependent NK cell activation (ADNKA) for secretion of IFN-\u03b3 and CCL4 and expression of the degranulation marker CD107a. The existence of such correlations in the absence of bNAbs in the RV144 trial suggest that NK cells could be instrumental in protecting against HIV infection by limiting viral spread through Fc-mediated functions such as ADCC and the production of antiviral cytokines/chemokines. Beside the engagement of Fc\u03b3RIIIa or CD16 by the Fc portion of anti-Env IgG1 and IgG3 Abs, natural killer (NK) cells are also able to directly kill infected cells and produce cytokines/chemokines in an Ab-independent manner. Responsiveness of NK cells depends on the integration of activating and inhibitory signals through NK receptors, which is determined by a process during their development known as education. NK cell education requires the engagement of inhibitory NK receptors by their human leukocyte antigen ligands to establish tolerance to self while allowing NK cells to respond to self cells altered by virus infection, transformation, stress, and to allogeneic cells. Here, we review recent findings regarding the impact of inter-individual differences in NK cell education on Ab-dependent functions such as ADCC and ADNKA, including what is known about the HIV Env epitope specificity of ADCC competent Abs and the conformation of HIV Env on target cells used for ADCC assays."
+  },
+  {
+    "pmid": "24303897",
+    "title": "Subsets of human natural killer cells and their regulatory effects.",
+    "authors": [
+      "Fu B",
+      "Tian Z",
+      "Wei H"
+    ],
+    "journal": "Immunology",
+    "pubdate": "2014 Apr",
+    "doi": "10.1111/imm.12224",
+    "abstract": "Human natural killer (NK) cells have distinct functions as NK(tolerant) , NK(cytotoxic) and NK(regulatory) cells and can be divided into different subsets based on the relative expression of the surface markers CD27 and CD11b. CD27\u207a NK cells, which are abundant cytokine producers, are numerically in the minority in human peripheral blood but constitute the large population of NK cells in cord blood, spleen, tonsil and decidua tissues. Recent data suggest that these NK cells may have immunoregulatory properties under certain conditions. In this review, we will focus on these new NK cell subsets and discuss how regulatory NK cells may serve as rheostats or sentinels in controlling inflammation and maintaining immune homeostasis in various organs."
+  },
+  {
+    "pmid": "32377528",
+    "title": "Toll-Like Receptors in Natural Killer Cells and Their Application for Immunotherapy.",
+    "authors": [
+      "Noh JY",
+      "Yoon SR",
+      "Kim TD",
+      "Choi I",
+      "Jung H"
+    ],
+    "journal": "Journal of immunology research",
+    "pubdate": "2020",
+    "doi": "10.1155/2020/2045860",
+    "abstract": "Innate immunity represents the first barrier for host defense against microbial infection. Toll-like receptors (TLRs) are the most well-defined PRRs with respect to PAMP recognition and induction of innate immune responses. They recognize pathogen-associated molecular patterns (PAMPs) and trigger innate immune responses by inducing inflammatory cytokines, chemokines, antigen-presenting molecules, and costimulatory molecules. TLRs are expressed either on the cell surface or within endosomes of innate immune cells. NK cells are one of the innate immune cells and also express TLRs to recognize or respond to PAMPs. TLRs in NK cells induce the innate immune responses against bacterial and viral infections via inducing NK cytotoxicity and cytokine production. In this review, we will discuss the expression and cellular function of TLRs in NK cells and also introduce some therapeutic applications of TLR agonists for NK cell-mediated immunotherapy."
+  },
+  {
+    "pmid": "19411773",
+    "title": "Expansion and activation of natural killer cells for cancer immunotherapy.",
+    "authors": [
+      "Cho D",
+      "Campana D"
+    ],
+    "journal": "The Korean journal of laboratory medicine",
+    "pubdate": "2009 Apr",
+    "doi": "10.3343/kjlm.2009.29.2.89",
+    "abstract": "Natural killer (NK) cells can kill a wide range of cancer cells and are a promising tool for cell therapy of cancer. NK cells cytotoxicity is regulated by a balance between stimulatory and inhibitory signals. Interleukin-2 is known to increase NK cell cytotoxicity. Although many cytokines have been studied in efforts to induce durable NK cell expansions, most reports indicate a rather modest effect and the requirement for additional stimuli. We found that contact with the K562 myeloid leukemia cell line, genetically modified to express a membrane-bound form of interleukin-15 and the ligand for the costimulatory molecule 4-1BB, induced vigorous expansion of NK cells from peripheral blood. Based on these findings, we developed a method for large-scale clinical-grade expansion of NK cells. This method is currently used to expand allogeneic NK cells for infusion in patients with leukemia and solid tumors. We here summarize methods for expansion and activation of NK cells from human peripheral blood mononuclear cells as well as clinical-scale methods to produce NK cells for immunotherapy under Current Good Manufacturing Practices (cGMP) conditions."
+  },
+  {
+    "pmid": "17100875",
+    "title": "Functional subsets of mouse natural killer cells.",
+    "authors": [
+      "Hayakawa Y",
+      "Huntington ND",
+      "Nutt SL",
+      "Smyth MJ"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "2006 Dec",
+    "doi": null,
+    "abstract": "Human natural killer (NK) cells can be divided into two phenotypically distinct functional subsets based on their cell surface expression of CD56 (CD56(bright) and CD56(dim)). As mouse NK cells do not express CD56, comparable mouse NK cell subsets have proven difficult to identify. Recently, we have found that mouse NK cells can be subdivided by the expression of CD27. The CD27(hi) and CD27(lo) mouse NK cell subsets show some intriguing similarities to but also some distinct differences from the human CD56 NK cell subsets in terms of their function and phenotype. Extending our knowledge of mature NK cell heterogeneity between the species will be critical to further our understanding of the pathological role of NK cells in immune responses."
+  },
+  {
+    "pmid": "24366517",
+    "title": "TLR-mediated activation of NK cells and their role in bacterial/viral immune responses in mammals.",
+    "authors": [
+      "Adib-Conquy M",
+      "Scott-Algara D",
+      "Cavaillon JM",
+      "Souza-Fonseca-Guimaraes F"
+    ],
+    "journal": "Immunology and cell biology",
+    "pubdate": "2014 Mar",
+    "doi": "10.1038/icb.2013.99",
+    "abstract": "Natural killer (NK) cells are important in innate immunity, first described as guardians for the detection and clearance of transformed or virus-infected cells. Later, this cell type was revealed to be also able to recognize and respond to bacteria-infected cells. NK cells possess receptors allowing them to sense and respond to viral and bacterial patterns, including Toll-like receptors (TLRs). Initially described in other innate immune cells, particularly monocytes/macrophages, TLRs have more recently been characterized in NK cells. Controversies remain regarding the TLR expression in NK cells and their responsiveness to agonists, specifically the requirement for the presence of accessory cells, such as dendritic cells, or of accessory cytokines (IL-2, IL-12, IL-15 and IL-18) to respond to TLR agonists. Upon TLR activation, NK cells are an important source of IFN-\u03b3 and granulocyte macrophage colony-stimulating factor, cytokines necessary to fight infection but that can also contribute to deleterious inflammation if produced in excessive amounts. Here, we review the current knowledge concerning the expression of TLRs in and on NK cells and the responsiveness to their agonists and review the literature on the role of NK cells in the sensing of bacterial or viral patterns and in combatting infection."
+  },
+  {
+    "pmid": "37451320",
+    "title": "Human toll-like receptor 8 (TLR8) in NK cells: Implication for cancer immunotherapy.",
+    "authors": [
+      "Veneziani I",
+      "Alicata C",
+      "Moretta L",
+      "Maggi E"
+    ],
+    "journal": "Immunology letters",
+    "pubdate": "2023 Sep",
+    "doi": "10.1016/j.imlet.2023.07.003",
+    "abstract": "Toll-like receptors (TLR)s are homo- or heterodimeric proteins, whose structure and function were widely described in the antigen presenting cells (APC), such as Dendritic cells (DC). Recently, the expression and the role of TLRs in fighting against pathogens, was described also in NK cells. Their activation and functional properties can be directly and indirectly modulated by agonists for TLRs. In particular CD56bright NK cells subset, that is the most abundant NK cell subset in tissues and tumor microenvironment (TME), was mostly activated in terms of pro-inflammatory cytokine production, proliferation and cytotoxicity, by agonists specific for endosomal TLR8. The interplay between DC and NK, that depends on both cell-to-cell contact and soluble factors such as cytokines, promote both DC maturation and NK cell activation. Based on this concept, a TLR based immunotherapy aimed to activate NK-DC axis, may modulate TME by inducing a pro-inflammatory phenotype, thus improving DC ability to present tumor-associated antigens to T cells, and NK cell cytotoxicity against tumor cells. In this mini-review, we report data of recent literature about TLRs on human NK cells and their application as adjuvant in cancer vaccines or in combined tumor immunotherapy."
+  },
+  {
+    "pmid": "34539852",
+    "title": "Role of Toll-like receptors in natural killer cell function in acute lymphoblastic leukemia.",
+    "authors": [
+      "Gallardo-Zapata J",
+      "Maldonado-Bernal C"
+    ],
+    "journal": "Oncology letters",
+    "pubdate": "2021 Nov",
+    "doi": "10.3892/ol.2021.13009",
+    "abstract": "Natural killer (NK) cells are specialized lymphocytes primarily involved in the response to infection and tumors. NK cells are characterized by the presence of specific surface molecules, as well as a wide repertoire of receptors that impart microenvironment-dependent effector functions. Among these receptors, Toll-like receptors (TLRs) can be activated to condition the NK response to either a cytotoxic or immunoregulatory phenotype. However, cellular function is frequently impaired during disorders such as cancer. In the last decade, it has become increasingly evident that the stimulation of NK cells is a requirement for their increased cytotoxic activity. TLR activation has been suggested as an alternative route for reestablishing the antitumor activity of NK cells. The present review summarizes the characteristics of NK cells, their receptors, the expression and function of NK cell TLRs, and their functional status in cancer, primarily acute lymphoblastic leukemia."
+  },
+  {
+    "pmid": "28138156",
+    "title": "Antibody-dependent cell cytotoxicity: immunotherapy strategies enhancing effector NK cells.",
+    "authors": [
+      "Ochoa MC",
+      "Minute L",
+      "Rodriguez I",
+      "Garasa S",
+      "Perez-Ruiz E",
+      "Inog\u00e9s S",
+      "Melero I",
+      "Berraondo P"
+    ],
+    "journal": "Immunology and cell biology",
+    "pubdate": "2017 Apr",
+    "doi": "10.1038/icb.2017.6",
+    "abstract": "Antibody-dependent cellular cytotoxicity (ADCC) is a set of mechanisms that target cells coated with IgG antibodies of the proper subclasses (IgG1 in the human) to be the prey of cell-to-cell cytolysis executed by immune cells expressing FcRIIIA (CD16A). These effectors include not only natural killer (NK) cells but also other CD16+ subsets such as monocyte/macrophages, NKT cells or \u03b3\u03b4 T cells. In cancer therapy, ADCC is exploited by antibodies that selectively recognize proteins on the surface of malignant cells. An approach to enhance antitumor activity is to act on effector cells so they are increased in their numbers or enhanced in their individual (on a cell per cell basis) ADCC performance. This enhancement can be therapeutically attained by cytokines (that is, interleukin (IL)-15, IL-21, IL-18, IL-2); immunostimulatory monoclonal antibodies (that is, anti-CD137, anti-CD96, anti-TIGIT, anti-KIR, anti-PD-1); TLR agonists or by adoptive infusions of ex vivo expanded NK cells which can be genetically engineered to become more efficient effectors. In conjunction with approaches optimizing IgG1 Fc affinity to CD16, acting on effector cells offers hope to achieve synergistic immunotherapy strategies."
+  },
+  {
+    "pmid": "28649246",
+    "title": "Redirected Primary Human Chimeric Antigen Receptor Natural Killer Cells As an \"Off-the-Shelf Immunotherapy\" for Improvement in Cancer Treatment.",
+    "authors": [
+      "Oberschmidt O",
+      "Kloess S",
+      "Koehl U"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2017",
+    "doi": "10.3389/fimmu.2017.00654",
+    "abstract": "Primary human natural killer (NK) cells recognize and subsequently eliminate virus infected cells, tumor cells, or other aberrant cells. However, cancer cells are able to develop tumor immune escape mechanisms to undermine this immune control. To overcome this obstacle, NK cells can be genetically modified to express chimeric antigen receptors (CARs) in order to improve specific recognition of cancer surface markers (e.g., CD19, CD20, and ErbB2). After target recognition, intracellular CAR domain signaling (CD3\u03b6, CD28, 4-1BB, and 2B4) leads to activation of PI3K or DNAX proteins (DAP10, DAP12) and finally to enhanced cytotoxicity, proliferation, and/or interferon \u03b3 release. This mini-review summarizes both the first preclinical trials with CAR-engineered primary human NK cells and the translational implications for \"off-the-shelf immunotherapy\" in cancer treatment. Signal transduction in NK cells as well as optimization of CAR signaling will be described, becoming more and more a focal point of interest in addition to redirected T cells. Finally, strategies to overcome off-target effects will be discussed in order to improve future clinical trials and to avoid attacking healthy tissues."
+  },
+  {
+    "pmid": "17892200",
+    "title": "Toll-like receptors, natural killer cells and innate immunity.",
+    "authors": [
+      "Lauzon NM",
+      "Mian F",
+      "Ashkar AA"
+    ],
+    "journal": "Advances in experimental medicine and biology",
+    "pubdate": "2007",
+    "doi": null,
+    "abstract": null
+  },
+  {
+    "pmid": "31903901",
+    "title": "[Next generation of anti-immune checkpoints antibodies].",
+    "authors": [
+      "Bonnefoy N",
+      "Olive D",
+      "Vanhove B"
+    ],
+    "journal": "Medecine sciences : M/S",
+    "pubdate": "2019 Dec",
+    "doi": "10.1051/medsci/2019193",
+    "abstract": "Immune checkpoints balance initial antigen-driven T cell stimulation by enhancing or dampening activation, allowing co-existence of efficient immune responses and maintenance of self-tolerance. In oncology, checkpoints currently targeted by inhibitors to amplify activity of T cell, NK cells or myeloid cells responses comprise CTLA-4 (cytolytic T-lymphocyte-associated antigen 4 or CD152), PD-1 (programmed cell death 1, or CD279), PD-L1 ( programmed cell death-ligand 1, or CD274), LAG-3 (Lymphocyte-activation gene 3, or CD223), TIM3 (T-cell immunoglobulin and mucin-domain containing-3), TIGIT (T cell immunoreceptor with Ig and ITIM domains ), VISTA (V-domain Ig suppressor of T cell activation), B7/H3 (or CD276), KIR (killer-cell immunoglobulin-like receptor), NKG2A, CD39, CD73, CSF1R (colony-stimulating factor 1 receptor), CD47 or CD172a. Other \"checkpoints\" are being pharmacologically triggered in order to directly amplify T cell co-stimulation. Among these molecules, CD28, CD137 (also called 4-1BB), OX40 [also called tumor necrosis factor receptor superfamily, member 4 (TNFRSF4)], GITR (Glucocorticoid-induced tumor necrosis factor receptor family-related protein) or CD40 are also tested in oncology, most often in combination with an inhibitory checkpoint inhibitor. In autoimmune and inflammatory diseases, checkpoint inhibitors or activators (LAG-3, CD28, CD40L) are also being tested. In this review, we focus on some modulators of immune checkpoints for which the mechanism of action has been particularly studied. As this description cannot be exhaustive, we have grouped in Table I all monoclonal antibodies (MAbs) or recombinant proteins in clinical use (to our knowledge), modulating the action of a control point of the immune system."
+  },
+  {
+    "pmid": "28987965",
+    "title": "Emerging targets in cancer immunotherapy.",
+    "authors": [
+      "Burugu S",
+      "Dancsok AR",
+      "Nielsen TO"
+    ],
+    "journal": "Seminars in cancer biology",
+    "pubdate": "2018 Oct",
+    "doi": "10.1016/j.semcancer.2017.10.001",
+    "abstract": "The first generation of immune checkpoint inhibitors (anti-CTLA-4 and anti-PD-1/PD-L1) targeted natural immune homeostasis pathways, co-opted by cancers, to drive anti-tumor immune responses. These agents led to unprecedented results in patients with previously incurable metastatic disease and may become first-line therapies for some advanced cancers. However, these agents are efficacious in only a minority of patients. Newer strategies are becoming available that target additional immunomodulatory mechanisms to activate patients' own anti-tumor immune responses. Herein, we present a succinct summary of emerging immune targets with reported pre-clinical efficacy that have progressed to active investigation in clinical trials. These emerging targets include co-inhibitory and co-stimulatory markers of the innate and adaptive immune system. In this review, we discuss: 1) T lymphocyte markers: Lymphocyte Activation Gene 3 [LAG-3], T-cell Immunoglobulin- and Mucin-domain-containing molecule 3 [TIM-3], V-domain containing Ig Suppressor of T cell Activation [VISTA], T cell ImmunoGlobulin and ITIM domain [TIGIT], B7-H3, Inducible T-cell Co-stimulator [ICOS/ICOS-L], CD27/CD70, and Glucocorticoid-Induced TNF Receptor [GITR]; 2) macrophage markers: CD47/Signal-Regulatory Protein alpha [SIRP\u03b1] and Indoleamine-2,3-Dioxygenase [IDO]; and 3) natural killer cell markers: CD94/NKG2A and the Killer Immunoglobulin-like receptor [KIR] family. Finally, we briefly highlight combination strategies and potential biomarkers of response and resistance to these cancer immunotherapies."
+  },
+  {
+    "pmid": "20194751",
+    "title": "Interaction of C-type lectin-like receptors NKp65 and KACL facilitates dedicated immune recognition of human keratinocytes.",
+    "authors": [
+      "Spreu J",
+      "Kuttruff S",
+      "Stejfova V",
+      "Dennehy KM",
+      "Schittek B",
+      "Steinle A"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pubdate": "2010 Mar 16",
+    "doi": "10.1073/pnas.0913108107",
+    "abstract": "Many well-known immune-related C-type lectin-like receptors (CTLRs) such as NKG2D, CD69, and the Ly49 receptors are encoded in the natural killer gene complex (NKC). Recently, we characterized the orphan NKC gene CLEC2A encoding for KACL, a further member of the human CLEC2 family of CTLRs. In contrast to the other CLEC2 family members AICL, CD69, and LLT1, KACL expression is mostly restricted to skin. Here we show that KACL is a non-disulfide-linked homodimeric surface receptor and stimulates cytotoxicity by human NK92MI cells. We identified the corresponding activating receptor on NK92MI cells that is encoded adjacently to the CLEC2A locus and binds KACL with high affinity. This CTLR, termed NKp65, stimulates NK cytotoxicity and release of proinflammatory cytokines upon engagement of cell-bound KACL. NKp65, a distant relative of the human activating NK receptor NKp80, possesses an amino-terminal hemITAM that is required for NKp65-mediated cytotoxicity. Finally, we show that KACL expression is mainly restricted to keratinocytes. Freshly isolated keratinocytes express KACL and are capable of stimulating NKp65-expressing cells in a KACL-dependent manner. Thus, we report a unique NKC-encoded receptor-ligand system that may fulfill a dedicated function in the immunobiology of human skin."
+  },
+  {
+    "pmid": "23609447",
+    "title": "Attenuated natural killer (NK) cell activation through C-type lectin-like receptor NKp80 is due to an anomalous hemi-immunoreceptor tyrosine-based activation motif (HemITAM) with impaired Syk kinase recruitment capacity.",
+    "authors": [
+      "R\u00fcckrich T",
+      "Steinle A"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2013 Jun 14",
+    "doi": "10.1074/jbc.M113.453548",
+    "abstract": "Cellular cytotoxicity is the hallmark of NK cells mediating both elimination of virus-infected or malignant cells, and modulation of immune responses. NK cytotoxicity is triggered upon ligation of various activating NK cell receptors. Among these is the C-type lectin-like receptor NKp80 which is encoded in the human Natural Killer Gene Complex (NKC) adjacent to its ligand, activation-induced C-type lectin (AICL). NKp80-AICL interaction promotes cytolysis of malignant myeloid cells, but also stimulates the mutual crosstalk between NK cells and monocytes. While many activating NK cell receptors pair with ITAM-bearing adaptors, we recently reported that NKp80 signals via a hemITAM-like sequence in its cytoplasmic domain. Here we molecularly dissect the NKp80 hemITAM and demonstrate that two non-consensus amino acids, in particular arginine 6, critically impair both hemITAM phosphorylation and Syk recruitment. Impaired Syk recruitment results in a substantial attenuation of cytotoxic responses upon NKp80 ligation. Reconstituting the hemITAM consensus or Syk overexpression resulted in robust NKp80-mediated responsiveness. Collectively, our data provide a molecular rationale for the restrained activation potential of NKp80 and illustrate how subtle alterations in signaling motifs determine subsequent cellular responses. They also suggest that non-consensus alterations in the NKp80 hemITAM, as commonly present among mammalian NKp80 sequences, may have evolved to dampen NKp80-mediated cytotoxic responses toward AICL-expressing cells."
+  },
+  {
+    "pmid": "23154388",
+    "title": "Recruitment of Grb2 and SHIP1 by the ITT-like motif of TIGIT suppresses granule polarization and cytotoxicity of NK cells.",
+    "authors": [
+      "Liu S",
+      "Zhang H",
+      "Li M",
+      "Hu D",
+      "Li C",
+      "Ge B",
+      "Jin B",
+      "Fan Z"
+    ],
+    "journal": "Cell death and differentiation",
+    "pubdate": "2013 Mar",
+    "doi": "10.1038/cdd.2012.141",
+    "abstract": "Activating and inhibitory receptors control natural killer (NK) cell activity. T-cell immunoglobulin and ITIM (immunoreceptor tyrosine-based inhibition motif) domain (TIGIT) was recently identified as a new inhibitory receptor on T and NK cells that suppressed their effector functions. TIGIT harbors the immunoreceptor tail tyrosine (ITT)-like and ITIM motifs in its cytoplasmic tail. However, how its ITT-like motif functions in TIGIT-mediated negative signaling is still unclear. Here, we show that TIGIT/PVR (poliovirus receptor) engagement disrupts granule polarization leading to loss of killing activity of NK cells. The ITT-like motif of TIGIT has a major role in its negative signaling. After TIGIT/PVR ligation, the ITT-like motif is phosphorylated at Tyr225 and binds to cytosolic adapter Grb2, which can recruit SHIP1 to prematurely terminate phosphatidylinositol 3-kinase (PI3K) and MAPK signaling, leading to downregulation of NK cell function. In support of this, Tyr225 or Asn227 mutation leads to restoration of TIGIT/PVR-mediated cytotoxicity, and SHIP1 silencing can dramatically abolish TIGIT/PVR-mediated killing inhibition."
+  },
+  {
+    "pmid": "37596248",
+    "title": "TIGIT can inhibit T cell activation via ligation-induced nanoclusters, independent of CD226 co-stimulation.",
+    "authors": [
+      "Worboys JD",
+      "Vowell KN",
+      "Hare RK",
+      "Ambrose AR",
+      "Bertuzzi M",
+      "Conner MA",
+      "Patel FP",
+      "Zammit WH",
+      "Gali-Moya J",
+      "Hazime KS",
+      "Jones KL",
+      "Rey C",
+      "Jonjic S",
+      "Rovis TL",
+      "Tannahill GM",
+      "Cruz De Matos GDS",
+      "Waight JD",
+      "Davis DM"
+    ],
+    "journal": "Nature communications",
+    "pubdate": "2023 Aug 18",
+    "doi": "10.1038/s41467-023-40755-3",
+    "abstract": "TIGIT is an inhibitory receptor expressed on lymphocytes and can inhibit T cells by preventing CD226 co-stimulation through interactions in cis or through competition of shared ligands. Whether TIGIT directly delivers cell-intrinsic inhibitory signals in T cells remains unclear. Here we show, by analysing lymphocytes from matched human tumour and peripheral blood samples, that TIGIT and CD226 co-expression is rare on tumour-infiltrating lymphocytes. Using super-resolution microscopy and other techniques, we demonstrate that ligation with CD155 causes TIGIT to reorganise into dense nanoclusters, which coalesce with T cell receptor (TCR)-rich clusters at immune synapses. Functionally, this reduces cytokine secretion in a manner dependent on TIGIT's intracellular ITT-like signalling motif. Thus, we provide evidence that TIGIT directly inhibits lymphocyte activation, acting independently of CD226, requiring intracellular signalling that is proximal to the TCR. Within the subset of tumours where TIGIT-expressing cells do not commonly co-express CD226, this will likely be the dominant mechanism of action."
+  },
+  {
+    "pmid": "24817116",
+    "title": "T-cell immunoglobulin and ITIM domain (TIGIT) receptor/poliovirus receptor (PVR) ligand engagement suppresses interferon-\u03b3 production of natural killer cells via \u03b2-arrestin 2-mediated negative signaling.",
+    "authors": [
+      "Li M",
+      "Xia P",
+      "Du Y",
+      "Liu S",
+      "Huang G",
+      "Chen J",
+      "Zhang H",
+      "Hou N",
+      "Cheng X",
+      "Zhou L",
+      "Li P",
+      "Yang X",
+      "Fan Z"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2014 Jun 20",
+    "doi": "10.1074/jbc.M114.572420",
+    "abstract": "Natural killer (NK) cell activation is well orchestrated by a wide array of NK cell receptor repertoire. T-cell immunoglobulin and ITIM domain (TIGIT) receptor was recently defined as an inhibitory receptor that is expressed on NK cells and T cells. TIGIT receptor/poliovirus receptor (PVR) ligand engagement signaling inhibits cytotoxicity mediated by NK and CD8(+) T cells. However, it is unclear how TIGIT/PVR signaling regulates cytokine secretion in NK cells. Here we show that TIGIT/PVR engagement suppresses interferon-\u03b3 (IFN-\u03b3) production of NK cells. TIGIT transgenic NK cells generate less IFN-\u03b3 undergoing TIGIT/PVR ligation. Moreover, TIGIT knock-out NK cells produce much more IFN-\u03b3. TIGIT/PVR ligation signaling mediates suppression of IFN-\u03b3 production via the NF-\u03baB pathway. We identified a novel adaptor \u03b2-arrestin 2 that associates with phosphorylated TIGIT for further recruitment of SHIP1 (SH2-containing inositol phosphatase 1) through the ITT-like motif. Importantly, SHIP1, but not other phosphatases, impairs the TNF receptor-associated factor 6 (TRAF6) autoubiquitination to abolish NF-\u03baB activation, leading to suppression of IFN-\u03b3 production in NK cells."
+  },
+  {
+    "pmid": "9059886",
+    "title": "Major histocompatibility complex class I-specific receptors on human natural killer and T lymphocytes.",
+    "authors": [
+      "Moretta A",
+      "Biassoni R",
+      "Bottino C",
+      "Pende D",
+      "Vitale M",
+      "Poggi A",
+      "Mingari MC",
+      "Moretta L"
+    ],
+    "journal": "Immunological reviews",
+    "pubdate": "1997 Feb",
+    "doi": null,
+    "abstract": "Human NK cells express several specialized inhibitory receptors that recognize major histocompatibility complex (MHC) class I molecules expressed on normal cells. The lack of expression of one or more HLA class I alleles leads to NK-mediated target cell lysis. Receptors specific for groups of HLA-C (p58), HLA-B (p70) and HLA-A (p140) alleles belong to the Ig superfamily with two or three Ig-like domains in their extracellular portion, and a long cytoplasmic tail containing ITIM motifs and associated with a non-polar transmembrane portion. In contrast, the CD94/ NKG2-A receptor complex is composed of type II proteins with a C-type lectin domain which displays a more broad specificity for different class I alleles. Recently, activatory forms of the HLA-C-specific receptors have been identified in some donors. They are virtually identical to the inhibitory forms in their extracellular portions, but display a short cytoplasmic tail lacking ITIM motifs associated with a Lys-containing transmembrane portion (p50). A subset of activated T-lymphocytes, primarily CD8+ and oligoclonal or monoclonal in nature, express NK-type class I-specific receptors. These receptors exert an inhibitory activity on T-cell receptor-mediated functions and may provide an important mechanism of down-regulation of T-cell responses."
+  },
+  {
+    "pmid": "36613776",
+    "title": "Natural Killer Cell Receptors and Endometriosis: A Systematic Review.",
+    "authors": [
+      "Reis JL",
+      "Rosa NN",
+      "\u00c2ngelo-Dias M",
+      "Martins C",
+      "Borrego LM",
+      "Lima J"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2022 Dec 25",
+    "doi": "10.3390/ijms24010331",
+    "abstract": "Endometriosis is a chronic inflammatory disorder, characterized by the presence of endometrial cells outside the uterine cavity. An increasing number of studies correlate the immune system with endometriosis, particularly NK receptors (NKR), which have been suggested to play an essential role in the pathogenesis of the disease. This systematic review aims to enlighten the role of NKR in endometriosis. A literature search was performed independently by two reviewers, to identify studies assessing the role of NKR in endometriosis. In total, 18 studies were included. Endometriosis pathogenesis seems to be marked by the overexpression of NK inhibitor receptors (KIRS), namely, CD158a+, KIR2DL1, CD94/NKG2A, PD-1, NKB1, and EB6, and inhibiting ligands such as PD-L1, HLA-E, HLA-G, and HLA-I. Concurrently, there is a decrease in NK-activating receptors and natural cytotoxicity receptors (NCRs), such as NKp46, NKp30, and NKG2D. The immune shift from NK surveillance to NK suppression is also apparent in the greater relative number of ITIM domains compared with ITAM domains in NKRs. In conclusion, NK receptor activity seems to dictate the immunocompetency of women to clear endometriotic cells from the peritoneal cavity. Future research could explore NKRs as therapeutic targets, such as that which is now well established in cancer therapy through immunotherapy."
+  },
+  {
+    "pmid": "18979076",
+    "title": "Endocytosis as a mechanism of regulating natural killer cell function: unique endocytic and trafficking pathway for CD94/NKG2A.",
+    "authors": [
+      "Peruzzi G",
+      "Masilamani M",
+      "Borrego F",
+      "Coligan JE"
+    ],
+    "journal": "Immunologic research",
+    "pubdate": "2009",
+    "doi": "10.1007/s12026-008-8072-7",
+    "abstract": "Natural killer (NK) cells are lymphocytes generally recognized as sentinels of the innate immune system due to their inherent capacity to deal with diseased (stressed) cells, including malignant and infected. This ability to recognize many potentially pathogenic situations is due to the expression of a diverse panel of activation receptors. Because NK cell activation triggers an aggressive inflammatory response, it is important to have a means of throttling this response. Hence, NK cells also express a panel of inhibitory receptors that recognize ligands expressed by \"normal\" cells. Little or nothing is known about the endocytosis and trafficking of NK cell receptors, which are of great relevance to understanding how NK cells maintain the appropriate balance of activating and inhibitory receptors on their cell surface. In this review, we focus on the ITIM-containing inhibitory receptor CD94/NKG2A showing that it is endocytosed by a previously undescribed macropinocytic-like process that may be related to the maintenance of its surface expression."
+  },
+  {
+    "pmid": "14751757",
+    "title": "TLR signaling pathways.",
+    "authors": [
+      "Takeda K",
+      "Akira S"
+    ],
+    "journal": "Seminars in immunology",
+    "pubdate": "2004 Feb",
+    "doi": null,
+    "abstract": "Toll-like receptors (TLRs) have been established to play an essential role in the activation of innate immunity by recognizing specific patterns of microbial components. TLR signaling pathways arise from intracytoplasmic TIR domains, which are conserved among all TLRs. Recent accumulating evidence has demonstrated that TIR domain-containing adaptors, such as MyD88, TIRAP, and TRIF, modulate TLR signaling pathways. MyD88 is essential for the induction of inflammatory cytokines triggered by all TLRs. TIRAP is specifically involved in the MyD88-dependent pathway via TLR2 and TLR4, whereas TRIF is implicated in the TLR3- and TLR4-mediated MyD88-independent pathway. Thus, TIR domain-containing adaptors provide specificity of TLR signaling."
+  },
+  {
+    "pmid": "35470757",
+    "title": "Multifaceted roles of TAX1BP1 in autophagy.",
+    "authors": [
+      "White J",
+      "Suklabaidya S",
+      "Vo MT",
+      "Choi YB",
+      "Harhaj EW"
+    ],
+    "journal": "Autophagy",
+    "pubdate": "2023 Jan",
+    "doi": "10.1080/15548627.2022.2070331",
+    "abstract": "TAX1BP1 is a selective macroautophagy/autophagy receptor that plays a central role in host defense to pathogens and in regulating the innate immune system. TAX1BP1 facilitates the xenophagic clearance of pathogenic bacteria such as Salmonella typhimurium and Mycobacterium tuberculosis and regulates TLR3 (toll-like receptor 3)-TLR4 and DDX58/RIG-I-like receptor (RLR) signaling by targeting TICAM1 and MAVS for autophagic degradation respectively. In addition to these canonical autophagy receptor functions, TAX1BP1 can also exert multiple accessory functions that influence the biogenesis and maturation of autophagosomes. In this review, we will discuss and integrate recent findings related to the autophagy function of TAX1BP1 and highlight outstanding questions regarding its functions in autophagy and regulation of innate immunity and host defense.Abbreviations: ATG: autophagy related; CALCOCO: calcium binding and coiled-coil domain; CC: coiled-coil; CHUK/IKK\u03b1: conserved helix-loop-helix ubiquitous kinase; CLIR: noncanonical LC3-interacting region; GABARAP: gamma-aminobutyric acid receptor associated protein; HTLV-1: human T-lymphotropic virus 1; IFN: interferon; IL1B/IL1\u03b2: interleukin 1 beta; LIR: LC3-interacting region; LPS: lipopolysaccharide; MAP1LC3/LC3: microtubule-associated protein 1 light chain 3; MAPK/JNK: mitogen-activated protein kinase; mATG8: mammalian Atg8 homolog; MAVS: mitochondrial antiviral signaling protein; MEF: mouse embryonic fibroblast; MTB: Mycobacterium tuberculosis; MYD88: myeloid differentiation primary response gene 88; NBR1: NBR1, autophagy cargo receptor; NFKB/NF-\u03baB: nuclear factor of kappa light polypeptide gene enhancer in B cells; OPTN: optineurin; Poly(I:C): polyinosinic:polycytidylic acid; PTM: post-translational modification; RB1CC1: RB1-inducible coiled-coil 1; RIPK: receptor (TNFRSF)-interacting serine-threonine kinase; RLR: DDX58/RIG-I-like receptor; RSV: respiratory syncytia virus; SKICH: SKIP carboxyl homology; SLR: SQSTM1 like receptor; SQSTM1: sequestosome 1; TAX1BP1: Tax1 (human T cell leukemia virus type I) binding protein 1; TBK1: TANK-binding kinase 1; TICAM1: toll-like receptor adaptor molecule 1; TLR: toll-like receptor; TNF: tumor necrosis factor; TNFAIP3: TNF alpha induced protein 3; TNFR: tumor necrosis factor receptor; TOM1: target of myb1 trafficking protein; TRAF: TNF receptor-associated factor; TRIM32: tripartite motif-containing 32; UBD: ubiquitin binding domain; ZF: zinc finger."
+  },
+  {
+    "pmid": "16276044",
+    "title": "[Toll-like receptor].",
+    "authors": [
+      "Takeda K"
+    ],
+    "journal": "Nihon Rinsho Men'eki Gakkai kaishi = Japanese journal of clinical immunology",
+    "pubdate": "2005 Oct",
+    "doi": null,
+    "abstract": "Toll-like receptors (TLRs) have been revealed to recognize specific patterns of microbial components. Recognition of microbial components by TLRs initiates signal transduction pathways, triggering expression of genes, which products control innate immune responses and further instruct development of antigen-specific acquired immunity. TIR domain-containing adaptors, such as MyD88, TIRAP, TRIF, and TRAM, play pivotal roles in TLR signaling pathways. Differential utilization of these TIR domain-containing adaptors provides specificity of individual TLR-mediated signaling pathways. TLR-mediated activation of innate immunity, when in excess, leads to immune disorders such as inflammatory bowel diseases. Therefore, several mechanisms that negatively control TLR signaling pathways and thereby prevent overactivation of innate immunity have been elucidated. Nuclear IkappaB proteins, such as Bcl-3 and IkappaBNS, have been revealed to be responsible for this process, by differentially inhibiting TLR-dependent cytokine production."
+  },
+  {
+    "pmid": "10525448",
+    "title": "Interleukin-18.",
+    "authors": [
+      "Dinarello CA"
+    ],
+    "journal": "Methods (San Diego, Calif.)",
+    "pubdate": "1999 Sep",
+    "doi": null,
+    "abstract": "Interleukin (IL)-18 is a newly discovered cytokine, structurally similar to IL-1, with profound effects on T-cell activation. This short review summarizes the present knowledge on IL-18, to give an insight into the future perspectives for its possible use as vaccine adjuvant. Formerly called interferon (IFN) gamma inducing factor (IGIF), IL-18 is the new name of a novel cytokine that plays an important role in the T-cell-helper type 1 (Th1) response, primarily by its ability to induce IFNgamma production in T cells and natural killer (NK) cells. Mice deficient in IL-18 have suppressed IFNgamma production despite the presence of IL-12 IL-18 is related to the IL-1 family in terms of structure, receptor family, and function. In terms of structure, IL-18 and IL-1beta share primary amino acid sequences of the so-called \"signature sequence\" motif and are similarly folded as all-beta pleated sheet molecules. Also similar to IL-1beta, IL-18 is synthesized as a biologically inactive precursor molecule lacking a signal peptide which requires cleavage into an active, mature molecule by the intracellular cysteine protease called IL-1beta-converting enzyme (ICE, also called caspase-1). The activity of mature IL-18 is closely related to that of IL-1. IL-18 induces gene expression and synthesis of tumor necrosis factor (TNF), IL-1, Fas ligand, and several chemokines. The activity of IL-18 is via an IL-18 receptor (IL-18R) complex. This IL-18R complex is made up of a binding chain termed IL-18Ralpha, a member of the IL-1 receptor family previously identified as the IL-1 receptor-related protein (IL-1Rrp), and a signaling chain, also a member of the IL-1R family. The IL-18R complex recruits the IL-1R-activating kinase (IRAK) and TNFR-associated factor-6 (TRAF-6) which phosphorylates nuclear factor kappaB (NFkappaB)-inducing kinase (NIK) with subsequent activation of NFkappaB. Thus on the basis of primary structure, three-dimensional structure, receptor family, signal transduction pathways and biological effects, IL-18 appears to be a new member of the IL-1 family. Similar to IL-1, IL-18 participates in both innate and acquired immunity."
+  },
+  {
+    "pmid": "25625930",
+    "title": "Mechanisms and pathways of innate immune activation and regulation in health and cancer.",
+    "authors": [
+      "Cui J",
+      "Chen Y",
+      "Wang HY",
+      "Wang RF"
+    ],
+    "journal": "Human vaccines & immunotherapeutics",
+    "pubdate": "2014",
+    "doi": "10.4161/21645515.2014.979640",
+    "abstract": "Research on innate immune signaling and regulation has recently focused on pathogen recognition receptors (PRRs) and their signaling pathways. Members of PRRs sense diverse microbial invasions or danger signals, and initiate innate immune signaling pathways, leading to proinflammatory cytokines production, which, in turn, instructs adaptive immune response development. Despite the diverse functions employed by innate immune signaling to respond to a variety of different pathogens, the innate immune response must be tightly regulated. Otherwise, aberrant, uncontrolled immune responses will lead to harmful, or even fatal, consequences. Therefore, it is essential to better discern innate immune signaling and many regulators, controlling various signaling pathways, have been identified. In this review, we focus on the recent advances in our understanding of the activation and regulation of innate immune signaling in the host response to pathogens and cancer."
+  },
+  {
+    "pmid": "31442608",
+    "title": "Recognition of TRAIP with TRAFs: Current understanding and associated diseases.",
+    "authors": [
+      "Sajjad N",
+      "Mir MM",
+      "Khan J",
+      "Rather IA",
+      "Bhat EA"
+    ],
+    "journal": "The international journal of biochemistry & cell biology",
+    "pubdate": "2019 Oct",
+    "doi": "10.1016/j.biocel.2019.105589",
+    "abstract": "TNF receptor proteins were primarily recognized as adaptor proteins that ligate with the tumor necrosis factor receptor (TNFR)-associated factor (TNFR) family to execute various signaling pathways. However, recent studies showed that they act as a signal-transducing molecules and are reported to have a functional role as a Toll/interleukin-1 receptor family member. Seven members of this family have been identified to date. Among TNF receptor family, TRAF7 does not share a common TRAF domain homology. The tumor necrosis factor receptor associated factor (TRAF) domain comprises of about 230 amino acid motif at the C-terminal region that has the capability to bind TNFR and execute different downstream signaling pathways. Moreover, N-terminal RING and ZINC finger constituted by the tumor necrosis factor associated protein 2 and tumor necrosis factor associated protein 6 are critical and execute various downstream signaling events. TRAF proteins have emerged as critical regulators that provide the cellular response to stress and lead to cell death. Nuclear factor kappa beta (NF-KB) and c-Jun N-terminal kinases (JNK) pathways are activated through tumor necrosis factor associated protein 2, tumor necrosis factor associated protein 5 and tumor necrosis factor associated protein 6 members. TRAF proteins in pathogenesis were observed from their abnormal expression in diseased tissue and in normal tissue, suggesting its important role in physiological processes. Recently, unique specificity of TRAF4 for glycoprotein Ib\u03b2 (GPIb\u03b2) and glycoprotein VI (GPVI) in human platelets has been reported. The multifunctional effects of TRAIP (TNF) interacting protein in many cellular signaling pathways emerged as very important signaling molecule. Furthermore, the new insights into the structure of TRAF members along with new studies involved in health and disease prompted to explore their role particularly the TNF receptor associated proteins with novel inhibitor protein TRAIP (TNF) interacting protein and human diseases associated with it. As such, this review emphasis on tumor necrosis factor receptor associated proteins, present their current understanding with novel inhibitor protein TRAIP (TNF) interacting protein."
+  },
+  {
+    "pmid": "30405612",
+    "title": "Role of TRAFs in Signaling Pathways Controlling T Follicular Helper Cell Differentiation and T Cell-Dependent Antibody Responses.",
+    "authors": [
+      "Pedros C",
+      "Altman A",
+      "Kong KF"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2018",
+    "doi": "10.3389/fimmu.2018.02412",
+    "abstract": "Follicular helper T (TFH) cells represent a highly specialized CD4+ T cell subpopulation that supports the generation of germinal centers (GC) and provides B cells with critical signals promoting antibody class switching, generation of high affinity antibodies, and memory formation. TFH cells are characterized by the expression of the chemokine receptor CXCR5, the transcription factor Bcl-6, costimulatory molecules ICOS, and PD-1, and the production of cytokine IL-21. The acquisition of a TFH phenotype is a complex and multistep process that involves signals received through engagement of the TCR along with a multitude of costimulatory molecules and cytokines receptors. Members of the Tumor necrosis factor Receptor Associated Factors (TRAF) represent one of the major classes of signaling mediators involved in the differentiation and functions of TFH cells. TRAF molecules are the canonical adaptor molecules that physically interact with members of the Tumor Necrosis Factor Receptor Superfamily (TNFRSF) and actively modulate their downstream signaling cascades through their adaptor function and/or E3 ubiquitin ligase activity. OX-40, GITR, and 4-1BB are the TRAF-dependent TNFRSF members that have been implicated in the differentiation and functions of TFH cells. On the other hand, emerging data demonstrate that TRAF proteins also participate in signaling from the TCR and CD28, which deliver critical signals leading to the differentiation of TFH cells. More intriguingly, we recently showed that the cytoplasmic tail of ICOS contains a conserved TANK-binding kinase 1 (TBK1)-binding motif that is shared with TBK1-binding TRAF proteins. The presence of this TRAF-mimicking signaling module downstream of ICOS is required to mediate the maturation step during TFH differentiation. In addition, JAK-STAT pathways emanating from IL-2, IL-6, IL-21, and IL-27 cytokine receptors affect TFH development, and crosstalk between TRAF-mediated pathways and the JAK-STAT pathways can contribute to generate integrated signals required to drive and sustain TFH differentiation. In this review, we will introduce the molecular interactions and the major signaling pathways controlling the differentiation of TFH cells. In each case, we will highlight the contributions of TRAF proteins to these signaling pathways. Finally, we will discuss the role of individual TRAF proteins in the regulation of T cell-dependent humoral responses."
+  },
+  {
+    "pmid": "10770283",
+    "title": "The interleukin-1 receptor/Toll-like receptor superfamily: signal generators for pro-inflammatory interleukins and microbial products.",
+    "authors": [
+      "Bowie A",
+      "O'Neill LA"
+    ],
+    "journal": "Journal of leukocyte biology",
+    "pubdate": "2000 Apr",
+    "doi": null,
+    "abstract": "The interleukin-1 (IL-1) receptor/Toll-like receptor (TLR) superfamily is a recently defined and expanding group of receptors that participate in host responses to injury and infection. The superfamily is defined by the Toll/IL-1 receptor (TIR) domain, which occurs in the cytosolic region of family members, and is further subdivided into two groups based on homology to either the Type I IL-1 receptor or Drosophila Toll receptor extracellular domain. The former group includes the receptor for the important Th1 cytokine IL-18, and T1/ST2, which may have a role in Th2 cell function. The latter group includes six mammalian TLRs, including TLR2 and TLR4, that largely mediate the host response to gram-positive and gram-negative bacteria, respectively. Whether bacterial products are actual ligands for TLRs, or whether they generate ligands via as yet unidentified pattern recognition receptors, has yet to be determined. Signaling pathways activated via the TIR domain trigger the activation of downstream kinases, and transcription factors such as NF-kappaB, and involve the adaptor protein MyD88, which itself contains a TIR domain."
+  },
+  {
+    "pmid": "11044375",
+    "title": "Toll-like receptor family and signalling pathway.",
+    "authors": [
+      "Muzio M",
+      "Polentarutti N",
+      "Bosisio D",
+      "Manoj Kumar PP",
+      "Mantovani A"
+    ],
+    "journal": "Biochemical Society transactions",
+    "pubdate": "2000 Oct",
+    "doi": null,
+    "abstract": "Toll is a Drosophila gene essential for ontogenesis and anti-microbial resistance. Several orthologues of Toll have been identified and cloned in vertebrates, namely Toll-like receptors (TLRs). Human TLRs are a growing family of molecules involved in innate immunity. TLRs are characterized structurally by a cytoplasmic Toll/interleukin-1 receptor (TIR) domain and by extracellular leucine-rich repeats. TLRs characterized so far activate the MyD88/interleukin-1 receptor-associated kinase (IRAK) signalling pathway. Genetic, gene-transfer and dominant-negative approaches have involved TLR family members (TLR2 and TLR4) in Gram-positive and Gram-negative bacteria recognition and signalling. Accumulating evidence suggests that TLR2 is also involved in signalling-receptor complexes that recognize components of yeast and mycobacteria. However, the definitive roles of other TLRs are still lacking. A systematic approach has been used to determine whether different human leucocyte populations selectively or specifically express TLR mRNA. Based on expression pattern, TLR can be classified as ubiquitous (TLR1), restricted (TLR2, TLR4 and TLR5) and specific (TLR3). Expression and regulation of distinct but overlapping ligand-recognition patterns may underlie the existence of a large, seemingly redundant TLR family. Alternatively, the expression of a TLR in a single cell type may indicate a specific role for this molecule in a restricted setting."
+  },
+  {
+    "pmid": "15642149",
+    "title": "Toll-like receptor downstream signaling.",
+    "authors": [
+      "Kawai T",
+      "Akira S"
+    ],
+    "journal": "Arthritis research & therapy",
+    "pubdate": "2005",
+    "doi": null,
+    "abstract": "The family of Toll-like receptors (TLRs) senses conserved structures found in a broad range of pathogens, causing innate immune responses that include the production of inflammatory cytokines, chemokines and interferons. The signal transduction is initiated from the Toll/interleukin-1 receptor (TIR) domain of TLRs after pathogen recognition. Almost all TLRs use a TIR-containing adapter MyD88 to activate a common signaling pathway that results in the activation of NF-kappaB to express cytokine genes relevant to inflammation. Recently, three further TIR-containing adapters have been identified and shown to selectively interact with several TLRs. In particular, activation of the TRIF-dependent pathway confers antiviral responses by inducing anti-viral genes including that encoding interferon-beta. Taken together, these results indicate that the interaction between individual TLRs and the different combinations of adapters directs appropriate responses against distinct pathogens."
+  },
+  {
+    "pmid": "17633022",
+    "title": "Molecular basis for the unique specificity of TRAF6.",
+    "authors": [
+      "Chung JY",
+      "Lu M",
+      "Yin Q",
+      "Lin SC",
+      "Wu H"
+    ],
+    "journal": "Advances in experimental medicine and biology",
+    "pubdate": "2007",
+    "doi": null,
+    "abstract": "Tumor necrosis factor (TNF) receptor (TNFR) associated factor 6 (TRAF6) is a unique member of the TRAF family of adaptor proteins that is involved in both the TNF receptor superfamily and the interleukin-1 receptor (IL-1R)/Toll-like receptor (TLR) superfamily signal transduction pathways. The ability to mediate signals from both families of receptors implicates TRAF6 as an important regulator of a diverse range of physiological processes such as innate and adaptive immunity, bone metabolism, and the development of lymph nodes, mammary glands, skin, and the central nervous system. This chapter will highlight the structural and biochemical studies of TRAF6 in receptor interactions and discuss the potential for peptidomimetic drug application based on TRAF6 receptor binding motif."
+  },
+  {
+    "pmid": "23305364",
+    "title": "Suppression of TLR signaling by targeting TIR domain-containing proteins.",
+    "authors": [
+      "Fekonja O",
+      "Avbelj M",
+      "Jerala R"
+    ],
+    "journal": "Current protein & peptide science",
+    "pubdate": "2012 Dec",
+    "doi": null,
+    "abstract": "Toll-like receptors (TLRs) recognize molecules specific to pathogens and endogenous danger signals. Binding of agonists to the ectodomain of the receptor initiates TLR activation and is followed by the association of receptor cytosolic Toll/Interleukin-1 receptor (TIR) domains with TIR domains of adapter proteins leading to the assembly of signaling cascade of protein kinases that ultimately trigger the activation of transcription factors and expression of genes involved in the immune response. Excessive activation of TIR-domain mediated signaling has been implicated in inflammatory diseases (e.g. rheumatoid arthritis, systemic lupus erythematosus, colitis) as well as in the development of cancer. Targeting receptor-adapter interactions represents a potential strategy for the therapeutic TLR/IL-1R-specific inhibition due to the unique interacting domains involved. Peptide and protein-domain binding TLR inhibitors originating from the interacting surfaces of TIR-domain containing proteins can bind to the site on their target interacting protein thereby preventing the assembly of the functional signaling complex. Here we review protein-domain, peptide and peptidomimetic inhibitors targeting TIR-domain mediated interactions and their application demonstrated on in vitro and in vivo models. Recent structural data and elucidation of the molecular mechanisms of TIR-domain mediated signaling enabled the development of peptide inhibitors from TIR domains of TLRs and adapters, MyD88 intermediary domain as well as improved protein inhibitors based on TIR domain dimerization, mimicking bacterial TIR-domain containing immunosuppressors (TCPs) which we discuss with challenges concerning the delivery and specificity of inhibitors targeting TLR adapters."
+  }
+]
